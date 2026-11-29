@@ -34,6 +34,20 @@
 #   ✅ Conservative scoring: praise != commercial intent
 #   ✅ Auto-route based on speaker configuration
 # - Next: Phase 2 - Commercial Questionnaire (conditional questions, offer config)
+
+# Dec 5, 2026 - Speaker Interact V3.1 Phase 2 COMPLETE
+# - Commercial Questionnaire: configurable conditional questions
+# - Speaker offer configuration UI
+# - Survey extension with commercial step
+# - Phase 2 DELIVERED:
+#   ✅ Speaker offer config page at /speakers/[id]/offers
+#   ✅ Toggle enable/disable for all 8 offer types
+#   ✅ Auto-route configuration per offer (score threshold, confidence, permission)
+#   ✅ Extended survey with commercial step
+#   ✅ Multi-select offer types with conditional follow-up questions
+#   ✅ Timeline selection (ASAP, 3 months, 6 months, exploring)
+#   ✅ Commercial responses stored for AI processing
+# - Next: Phase 3 - Commercial Decisions + Outbound Routing (GHL tags, flags, sync)
 ```
 
 ## Related
