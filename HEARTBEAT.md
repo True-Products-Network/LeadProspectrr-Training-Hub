@@ -48,6 +48,20 @@
 #   ✅ Timeline selection (ASAP, 3 months, 6 months, exploring)
 #   ✅ Commercial responses stored for AI processing
 # - Next: Phase 3 - Commercial Decisions + Outbound Routing (GHL tags, flags, sync)
+
+# Dec 5, 2026 - Speaker Interact V3.1 Phase 3 COMPLETE
+# - Commercial Decisions + Outbound Routing
+# - GHL tags, flags, opportunity sync
+# - Phase 3 DELIVERED:
+#   ✅ lib/ghl-router.ts: Complete GHL integration module
+#   ✅ Contact upsert with deduplication by email
+#   ✅ Opportunity creation with custom fields (si_score, si_opportunity_type, si_event_id)
+#   ✅ Evidence notes with relevance scores
+#   ✅ Configurable pipeline/stage/workflow per offer type
+#   ✅ POST /api/opportunities/[id]/route: Route to GHL
+#   ✅ RouteToGHLButton component with loading state
+#   ✅ Integration sync logging for audit trail
+# - Next: Phase 4 - Dashboard + Decision Center (event views, action queue, drill-down)
 ```
 
 ## Related
