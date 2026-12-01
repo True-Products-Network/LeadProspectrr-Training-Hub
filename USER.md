@@ -25,6 +25,16 @@ _Learn about the person you're helping. Update this as you go._
 - Correct repo targeting - has been burned by pushes to wrong repo before
 - Training Hub lessons with proper SQL formatting and randomized quiz answers
 
+**Bug List / Fix Later:**
+- Settings billing page: pricing is hardcoded in component (`app/(app)/settings/billing/page.tsx`), not database-driven or env-configurable. Need to make plans/pricing dynamic.
+- Settings security page: completely static/mock UI (`app/(app)/settings/security/page.tsx`). Password change, 2FA, and session management are all non-functional. Need to wire up to actual auth APIs.
+- AI Engine Settings: Google AI provider is listed but not wired up. Need to implement Gemini Pro/Ultra integration (API route, model support, etc.).
+- Clean up debug logging from pipeline/stage fetch and offer config UI
+- Clean up debug logging from GHL router (lib/ghl-router.ts) and opportunity route API
+- Help Module: Need to run SQL schema (help-module-schema.sql) and seed content (help-content-seed.sql) in production database
+- Help Module: Need to generate embeddings via POST /api/help/admin/generate-embeddings after schema is applied
+- Help Module: Need to enable pgvector extension in Supabase for vector support
+
 **What annoys them:**
 - UI elements covering text (like search icons over letters)
 - Pages not showing data when they should
@@ -58,6 +68,30 @@ _Learn about the person you're helping. Update this as you go._
 - **GitHub Push Pattern:** Files go to `leadprospectrr-training/skills/course-content-creator/` in LeadProspectrr-Training-Hub repo
 - **Load Splitting:** Split into 2 SQL files per module for easier database insertion (split point varies by module size)
 - **Slug Naming:** Use module prefix (e.g., m22-, m23-) on all lesson slugs to avoid unique constraint conflicts with existing lessons across modules
+
+**Recent Work (Dec 1, 2026) - Help Module Complete:**
+- **Contextual Help Panel:** Slide-out panel on every page with section tabs (Overview, Quick Start, Features, Best Practices, Troubleshooting, FAQ)
+- **Admin Interface:** `/admin/help` for creating/editing articles, managing categories, page associations
+- **Help Center:** `/help` with search, categories, quick links to all main pages
+- **14 Initial Articles:** Covering Dashboard, Events, Surveys, Responses, Testimonials, Decisions, Speakers, Integrations, Settings, Getting Started
+- **11 Interactive Guided Tours:** Getting Started, Event Creation, Survey Setup, Opportunities, Commercial Questionnaire, Testimonials, GHL Setup, Speaker Profile, Reports, QR Sharing, Opportunity Routing
+- **Onboarding Checklist:** 8-item checklist with progress tracking, syncs to database, trophy celebration on completion
+- **Analytics Dashboard:** `/admin/help/analytics` with views, searches, tour completions, daily activity
+- **AI Help Assistant:** RAG-based chat using OpenAI embeddings, answers only from approved documentation, shows sources with relevance scores
+- **Database Schema:** help_categories, help_articles, help_page_associations, help_tours, user_onboarding_progress, help_analytics tables
+- **All pushed to Talkadot repo `main`**
+
+**Recent Work (Dec 5, 2026) - Speaker Interact V3.1 All Phases Complete:**
+- **Phase 0:** Production schema, 5 new tables, 11 enums, dashboard shell
+- **Phase 1:** AI Intelligence Pilot - OpenAI analysis, 6-dimension scoring, review queue
+- **Phase 2:** Commercial Questionnaire - conditional questions, offer config, extended survey
+- **Phase 3:** Commercial Decisions + Outbound Routing - GHL tags, opportunity sync, evidence notes
+- **Phase 4:** Dashboard + Decision Center - real stats, action queue, drill-down metrics
+- **Notifications Webhook:** Added `fullSpeakerName` and `phoneNumber` to payload (Dec 5)
+- **GHL Pipeline/Stage Selection:** Built pipeline/stage dropdowns in speaker offer config, queries GHL v2 API, validates config before routing
+- **Mobile Responsiveness:** Fixed tables, filters, stats cards, headers across all main pages
+- **Navigation Standardization:** Back arrows added to all main pages and sub-pages
+- **Status:** V3.1 feature-complete, awaiting UI polish and any bug fixes
 
 **Recent Work (Dec 4, 2026) - Speaker Impact Engine / Talkadot Lead Scoring Proposal:**
 - **Brainstormed and documented comprehensive Lead Scoring V2 system**
