@@ -1,0 +1,1197 @@
+[
+{
+  "lessonNumber": 1,
+  "slug": "understand-reputation-area",
+  "title": "Understand the Reputation Area",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Know what Reputation Management contains and how each part supports the customer-feedback process.",
+  "sections": [
+    {
+      "title": "Main Areas",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Overview",
+          "description": "See ratings, totals, recent reviews, and activity."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Requests",
+          "description": "Send and track review requests."
+        },
+        {
+          "icon": "chat",
+          "color": "blue",
+          "title": "Reviews",
+          "description": "Read and respond to connected reviews."
+        },
+        {
+          "icon": "image",
+          "color": "blue",
+          "title": "Widgets",
+          "description": "Prepare genuine reviews for display on a website."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Settings → Review Link",
+          "description": "Choose the main destination used in requests."
+        }
+      ]
+    },
+    {
+      "title": "The Review Journey",
+      "icon": "checklist",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Complete Service",
+          "description": "Finish the promised service or client milestone."
+        },
+        {
+          "icon": "mail",
+          "color": "purple",
+          "title": "Send Request",
+          "description": "Send a short request for honest feedback."
+        },
+        {
+          "icon": "link",
+          "color": "purple",
+          "title": "Customer Opens Link",
+          "description": "The customer opens the review link."
+        },
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Customer Writes Review",
+          "description": "The customer chooses whether and what to write."
+        },
+        {
+          "icon": "eye",
+          "color": "purple",
+          "title": "Monitor and Respond",
+          "description": "The business monitors and responds to feedback."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "purple",
+          "title": "Learn and Improve",
+          "description": "Look for patterns and make service changes when needed."
+        },
+        {
+          "icon": "image",
+          "color": "purple",
+          "title": "Display Feedback",
+          "description": "Genuine feedback may be displayed on the website."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Map Your Review Journey",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Speaker Example",
+          "description": "Trigger: keynote completed and event organiser confirms delivery. Reviewer: organiser or authorised buyer. Next step: send a thank-you and honest-review request."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Coach Example",
+          "description": "Trigger: client completes a programme milestone. Reviewer: the client. Next step: request honest feedback without asking for a particular rating."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Consultant Example",
+          "description": "Trigger: final deliverable accepted. Reviewer: project sponsor or client contact. Next step: send the request and record lessons from the response."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Service Business Example",
+          "description": "Trigger: job marked complete. Reviewer: the customer who received the service. Next step: request feedback and respond promptly."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "The Reputation area contains Overview, Requests, Reviews, Widgets, and Settings → Review Link. The review journey starts when service is complete and ends with learning from feedback and displaying genuine reviews.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Navigate to Reputation",
+      "description": "Open Reputation in LeadProspectrr and explore all five main areas."
+    },
+    {
+      "number": 2,
+      "title": "Map Your Review Journey",
+      "description": "Write down: the completion event, the reviewer, who sends the request, who responds, and the expected response time."
+    },
+    {
+      "number": 3,
+      "title": "Review the Journey Steps",
+      "description": "Familiarize yourself with the seven steps from service completion to displaying feedback."
+    }
+  ],
+  "nextLessonTitle": "Connect and Test the Review Destination",
+  "quizzes": [
+    {
+      "question": "Which area is used to send and track review requests?",
+      "options": [
+        {
+          "option_text": "Reputation → Overview",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": true
+        },
+        {
+          "option_text": "Reputation → Reviews",
+          "is_correct": false
+        },
+        {
+          "option_text": "Settings → General",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Reputation → Requests is where you send and track review requests to customers."
+    },
+    {
+      "question": "Where is the main review link set?",
+      "options": [
+        {
+          "option_text": "Reputation → Widgets",
+          "is_correct": false
+        },
+        {
+          "option_text": "Settings → Review Link",
+          "is_correct": true
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": false
+        },
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The main review link is set in Settings → Review Link, which determines where customers go when they click the review link."
+    },
+    {
+      "question": "What should happen before a review request is sent?",
+      "options": [
+        {
+          "option_text": "The service or chosen customer milestone should be completed and the review destination tested.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The customer should be asked what rating they will give.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The business should wait at least 30 days.",
+          "is_correct": false
+        },
+        {
+          "option_text": "A payment must be processed first.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Before sending a review request, the service should be complete and the review destination (link) should be tested to ensure it works correctly."
+    }
+  ]
+},
+{
+  "lessonNumber": 2,
+  "slug": "connect-test-review-destination",
+  "title": "Connect and Test the Review Destination",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Connect the correct business page and confirm the customer reaches the right destination.",
+  "sections": [
+    {
+      "title": "Connection Steps",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Open Reputation",
+          "description": "Navigate to the Reputation section in LeadProspectrr."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Use Setup Wizard",
+          "description": "Use the setup wizard when available to guide the connection."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Connect Review Platforms",
+          "description": "Select Connect Review Platforms and sign in to the correct Google or Facebook account."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Grant Permissions",
+          "description": "Grant the requested permissions for LeadProspectrr to access the review platform."
+        },
+        {
+          "icon": "location",
+          "color": "blue",
+          "title": "Select Business Location",
+          "description": "Select the correct business page or location from the list."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Check Connection",
+          "description": "Return to LeadProspectrr and verify the connection is active."
+        }
+      ]
+    },
+    {
+      "title": "Review Link Test",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "Open Settings",
+          "description": "Open Settings → Review Link in LeadProspectrr."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Confirm or Edit Link",
+          "description": "Confirm or edit the default review link."
+        },
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Copy the Link",
+          "description": "Copy the review link to your clipboard."
+        },
+        {
+          "icon": "eye",
+          "color": "green",
+          "title": "Open Private Browser",
+          "description": "Open a private browser window to test without cached sessions."
+        },
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "Paste and Confirm",
+          "description": "Paste the link and confirm the business name, location, and review destination are correct."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "Stop if Wrong",
+          "description": "If anything is wrong, stop and fix the connection before sending requests."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Pass the Link Test",
+      "icon": "pencil",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "document",
+          "color": "amber",
+          "title": "Record Connection Details",
+          "description": "Write down: connected platform, connected business location, date tested, test result, and person responsible for future checks."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Always test the review link in a private browser window to simulate the customer experience. Confirm the business name, location, and review destination are correct before sending any requests.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Connect Your Review Platform",
+      "description": "Follow the connection steps to link your Google or Facebook review platform."
+    },
+    {
+      "number": 2,
+      "title": "Test the Review Link",
+      "description": "Copy the review link, open a private browser, and verify it leads to the correct business page."
+    },
+    {
+      "number": 3,
+      "title": "Document the Test",
+      "description": "Record the platform, location, test date, result, and who is responsible for future checks."
+    }
+  ],
+  "nextLessonTitle": "Write and Send the Request",
+  "quizzes": [
+    {
+      "question": "Why should the review link be opened in a private browser window?",
+      "options": [
+        {
+          "option_text": "It tests the customer's direct experience without relying on an active signed-in session.",
+          "is_correct": true
+        },
+        {
+          "option_text": "It makes the page load faster.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It hides the test from analytics.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It is required by LeadProspectrr.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A private browser window tests the customer's direct experience without relying on cached sessions or saved passwords, giving an accurate view of what they will see."
+    },
+    {
+      "question": "What should you check after the link opens?",
+      "options": [
+        {
+          "option_text": "The correct business name, location, and review destination.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The number of existing reviews.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The page loading speed.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The browser version.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After the link opens, verify the correct business name, location, and review destination to ensure customers will leave reviews on the right page."
+    },
+    {
+      "question": "Should review requests be sent when the link points to the wrong location?",
+      "options": [
+        {
+          "option_text": "No",
+          "is_correct": true
+        },
+        {
+          "option_text": "Yes, the customer will find the right page.",
+          "is_correct": false
+        },
+        {
+          "option_text": "Only if the business name is correct.",
+          "is_correct": false
+        },
+        {
+          "option_text": "Yes, but only for test contacts.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Never send review requests when the link points to the wrong location. This is the most damaging simple setup error and will result in lost reviews or reviews on the wrong business."
+    }
+  ]
+},
+{
+  "lessonNumber": 3,
+  "slug": "write-send-request",
+  "title": "Write and Send the Request",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Write a short request for honest feedback and send it to a test contact.",
+  "sections": [
+    {
+      "title": "Message Formula",
+      "icon": "document",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Use the Person's Name",
+          "description": "Personalize the message with the customer's name."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Thank Them",
+          "description": "Express gratitude for their business or time."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Ask for Honest Review",
+          "description": "Request honest feedback, not a guaranteed positive rating."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "blue",
+          "title": "Explain Why Feedback Matters",
+          "description": "Briefly explain how their feedback helps improve service."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Give One Link",
+          "description": "Include a single, clear link to the review page."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Close Politely",
+          "description": "End with a polite closing and sender name."
+        }
+      ]
+    },
+    {
+      "title": "Email Example",
+      "icon": "mail",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Subject: Would you share your experience?",
+          "description": "Hi {{contact.first_name}}, Thank you for working with us. Would you take a moment to share an honest review of your experience? Your feedback helps us improve and helps others know what to expect. {{reputation.review_link}} Thank you, {{user.name}}"
+        }
+      ]
+    },
+    {
+      "title": "Text Example",
+      "icon": "chat",
+      "color": "cyan",
+      "items": [
+        {
+          "icon": "chat",
+          "color": "cyan",
+          "title": "Short Text Request",
+          "description": "Hi {{contact.first_name}}, thank you for choosing {{location.name}}. Would you share an honest review of your experience? {{reputation.review_link}}"
+        }
+      ]
+    },
+    {
+      "title": "Manual Send Steps",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "green",
+          "title": "Open Reputation → Requests",
+          "description": "Navigate to Reputation → Requests in LeadProspectrr."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Choose Test Contact",
+          "description": "Select the option to send a review request and choose a test contact."
+        },
+        {
+          "icon": "mail",
+          "color": "green",
+          "title": "Select Channel",
+          "description": "Select email or text as the delivery channel."
+        },
+        {
+          "icon": "eye",
+          "color": "green",
+          "title": "Preview and Send",
+          "description": "Preview the message and link, then send it."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Verify as Test Contact",
+          "description": "Open the request as the test contact to verify the experience."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "A good review request uses the customer's name, thanks them, asks for honest feedback, explains why it matters, provides one clear link, and closes politely. Always test with a test contact before sending to real customers.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Write an Email Request",
+      "description": "Create an email request following the six-part formula. Use custom values for personalization."
+    },
+    {
+      "number": 2,
+      "title": "Write a Text Request",
+      "description": "Create a shorter text request with the same single action focus."
+    },
+    {
+      "number": 3,
+      "title": "Send to Test Contact",
+      "description": "Send both versions to a test contact and verify the message, link, and experience."
+    }
+  ],
+  "nextLessonTitle": "Track Requests and Fix Failures",
+  "quizzes": [
+    {
+      "question": "What kind of review should the message request?",
+      "options": [
+        {
+          "option_text": "A five-star review",
+          "is_correct": false
+        },
+        {
+          "option_text": "An honest review",
+          "is_correct": true
+        },
+        {
+          "option_text": "A positive review only",
+          "is_correct": false
+        },
+        {
+          "option_text": "A detailed review with photos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The message should request an honest review. Asking for a specific rating or only positive reviews violates fair-review practices and platform rules."
+    },
+    {
+      "question": "How many main links should a simple request contain?",
+      "options": [
+        {
+          "option_text": "One main link",
+          "is_correct": true
+        },
+        {
+          "option_text": "Two links for backup",
+          "is_correct": false
+        },
+        {
+          "option_text": "Three or more options",
+          "is_correct": false
+        },
+        {
+          "option_text": "No links, just instructions",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A simple request should contain one main link to avoid confusion and make it easy for the customer to take action."
+    },
+    {
+      "question": "Where can an individual request be sent and tracked?",
+      "options": [
+        {
+          "option_text": "Reputation → Overview",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": true
+        },
+        {
+          "option_text": "Settings → Review Link",
+          "is_correct": false
+        },
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Individual review requests are sent and tracked in Reputation → Requests, where you can see status, delivery, and responses."
+    }
+  ]
+},
+{
+  "lessonNumber": 4,
+  "slug": "track-requests-fix-failures",
+  "title": "Track Requests and Fix Failures",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Use request status to see whether the system sent the message and what needs attention.",
+  "sections": [
+    {
+      "title": "Status Guide",
+      "icon": "eye",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Queued",
+          "description": "Waiting to send. Check scheduled delay and sending queue."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Sent",
+          "description": "The system sent the request. Wait for the person to act."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Delivered",
+          "description": "Delivery was confirmed where supported. Avoid chasing too quickly."
+        },
+        {
+          "icon": "warning",
+          "color": "blue",
+          "title": "Failed",
+          "description": "The message could not be delivered. Check email, phone number, sender, and connection."
+        }
+      ]
+    },
+    {
+      "title": "Important Note",
+      "icon": "info",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Channel Differences",
+          "description": "Email and text channels may report delivery differently. Do not assume a missing delivery label means the customer ignored the message."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Diagnose Three Cases",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "mail",
+          "color": "green",
+          "title": "Failed Email Request",
+          "description": "First check: Verify the email address is correct and the contact has not unsubscribed."
+        },
+        {
+          "icon": "chat",
+          "color": "green",
+          "title": "Failed Text Request",
+          "description": "First check: Verify the phone number is correct and formatted properly with country code."
+        },
+        {
+          "icon": "clock",
+          "color": "green",
+          "title": "Request Still Queued",
+          "description": "First check: Verify the scheduled delay and sending queue are working correctly."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Use request status to diagnose issues: Queued means waiting, Sent means wait for action, Delivered means confirmed, Failed means check contact details and connection. Do not assume missing delivery labels mean the customer ignored the message.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Review Request Statuses",
+      "description": "Go to Reputation → Requests and review the status of recent requests."
+    },
+    {
+      "number": 2,
+      "title": "Diagnose Failed Requests",
+      "description": "For any failed requests, check the email address, phone number, sender settings, and connection."
+    },
+    {
+      "number": 3,
+      "title": "Document Common Issues",
+      "description": "Write down the most common failure reasons and fixes for your business."
+    }
+  ],
+  "nextLessonTitle": "Respond Professionally and Fairly",
+  "quizzes": [
+    {
+      "question": "What does 'Failed' tell you?",
+      "options": [
+        {
+          "option_text": "The customer ignored the message.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The request could not be delivered.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The request is still queued.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The review was negative.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "'Failed' means the message could not be delivered. Check the email address, phone number, sender settings, and connection to fix the issue."
+    },
+    {
+      "question": "Name two contact details that may cause a request failure.",
+      "options": [
+        {
+          "option_text": "The email address and phone number.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The customer's name and address.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The business name and location.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The review platform and widget settings.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Incorrect or missing email addresses and phone numbers are the most common causes of request delivery failures."
+    },
+    {
+      "question": "Why should you avoid sending another request immediately when the first one shows Sent?",
+      "options": [
+        {
+          "option_text": "The customer may already have received it and needs reasonable time to respond.",
+          "is_correct": true
+        },
+        {
+          "option_text": "LeadProspectrr does not allow multiple requests.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It will cost extra credits.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The first request will be cancelled.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "When a request shows Sent, the customer may already have received it. Give them reasonable time to respond before sending a follow-up."
+    }
+  ]
+},
+{
+  "lessonNumber": 5,
+  "slug": "respond-professionally-fairly",
+  "title": "Respond Professionally and Fairly",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Reply to feedback without arguing, revealing private information, or using the same canned sentence every time.",
+  "sections": [
+    {
+      "title": "Four Response Rules",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Respond Promptly",
+          "description": "Reply to reviews in a timely manner to show you value customer feedback."
+        },
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Use the Reviewer's Name",
+          "description": "Personalize the response by using the reviewer's name when appropriate."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Refer to the Experience",
+          "description": "Mention the experience without repeating private details."
+        },
+        {
+          "icon": "chat",
+          "color": "blue",
+          "title": "Move Private Discussion Offline",
+          "description": "Move sensitive or detailed problem-solving to a private channel."
+        }
+      ]
+    },
+    {
+      "title": "Response Patterns",
+      "icon": "document",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "star",
+          "color": "green",
+          "title": "Positive Review",
+          "description": "Thank them + mention a real detail + state appreciation."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Neutral Review",
+          "description": "Thank them + acknowledge both parts + state what will be reviewed."
+        },
+        {
+          "icon": "warning",
+          "color": "rose",
+          "title": "Negative Review",
+          "description": "Acknowledge the concern + stay calm + invite direct contact."
+        },
+        {
+          "icon": "eye",
+          "color": "indigo",
+          "title": "Suspected Fake Review",
+          "description": "Save records + avoid a public argument + use the review platform's reporting process."
+        }
+      ]
+    },
+    {
+      "title": "Fair-Review Practices",
+      "icon": "check",
+      "color": "green",
+      "items": [
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Request from Genuine Customers",
+          "description": "Only request reviews from real customers who have used your service."
+        },
+        {
+          "icon": "pencil",
+          "color": "green",
+          "title": "Ask for Honest Feedback",
+          "description": "Ask for honest feedback rather than a guaranteed positive rating."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "No Fake Reviews",
+          "description": "Do not buy or create fake reviews."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "No Reward Manipulation",
+          "description": "Do not reward only positive reviews or pressure people to change truthful criticism."
+        },
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Disclose Relationships",
+          "description": "Disclose relationships or permitted incentives when required."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Follow FTC and Platform Rules",
+          "description": "Follow current FTC and platform rules for reviews and testimonials."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Write Three Replies",
+      "icon": "pencil",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "star",
+          "color": "green",
+          "title": "Five-Star Review",
+          "description": "Write a reply to a five-star review with useful detail."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Three-Star Review",
+          "description": "Write a reply to a three-star review with a fair suggestion."
+        },
+        {
+          "icon": "warning",
+          "color": "rose",
+          "title": "One-Star Review",
+          "description": "Write a reply to a one-star review that needs private follow-up."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Respond promptly, use the reviewer's name, refer to the experience without private details, and move sensitive discussions offline. Never place private client, account, health, payment, or case details in a public response. Always request honest reviews, not guaranteed positive ratings.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Write a Positive Response",
+      "description": "Write a reply to a five-star review that thanks them, mentions a detail, and states appreciation."
+    },
+    {
+      "number": 2,
+      "title": "Write a Neutral Response",
+      "description": "Write a reply to a three-star review that acknowledges both praise and concern."
+    },
+    {
+      "number": 3,
+      "title": "Write a Negative Response",
+      "description": "Write a reply to a one-star review that acknowledges the concern calmly and invites direct contact."
+    }
+  ],
+  "nextLessonTitle": "Display Reviews and Plan Automation",
+  "quizzes": [
+    {
+      "question": "What should never be placed in a public response?",
+      "options": [
+        {
+          "option_text": "A thank-you message",
+          "is_correct": false
+        },
+        {
+          "option_text": "Private client, account, health, payment, or case details",
+          "is_correct": true
+        },
+        {
+          "option_text": "The business name",
+          "is_correct": false
+        },
+        {
+          "option_text": "An invitation to contact directly",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Never place private client, account, health, payment, or case details in a public response. Move sensitive discussions to a private channel."
+    },
+    {
+      "question": "What should a business request: an honest review or a five-star review?",
+      "options": [
+        {
+          "option_text": "A five-star review",
+          "is_correct": false
+        },
+        {
+          "option_text": "An honest review",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only positive reviews",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reviews with photos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Businesses should request honest reviews, not guaranteed positive ratings. Asking for five-star reviews violates fair-review practices and platform rules."
+    },
+    {
+      "question": "What is the first public-response goal when a review is negative?",
+      "options": [
+        {
+          "option_text": "Argue with the reviewer publicly",
+          "is_correct": false
+        },
+        {
+          "option_text": "Acknowledge the concern calmly and invite the right next step",
+          "is_correct": true
+        },
+        {
+          "option_text": "Delete the review immediately",
+          "is_correct": false
+        },
+        {
+          "option_text": "Offer a refund in the public response",
+          "is_correct": false
+        }
+      ],
+      "explanation": "When responding to a negative review, acknowledge the concern calmly and invite the customer to take the next step privately, such as contacting you directly."
+    }
+  ]
+},
+{
+  "lessonNumber": 6,
+  "slug": "display-reviews-plan-automation",
+  "title": "Display Reviews and Plan Automation",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Prepare a simple website widget and decide when a workflow should send requests.",
+  "sections": [
+    {
+      "title": "Widget Steps",
+      "icon": "image",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Open Reputation → Widgets",
+          "description": "Navigate to Reputation → Widgets in LeadProspectrr."
+        },
+        {
+          "icon": "image",
+          "color": "blue",
+          "title": "Choose Widget Layout",
+          "description": "Select a widget layout that fits your website design."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Select Review Sources",
+          "description": "Choose the connected review sources to display."
+        },
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Adjust Colors and Settings",
+          "description": "Customize colors and display settings to match your brand."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Preview Layouts",
+          "description": "Preview both desktop and mobile layouts before publishing."
+        },
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Copy Embed Code",
+          "description": "Copy the embed code to add to your website."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Test Live Result",
+          "description": "Add to a test page and verify the live result looks correct."
+        }
+      ]
+    },
+    {
+      "title": "Simple Workflow Plan",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "tag",
+          "color": "purple",
+          "title": "Trigger",
+          "description": "Opportunity moves to 'Service Complete'."
+        },
+        {
+          "icon": "clock",
+          "color": "purple",
+          "title": "Wait",
+          "description": "Wait one day before sending the request."
+        },
+        {
+          "icon": "mail",
+          "color": "purple",
+          "title": "Action",
+          "description": "Send Review Request via email or text based on contact permissions."
+        },
+        {
+          "icon": "warning",
+          "color": "purple",
+          "title": "Stop Rule",
+          "description": "Do not keep sending after the chosen completion or response condition."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Plan Before Building",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "lightbulb",
+          "color": "green",
+          "title": "Complete the Sentence",
+          "description": "When __________________ is completed, wait ______, then send the review request by __________________. The request process stops when __________________."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Review widgets are created in Reputation → Widgets with customizable layouts and colors. A workflow should include a trigger, wait period, action, and stop rule to prevent repeated requests. Always test the widget on a test page before going live.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Create a Review Widget",
+      "description": "Go to Reputation → Widgets, choose a layout, select sources, adjust colors, and preview."
+    },
+    {
+      "number": 2,
+      "title": "Test the Widget",
+      "description": "Copy the embed code, add it to a test page, and verify desktop and mobile views."
+    },
+    {
+      "number": 3,
+      "title": "Plan Your Workflow",
+      "description": "Complete the sentence: When [trigger] is completed, wait [time], then send by [channel]. Stop when [condition]."
+    }
+  ],
+  "nextLessonTitle": "Module Complete",
+  "quizzes": [
+    {
+      "question": "Where are review widgets created?",
+      "options": [
+        {
+          "option_text": "Settings → Review Link",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Widgets",
+          "is_correct": true
+        },
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Review widgets are created in Reputation → Widgets, where you can choose layouts, select sources, and customize display settings."
+    },
+    {
+      "question": "Name one suitable workflow trigger for a service business.",
+      "options": [
+        {
+          "option_text": "A completed appointment, job, or opportunity stage",
+          "is_correct": true
+        },
+        {
+          "option_text": "A new contact being added",
+          "is_correct": false
+        },
+        {
+          "option_text": "A calendar event starting",
+          "is_correct": false
+        },
+        {
+          "option_text": "A payment being refunded",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A completed appointment, job, or opportunity stage (like 'Service Complete') is a suitable trigger for sending review requests in a service business."
+    },
+    {
+      "question": "Why does the workflow need a stop rule?",
+      "options": [
+        {
+          "option_text": "It prevents repeated requests after the process is complete.",
+          "is_correct": true
+        },
+        {
+          "option_text": "It reduces the cost of sending messages.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It hides the workflow from other users.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It automatically deletes old reviews.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A stop rule prevents the workflow from sending repeated review requests to the same customer after they have already responded or the process is complete."
+    }
+  ]
+}]

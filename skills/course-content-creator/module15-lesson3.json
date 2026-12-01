@@ -1,0 +1,203 @@
+{
+  "lessonNumber": 3,
+  "slug": "write-send-request",
+  "title": "Write and Send the Request",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Write a short request for honest feedback and send it to a test contact.",
+  "sections": [
+    {
+      "title": "Message Formula",
+      "icon": "document",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Use the Person's Name",
+          "description": "Personalize the message with the customer's name."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Thank Them",
+          "description": "Express gratitude for their business or time."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Ask for Honest Review",
+          "description": "Request honest feedback, not a guaranteed positive rating."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "blue",
+          "title": "Explain Why Feedback Matters",
+          "description": "Briefly explain how their feedback helps improve service."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Give One Link",
+          "description": "Include a single, clear link to the review page."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Close Politely",
+          "description": "End with a polite closing and sender name."
+        }
+      ]
+    },
+    {
+      "title": "Email Example",
+      "icon": "mail",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Subject: Would you share your experience?",
+          "description": "Hi {{contact.first_name}}, Thank you for working with us. Would you take a moment to share an honest review of your experience? Your feedback helps us improve and helps others know what to expect. {{reputation.review_link}} Thank you, {{user.name}}"
+        }
+      ]
+    },
+    {
+      "title": "Text Example",
+      "icon": "chat",
+      "color": "cyan",
+      "items": [
+        {
+          "icon": "chat",
+          "color": "cyan",
+          "title": "Short Text Request",
+          "description": "Hi {{contact.first_name}}, thank you for choosing {{location.name}}. Would you share an honest review of your experience? {{reputation.review_link}}"
+        }
+      ]
+    },
+    {
+      "title": "Manual Send Steps",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "green",
+          "title": "Open Reputation → Requests",
+          "description": "Navigate to Reputation → Requests in LeadProspectrr."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Choose Test Contact",
+          "description": "Select the option to send a review request and choose a test contact."
+        },
+        {
+          "icon": "mail",
+          "color": "green",
+          "title": "Select Channel",
+          "description": "Select email or text as the delivery channel."
+        },
+        {
+          "icon": "eye",
+          "color": "green",
+          "title": "Preview and Send",
+          "description": "Preview the message and link, then send it."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Verify as Test Contact",
+          "description": "Open the request as the test contact to verify the experience."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "A good review request uses the customer's name, thanks them, asks for honest feedback, explains why it matters, provides one clear link, and closes politely. Always test with a test contact before sending to real customers.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Write an Email Request",
+      "description": "Create an email request following the six-part formula. Use custom values for personalization."
+    },
+    {
+      "number": 2,
+      "title": "Write a Text Request",
+      "description": "Create a shorter text request with the same single action focus."
+    },
+    {
+      "number": 3,
+      "title": "Send to Test Contact",
+      "description": "Send both versions to a test contact and verify the message, link, and experience."
+    }
+  ],
+  "nextLessonTitle": "Track Requests and Fix Failures",
+  "quizzes": [
+    {
+      "question": "What kind of review should the message request?",
+      "options": [
+        {
+          "option_text": "A five-star review",
+          "is_correct": false
+        },
+        {
+          "option_text": "An honest review",
+          "is_correct": true
+        },
+        {
+          "option_text": "A positive review only",
+          "is_correct": false
+        },
+        {
+          "option_text": "A detailed review with photos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The message should request an honest review. Asking for a specific rating or only positive reviews violates fair-review practices and platform rules."
+    },
+    {
+      "question": "How many main links should a simple request contain?",
+      "options": [
+        {
+          "option_text": "One main link",
+          "is_correct": true
+        },
+        {
+          "option_text": "Two links for backup",
+          "is_correct": false
+        },
+        {
+          "option_text": "Three or more options",
+          "is_correct": false
+        },
+        {
+          "option_text": "No links, just instructions",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A simple request should contain one main link to avoid confusion and make it easy for the customer to take action."
+    },
+    {
+      "question": "Where can an individual request be sent and tracked?",
+      "options": [
+        {
+          "option_text": "Reputation → Overview",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": true
+        },
+        {
+          "option_text": "Settings → Review Link",
+          "is_correct": false
+        },
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Individual review requests are sent and tracked in Reputation → Requests, where you can see status, delivery, and responses."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "lessonNumber": 3,
+  "slug": "build-the-template",
+  "title": "Build the Template",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Create a clear, reusable template inside LeadProspectrr.",
+  "sections": [
+    {
+      "title": "Step-by-Step Build",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Navigate to Templates",
+          "description": "Go to Payments → Documents and Contracts → Templates."
+        },
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Create New Template",
+          "description": "Select + New → Create New Template."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Name and Brand",
+          "description": "Enter a clear name, add the business logo and document title."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Add Wording and Fields",
+          "description": "Add main wording in short labelled sections, insert custom values, add product lists, fillable fields, and assign every field to the correct signer."
+        }
+      ]
+    },
+    {
+      "title": "Naming Pattern",
+      "icon": "tag",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Pattern: Document Type — Service or Audience — Version",
+          "description": "Use a consistent naming pattern to make templates easier to find."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Examples",
+          "description": "Speaking Agreement — Keynote — 2026, Coaching Agreement — Group Programme — 2026, Consulting Proposal — Strategy Project — 2026."
+        }
+      ]
+    },
+    {
+      "title": "Quick Review Checklist",
+      "icon": "eye",
+      "color": "green",
+      "items": [
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Title and Client",
+          "description": "Is the title clear? Is the client named correctly?"
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Scope and Price",
+          "description": "Are the scope and price easy to find?"
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Dates and Fields",
+          "description": "Are dates clear? Does every signer have the correct fields?"
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Legal Review",
+          "description": "Has legal wording been reviewed when needed?"
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Reusable templates are created in Payments → Documents and Contracts → Templates. Use the naming pattern: Document Type — Service or Audience — Version. Changes to a template do NOT alter documents that have already been sent.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Create Your First Template",
+      "description": "Go to Payments → Documents and Contracts → Templates and create a new template with a clear name."
+    },
+    {
+      "number": 2,
+      "title": "Add Content and Fields",
+      "description": "Add your wording, custom values, product lists, and fillable fields. Assign every field to the correct signer."
+    },
+    {
+      "number": 3,
+      "title": "Save and Review",
+      "description": "Save the template and run through the Quick Review Checklist before testing."
+    }
+  ],
+  "nextLessonTitle": "Test, Send, and Complete the Document",
+  "quizzes": [
+    {
+      "question": "Where are reusable templates created?",
+      "options": [
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        },
+        {
+          "option_text": "Payments → Documents and Contracts → Templates",
+          "is_correct": true
+        },
+        {
+          "option_text": "Contacts → Documents",
+          "is_correct": false
+        },
+        {
+          "option_text": "Settings → Templates",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Reusable templates are created in Payments → Documents and Contracts → Templates by selecting + New → Create New Template."
+    },
+    {
+      "question": "What naming pattern makes templates easier to find?",
+      "options": [
+        {
+          "option_text": "Date — Client Name — Version",
+          "is_correct": false
+        },
+        {
+          "option_text": "Document Type — Service or Audience — Version",
+          "is_correct": true
+        },
+        {
+          "option_text": "Version — Date — Document Type",
+          "is_correct": false
+        },
+        {
+          "option_text": "Client Name — Date — Service",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Use the pattern: Document Type — Service or Audience — Version. Examples: Speaking Agreement — Keynote — 2026."
+    },
+    {
+      "question": "Do changes to a template alter a document that has already been sent?",
+      "options": [
+        {
+          "option_text": "Yes, all sent documents are automatically updated",
+          "is_correct": false
+        },
+        {
+          "option_text": "No, sent documents are not changed by later template edits",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only if the document is in draft status",
+          "is_correct": false
+        },
+        {
+          "option_text": "Only if the recipient has not yet opened it",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Sent documents are not changed by later template edits. Each document is a snapshot created at the time of sending."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "lessonNumber": 6,
+  "slug": "read-results-repeat-weekly-plan",
+  "title": "Read Results and Repeat the Weekly Plan",
+  "moduleWeek": 16,
+  "moduleName": "Social Media Planner",
+  "learningGoal": "Use available results to make a small decision about next week's content.",
+  "sections": [
+    {
+      "title": "Where to Look",
+      "icon": "eye",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Statistics Location",
+          "description": "Open Marketing → Social Planner → Statistics when available."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Available Measurements",
+          "description": "Measurements may include: number of posts, likes, comments, followers, impressions, reach, shares, or other platform-specific activity."
+        },
+        {
+          "icon": "warning",
+          "color": "blue",
+          "title": "Platform Differences",
+          "description": "Not every platform supplies every measurement. Compare like with like."
+        }
+      ]
+    },
+    {
+      "title": "Three Review Questions",
+      "icon": "question",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Did each post publish correctly?",
+          "description": "Verify all scheduled posts published as intended."
+        },
+        {
+          "icon": "users",
+          "color": "purple",
+          "title": "Which post created the intended response?",
+          "description": "Identify which post type generated the best engagement or action."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "purple",
+          "title": "What will we repeat, change, or stop next week?",
+          "description": "Decide what to continue, adjust, or discontinue based on results."
+        }
+      ]
+    },
+    {
+      "title": "The Three-Post Week",
+      "icon": "calendar",
+      "color": "green",
+      "items": [
+        {
+          "icon": "help",
+          "color": "green",
+          "title": "Help",
+          "description": "Answer one customer question."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Proof",
+          "description": "Share a genuine result or useful example."
+        },
+        {
+          "icon": "mail",
+          "color": "green",
+          "title": "Invitation",
+          "description": "Offer one clear next step."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Fill the Weekly Planner",
+      "icon": "pencil",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "document",
+          "color": "amber",
+          "title": "Complete All Rows",
+          "description": "Add the platform, media, next action, date, time, and person responsible for checking the post for all three posts."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Review available statistics in Marketing → Social Planner → Statistics. Ask three questions: Did posts publish correctly? Which created the intended response? What to repeat, change, or stop? Use the three-post week framework: Help, Proof, and Invitation.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Review Statistics",
+      "description": "Open Marketing → Social Planner → Statistics and review available measurements."
+    },
+    {
+      "number": 2,
+      "title": "Answer Three Questions",
+      "description": "Did posts publish correctly? Which created the intended response? What to repeat, change, or stop?"
+    },
+    {
+      "number": 3,
+      "title": "Fill the Weekly Planner",
+      "description": "Complete the Three-Post Weekly Planner with platform, media, next action, date, time, and responsible person."
+    }
+  ],
+  "nextLessonTitle": "Module Complete",
+  "quizzes": [
+    {
+      "question": "Where are available Social Planner results found?",
+      "options": [
+        {
+          "option_text": "CRM → Statistics",
+          "is_correct": false
+        },
+        {
+          "option_text": "Marketing → Social Planner → Statistics",
+          "is_correct": true
+        },
+        {
+          "option_text": "Settings → Analytics",
+          "is_correct": false
+        },
+        {
+          "option_text": "Automation → Reports",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Available Social Planner results are found in Marketing → Social Planner → Statistics."
+    },
+    {
+      "question": "Why should similar posts be compared over several weeks?",
+      "options": [
+        {
+          "option_text": "One post can be affected by timing, topic, platform, or chance; several weeks show a more useful pattern",
+          "is_correct": true
+        },
+        {
+          "option_text": "It is required by LeadProspectrr",
+          "is_correct": false
+        },
+        {
+          "option_text": "It reduces the number of posts needed",
+          "is_correct": false
+        },
+        {
+          "option_text": "It automatically improves engagement",
+          "is_correct": false
+        }
+      ],
+      "explanation": "One post can be affected by timing, topic, platform, or chance. Comparing over several weeks reveals more useful patterns for decision-making."
+    },
+    {
+      "question": "What are the three posts in the weekly plan?",
+      "options": [
+        {
+          "option_text": "Help, Proof, and Invitation",
+          "is_correct": true
+        },
+        {
+          "option_text": "Image, Video, and Text",
+          "is_correct": false
+        },
+        {
+          "option_text": "Morning, Afternoon, and Evening",
+          "is_correct": false
+        },
+        {
+          "option_text": "Monday, Wednesday, and Friday",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The three posts in the weekly plan are Help (answer a question), Proof (share a result), and Invitation (offer a next step)."
+    }
+  ]
+}

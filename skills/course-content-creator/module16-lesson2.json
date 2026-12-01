@@ -1,0 +1,196 @@
+{
+  "lessonNumber": 2,
+  "slug": "connect-social-account",
+  "title": "Connect the Correct Social Account",
+  "moduleWeek": 16,
+  "moduleName": "Social Media Planner",
+  "learningGoal": "Connect one approved business account without selecting the wrong page or using an account with weak permissions.",
+  "sections": [
+    {
+      "title": "Before You Connect",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Correct Platform Login",
+          "description": "Ensure you have the correct login credentials for the social platform."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Correct Business Account",
+          "description": "Confirm you are connecting the right business account, not a personal one."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Admin or Publishing Permission",
+          "description": "Verify you have admin or publishing permission for the account."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Correct Destination",
+          "description": "Select the correct page, profile, channel, board, community, or location."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Business Approval",
+          "description": "Ensure you have business approval to connect and publish."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Location Timezone",
+          "description": "Check the LeadProspectrr location timezone for accurate scheduling."
+        }
+      ]
+    },
+    {
+      "title": "Connection Steps",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "purple",
+          "title": "Open Social Planner",
+          "description": "Go to Marketing → Social Planner."
+        },
+        {
+          "icon": "link",
+          "color": "purple",
+          "title": "Select + Socials",
+          "description": "Click the + Socials button to add a new connection."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Choose Platform and Sign In",
+          "description": "Choose the platform and sign in with the correct account."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Approve Permissions",
+          "description": "Approve the requested permissions for LeadProspectrr."
+        },
+        {
+          "icon": "location",
+          "color": "purple",
+          "title": "Select Destination",
+          "description": "Select the correct social destination from the list."
+        },
+        {
+          "icon": "eye",
+          "color": "purple",
+          "title": "Confirm Connection",
+          "description": "Confirm the connection appears in Social Planner."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Complete a Connection Record",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Record Details",
+          "description": "Platform: __________________, Connected destination: __________________, Account owner: __________________, Person with publishing permission: __________________, Date connected: __________________, Next permission check: __________________"
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Before connecting, confirm correct login, business account, admin or publishing permission, correct destination, business approval, and timezone. Record the connection details for future reference and permission checks.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Check Prerequisites",
+      "description": "Confirm you have correct login, business account, publishing permission, and business approval."
+    },
+    {
+      "number": 2,
+      "title": "Connect the Account",
+      "description": "Follow the connection steps to link your social account to LeadProspectrr."
+    },
+    {
+      "number": 3,
+      "title": "Record Connection Details",
+      "description": "Document the platform, destination, owner, permissions, date, and next check date."
+    }
+  ],
+  "nextLessonTitle": "Build One Useful Post",
+  "quizzes": [
+    {
+      "question": "What permission is normally needed before LeadProspectrr can publish?",
+      "options": [
+        {
+          "option_text": "Viewer permission",
+          "is_correct": false
+        },
+        {
+          "option_text": "Admin or publishing permission",
+          "is_correct": true
+        },
+        {
+          "option_text": "No permission is needed",
+          "is_correct": false
+        },
+        {
+          "option_text": "Billing permission only",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Admin or publishing permission is required for LeadProspectrr to publish posts on your behalf."
+    },
+    {
+      "question": "What should you do if the correct business page does not appear?",
+      "options": [
+        {
+          "option_text": "Select any page and fix it later",
+          "is_correct": false
+        },
+        {
+          "option_text": "Check the platform login, role, ownership, and publishing permissions",
+          "is_correct": true
+        },
+        {
+          "option_text": "Skip this platform and try another",
+          "is_correct": false
+        },
+        {
+          "option_text": "Contact LeadProspectrr support immediately",
+          "is_correct": false
+        }
+      ],
+      "explanation": "If the correct page does not appear, check your platform login, role, ownership, and publishing permissions before proceeding."
+    },
+    {
+      "question": "Why should the connected destination be recorded?",
+      "options": [
+        {
+          "option_text": "It helps the business check ownership, access, and connection details later",
+          "is_correct": true
+        },
+        {
+          "option_text": "It is required by LeadProspectrr terms of service",
+          "is_correct": false
+        },
+        {
+          "option_text": "It automatically schedules posts",
+          "is_correct": false
+        },
+        {
+          "option_text": "It increases post engagement",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Recording the connected destination helps the business check ownership, access, and connection details later, especially when permissions expire or team members change."
+    }
+  ]
+}

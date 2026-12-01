@@ -1,0 +1,214 @@
+{
+  "lessonNumber": 1,
+  "slug": "understand-reputation-area",
+  "title": "Understand the Reputation Area",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Know what Reputation Management contains and how each part supports the customer-feedback process.",
+  "sections": [
+    {
+      "title": "Main Areas",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Overview",
+          "description": "See ratings, totals, recent reviews, and activity."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Requests",
+          "description": "Send and track review requests."
+        },
+        {
+          "icon": "chat",
+          "color": "blue",
+          "title": "Reviews",
+          "description": "Read and respond to connected reviews."
+        },
+        {
+          "icon": "image",
+          "color": "blue",
+          "title": "Widgets",
+          "description": "Prepare genuine reviews for display on a website."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Settings → Review Link",
+          "description": "Choose the main destination used in requests."
+        }
+      ]
+    },
+    {
+      "title": "The Review Journey",
+      "icon": "checklist",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Complete Service",
+          "description": "Finish the promised service or client milestone."
+        },
+        {
+          "icon": "mail",
+          "color": "purple",
+          "title": "Send Request",
+          "description": "Send a short request for honest feedback."
+        },
+        {
+          "icon": "link",
+          "color": "purple",
+          "title": "Customer Opens Link",
+          "description": "The customer opens the review link."
+        },
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Customer Writes Review",
+          "description": "The customer chooses whether and what to write."
+        },
+        {
+          "icon": "eye",
+          "color": "purple",
+          "title": "Monitor and Respond",
+          "description": "The business monitors and responds to feedback."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "purple",
+          "title": "Learn and Improve",
+          "description": "Look for patterns and make service changes when needed."
+        },
+        {
+          "icon": "image",
+          "color": "purple",
+          "title": "Display Feedback",
+          "description": "Genuine feedback may be displayed on the website."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Map Your Review Journey",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Speaker Example",
+          "description": "Trigger: keynote completed and event organiser confirms delivery. Reviewer: organiser or authorised buyer. Next step: send a thank-you and honest-review request."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Coach Example",
+          "description": "Trigger: client completes a programme milestone. Reviewer: the client. Next step: request honest feedback without asking for a particular rating."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Consultant Example",
+          "description": "Trigger: final deliverable accepted. Reviewer: project sponsor or client contact. Next step: send the request and record lessons from the response."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Service Business Example",
+          "description": "Trigger: job marked complete. Reviewer: the customer who received the service. Next step: request feedback and respond promptly."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "The Reputation area contains Overview, Requests, Reviews, Widgets, and Settings → Review Link. The review journey starts when service is complete and ends with learning from feedback and displaying genuine reviews.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Navigate to Reputation",
+      "description": "Open Reputation in LeadProspectrr and explore all five main areas."
+    },
+    {
+      "number": 2,
+      "title": "Map Your Review Journey",
+      "description": "Write down: the completion event, the reviewer, who sends the request, who responds, and the expected response time."
+    },
+    {
+      "number": 3,
+      "title": "Review the Journey Steps",
+      "description": "Familiarize yourself with the seven steps from service completion to displaying feedback."
+    }
+  ],
+  "nextLessonTitle": "Connect and Test the Review Destination",
+  "quizzes": [
+    {
+      "question": "Which area is used to send and track review requests?",
+      "options": [
+        {
+          "option_text": "Reputation → Overview",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": true
+        },
+        {
+          "option_text": "Reputation → Reviews",
+          "is_correct": false
+        },
+        {
+          "option_text": "Settings → General",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Reputation → Requests is where you send and track review requests to customers."
+    },
+    {
+      "question": "Where is the main review link set?",
+      "options": [
+        {
+          "option_text": "Reputation → Widgets",
+          "is_correct": false
+        },
+        {
+          "option_text": "Settings → Review Link",
+          "is_correct": true
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": false
+        },
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The main review link is set in Settings → Review Link, which determines where customers go when they click the review link."
+    },
+    {
+      "question": "What should happen before a review request is sent?",
+      "options": [
+        {
+          "option_text": "The service or chosen customer milestone should be completed and the review destination tested.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The customer should be asked what rating they will give.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The business should wait at least 30 days.",
+          "is_correct": false
+        },
+        {
+          "option_text": "A payment must be processed first.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Before sending a review request, the service should be complete and the review destination (link) should be tested to ensure it works correctly."
+    }
+  ]
+}

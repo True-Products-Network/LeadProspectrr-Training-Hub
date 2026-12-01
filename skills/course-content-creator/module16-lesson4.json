@@ -1,0 +1,220 @@
+{
+  "lessonNumber": 4,
+  "slug": "adapt-preview-schedule",
+  "title": "Adapt, Preview, and Schedule",
+  "moduleWeek": 16,
+  "moduleName": "Social Media Planner",
+  "learningGoal": "Adjust one idea for more than one platform and schedule it at the correct time.",
+  "sections": [
+    {
+      "title": "Adapt by Channel",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Caption Length",
+          "description": "Adjust caption length to fit each platform's limits and best practices."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Opening Line",
+          "description": "Tailor the opening line to match the platform's tone and audience."
+        },
+        {
+          "icon": "tag",
+          "color": "blue",
+          "title": "Hashtags",
+          "description": "Add or adjust hashtags based on platform conventions."
+        },
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Mentions",
+          "description": "Include relevant mentions where appropriate for the platform."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Link Placement",
+          "description": "Place links where they work best on each platform."
+        },
+        {
+          "icon": "image",
+          "color": "blue",
+          "title": "Image or Video Format",
+          "description": "Use the correct image or video format for each platform."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Available Post Type",
+          "description": "Choose the post type supported by each platform."
+        }
+      ]
+    },
+    {
+      "title": "Scheduling Steps",
+      "icon": "clock",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "eye",
+          "color": "purple",
+          "title": "Preview Each Channel",
+          "description": "Preview how the post looks on each selected platform."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Wait for Media Uploads",
+          "description": "Ensure all media uploads finish before scheduling."
+        },
+        {
+          "icon": "clock",
+          "color": "purple",
+          "title": "Select Schedule Post",
+          "description": "Click Schedule Post to set a future publish time."
+        },
+        {
+          "icon": "settings",
+          "color": "purple",
+          "title": "Check Timezone",
+          "description": "Verify the LeadProspectrr location timezone is correct."
+        },
+        {
+          "icon": "calendar",
+          "color": "purple",
+          "title": "Choose Date and Time",
+          "description": "Select the best date and time for your audience."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Review Everything",
+          "description": "Review account, wording, media, link, date, and time before confirming."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Schedule and Verify",
+          "description": "Schedule the post and find it on the calendar to confirm."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Create Two Channel Versions",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "LinkedIn Version",
+          "description": "Prepare a LinkedIn version with a professional opening and context."
+        },
+        {
+          "icon": "image",
+          "color": "green",
+          "title": "Instagram or Facebook Version",
+          "description": "Prepare a shorter opening and suitable media for Instagram or Facebook."
+        },
+        {
+          "icon": "clock",
+          "color": "green",
+          "title": "Schedule Both",
+          "description": "Schedule both versions to a test or approved live account."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "When posting to multiple platforms, adapt caption length, opening line, hashtags, mentions, link placement, and media format for each channel. Always wait for media uploads to finish and check the timezone before scheduling.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Enable Channel Customisation",
+      "description": "Turn on channel customisation when selecting multiple platforms."
+    },
+    {
+      "number": 2,
+      "title": "Adapt for Each Platform",
+      "description": "Adjust wording, hashtags, mentions, and media for each selected channel."
+    },
+    {
+      "number": 3,
+      "title": "Schedule and Verify",
+      "description": "Choose date and time, review all details, schedule, and confirm on the calendar."
+    }
+  ],
+  "nextLessonTitle": "Manage Posts and Fix Problems",
+  "quizzes": [
+    {
+      "question": "What must finish before switching channels or changing channel options?",
+      "options": [
+        {
+          "option_text": "Media uploading",
+          "is_correct": true
+        },
+        {
+          "option_text": "Comment approval",
+          "is_correct": false
+        },
+        {
+          "option_text": "Payment processing",
+          "is_correct": false
+        },
+        {
+          "option_text": "Account verification",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Media uploading must finish before switching channels or changing channel options to ensure all platforms receive the correct media."
+    },
+    {
+      "question": "Which setting should be checked before choosing the scheduled hour?",
+      "options": [
+        {
+          "option_text": "The LeadProspectrr location timezone",
+          "is_correct": true
+        },
+        {
+          "option_text": "The user's password",
+          "is_correct": false
+        },
+        {
+          "option_text": "The browser language",
+          "is_correct": false
+        },
+        {
+          "option_text": "The screen resolution",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The LeadProspectrr location timezone must be checked before scheduling to ensure posts publish at the intended local time."
+    },
+    {
+      "question": "Should every platform version always use identical wording?",
+      "options": [
+        {
+          "option_text": "Yes, identical wording is required",
+          "is_correct": false
+        },
+        {
+          "option_text": "No, wording and media should fit each platform",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only if the post is an advertisement",
+          "is_correct": false
+        },
+        {
+          "option_text": "Yes, but hashtags can differ",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The idea may remain the same, but wording and media should fit each platform's audience, format, and best practices."
+    }
+  ]
+}

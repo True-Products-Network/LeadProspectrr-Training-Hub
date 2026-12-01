@@ -1,0 +1,211 @@
+[
+  {
+    "lessonNumber": 3,
+    "slug": "contact-vs-opportunity-fields",
+    "title": "Contact Fields vs Opportunity Fields",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Learn to put information in the correct place by understanding the difference between Contact and Opportunity fields.",
+    "sections": [
+      {
+        "title": "Contact Fields",
+        "icon": "user",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "user",
+            "color": "blue",
+            "title": "For the Person",
+            "description": "Contact fields are for the person. They describe attributes of the individual that stay with them across all deals."
+          },
+          {
+            "icon": "cake",
+            "color": "pink",
+            "title": "Examples",
+            "description": "Birthday, Lead source, Service interest, Preferred contact method, Referral source."
+          }
+        ]
+      },
+      {
+        "title": "Opportunity Fields",
+        "icon": "target",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "For the Deal",
+            "description": "Opportunity fields are for the deal. They describe attributes of a specific transaction or opportunity."
+          },
+          {
+            "icon": "dollar",
+            "color": "green",
+            "title": "Examples",
+            "description": "Proposal amount, Budget, Event date, Close target date, Deal-specific notes."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Contact fields describe the person. Opportunity fields describe the deal. Keep them separate for a cleaner CRM setup.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Audit Your Current Fields",
+        "description": "Review your existing Custom Fields. Identify any that are on contacts but should be on opportunities, or vice versa."
+      },
+      {
+        "number": 2,
+        "title": "Create Field Plan",
+        "description": "A coach sells one-to-one coaching, group coaching, and VIP days. Create 3 Contact fields and 3 Opportunity fields that would make sense."
+      },
+      {
+        "number": 3,
+        "title": "Fix Misplaced Fields",
+        "description": "If you find fields in the wrong place, plan how to move them to the correct record type."
+      }
+    ],
+    "nextLessonTitle": "How to Create and Use Custom Fields",
+    "quizzes": [
+      {
+        "question": "Where should you store a client's birthday?",
+        "options": [
+          { "option_text": "On the opportunity", "is_correct": false },
+          { "option_text": "On the contact", "is_correct": true },
+          { "option_text": "In a Custom Value", "is_correct": false },
+          { "option_text": "In a tag", "is_correct": false }
+        ],
+        "explanation": "A birthday is an attribute of the person, not the deal. It stays with the contact across all opportunities."
+      },
+      {
+        "question": "Where should you store a proposal amount?",
+        "options": [
+          { "option_text": "On the contact", "is_correct": false },
+          { "option_text": "On the opportunity", "is_correct": true },
+          { "option_text": "In a Custom Value", "is_correct": false },
+          { "option_text": "In the contact's first name", "is_correct": false }
+        ],
+        "explanation": "Proposal amount is specific to a particular deal. A contact might have multiple opportunities with different amounts."
+      },
+      {
+        "question": "Why shouldn't you put deal information on contacts just because it's easier?",
+        "options": [
+          { "option_text": "Because it makes the contact record too long", "is_correct": false },
+          { "option_text": "Because a contact can have multiple deals, and the data will get mixed up", "is_correct": true },
+          { "option_text": "Because you can't use contact fields in workflows", "is_correct": false },
+          { "option_text": "Because it's not allowed", "is_correct": false }
+        ],
+        "explanation": "When you put deal-specific information on a contact with multiple deals, the data gets confused."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 4,
+    "slug": "create-use-custom-fields",
+    "title": "How to Create and Use Custom Fields",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Learn the simple setup process for creating Custom Fields in LeadProspectrr.",
+    "sections": [
+      {
+        "title": "Creating Custom Fields",
+        "icon": "settings",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "arrow-right",
+            "color": "blue",
+            "title": "Step 1: Go to Settings",
+            "description": "Navigate to Settings → Custom Fields."
+          },
+          {
+            "icon": "plus",
+            "color": "green",
+            "title": "Step 2: Add Field",
+            "description": "Click Add Field to start creating a new field."
+          },
+          {
+            "icon": "list",
+            "color": "purple",
+            "title": "Step 3: Choose Record Type",
+            "description": "Choose the right object or record type (Contact, Opportunity, etc.)."
+          },
+          {
+            "icon": "tag",
+            "color": "cyan",
+            "title": "Step 4: Name the Field",
+            "description": "Name the field clearly so everyone understands what it's for."
+          },
+          {
+            "icon": "box",
+            "color": "amber",
+            "title": "Step 5: Choose Field Type",
+            "description": "Select the appropriate field type (text, number, date, dropdown, etc.)."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Step 6: Save",
+            "description": "Save the field to make it available throughout the system."
+          },
+          {
+            "icon": "play",
+            "color": "indigo",
+            "title": "Step 7: Use It",
+            "description": "Use it in forms, records, workflows, and filters."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Creating Custom Fields is a simple 7-step process. The key is choosing the right record type and field type for your data.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Navigate to Custom Fields",
+        "description": "Go to Settings → Custom Fields and review the current fields in your account."
+      },
+      {
+        "number": 2,
+        "title": "Create Your First Field",
+        "description": "Create a field called Service Interested In and decide what field type it should be (text, dropdown, etc.)."
+      },
+      {
+        "number": 3,
+        "title": "Test Your Field",
+        "description": "Add the field to a contact record and test using it in a form or workflow."
+      }
+    ],
+    "nextLessonTitle": "How to Create and Use Custom Values",
+    "quizzes": [
+      {
+        "question": "What is the first step to create a Custom Field?",
+        "options": [
+          { "option_text": "Click on a contact record", "is_correct": false },
+          { "option_text": "Go to Settings → Custom Fields", "is_correct": true },
+          { "option_text": "Open a workflow", "is_correct": false },
+          { "option_text": "Create a form", "is_correct": false }
+        ],
+        "explanation": "To create a Custom Field, you start by navigating to Settings → Custom Fields in the main menu."
+      },
+      {
+        "question": "When creating a Custom Field, why is choosing the right record type important?",
+        "options": [
+          { "option_text": "It affects the color of the field", "is_correct": false },
+          { "option_text": "It determines where the field can be used and what data it stores", "is_correct": true },
+          { "option_text": "It changes the field name", "is_correct": false },
+          { "option_text": "It's not important", "is_correct": false }
+        ],
+        "explanation": "Choosing the right record type determines where the field appears and what kind of records it can store data for."
+      },
+      {
+        "question": "Where can you use Custom Fields after creating them?",
+        "options": [
+          { "option_text": "Only on contact records", "is_correct": false },
+          { "option_text": "In forms, records, workflows, and filters", "is_correct": true },
+          { "option_text": "Only in emails", "is_correct": false },
+          { "option_text": "Only by admins", "is_correct": false }
+        ],
+        "explanation": "Once created, Custom Fields can be used throughout the system—in forms, records, workflows, filters, and more."
+      }
+    ]
+  }
+]

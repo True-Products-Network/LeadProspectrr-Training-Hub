@@ -1,0 +1,166 @@
+{
+  "lessonNumber": 2,
+  "slug": "plan-template-before-building",
+  "title": "Plan the Template Before Building",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Decide what belongs in the template, what changes for each contact, and who must complete each field.",
+  "sections": [
+    {
+      "title": "Three Types of Information",
+      "icon": "document",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Fixed Information",
+          "description": "Stays the same in most copies: business name, contact details, standard service description, standard terms, general responsibilities."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Changing Information",
+          "description": "Changes for each client or project: client name, service or package, price, start date, delivery date, project details."
+        },
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Action Fields",
+          "description": "Must be completed by a person: signature, signature date, initials, checkbox, text box, payment information."
+        }
+      ]
+    },
+    {
+      "title": "Field Ownership",
+      "icon": "settings",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Correct Assignment",
+          "description": "Every action field must belong to the correct signer. A client should not receive the sender's signature field."
+        },
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Common Error",
+          "description": "A team member should not receive the client's fields. Field ownership is the most common setup error."
+        }
+      ]
+    },
+    {
+      "title": "Planning Worksheet",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Template Details",
+          "description": "Write down: template name, purpose, sending point, recipient, signer or signers."
+        },
+        {
+          "icon": "pencil",
+          "color": "green",
+          "title": "Content Details",
+          "description": "List: fixed information, changing information, required fields."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Next Action",
+          "description": "Define the next action after completion: onboarding, scheduling, payment, etc."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "The client's name should become a custom value, not standard legal wording. Every fillable field must have the correct owner so the right person can see and complete it. Legal terms should be reviewed by a qualified attorney before use with clients.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Complete the Planning Worksheet",
+      "description": "Write down template name, purpose, sending point, recipient, signers, fixed information, changing information, required fields, and next action."
+    },
+    {
+      "number": 2,
+      "title": "Identify Fixed vs Changing Information",
+      "description": "Review your current document and categorize each piece of information as fixed or changing."
+    },
+    {
+      "number": 3,
+      "title": "Assign Field Ownership",
+      "description": "For every action field, clearly identify which signer must complete it."
+    }
+  ],
+  "nextLessonTitle": "Build the Template",
+  "quizzes": [
+    {
+      "question": "Which information should become a custom value: standard legal wording or the client's name?",
+      "options": [
+        {
+          "option_text": "Standard legal wording",
+          "is_correct": false
+        },
+        {
+          "option_text": "The client's name",
+          "is_correct": true
+        },
+        {
+          "option_text": "Both should be custom values",
+          "is_correct": false
+        },
+        {
+          "option_text": "Neither should be custom values",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The client's name is changing information that should be a custom value. Standard legal wording is fixed information that stays the same."
+    },
+    {
+      "question": "Why must each fillable field have the correct owner?",
+      "options": [
+        {
+          "option_text": "To make the document look more professional",
+          "is_correct": false
+        },
+        {
+          "option_text": "The correct person must be able to see and complete the field",
+          "is_correct": true
+        },
+        {
+          "option_text": "To reduce the number of fields in the document",
+          "is_correct": false
+        },
+        {
+          "option_text": "To automatically fill in the field data",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Field ownership ensures the correct signer receives and can complete their assigned fields. A client should not receive the sender's signature field."
+    },
+    {
+      "question": "Who should review legal terms before the template is used with clients?",
+      "options": [
+        {
+          "option_text": "The marketing team",
+          "is_correct": false
+        },
+        {
+          "option_text": "A qualified attorney",
+          "is_correct": true
+        },
+        {
+          "option_text": "The sales team",
+          "is_correct": false
+        },
+        {
+          "option_text": "No review is necessary",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A qualified attorney should review all legal terms before templates are used with clients. This module teaches the software process, not legal advice."
+    }
+  ]
+}

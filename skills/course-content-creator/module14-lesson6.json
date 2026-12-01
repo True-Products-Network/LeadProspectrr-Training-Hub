@@ -1,0 +1,172 @@
+{
+  "lessonNumber": 6,
+  "slug": "add-simple-workflow",
+  "title": "Add a Simple Workflow",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Decide whether a workflow should create, send, or follow up on the document.",
+  "sections": [
+    {
+      "title": "Start Manually",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Template Tested",
+          "description": "Use the process manually until the template has passed a full test."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Trigger is Clear",
+          "description": "The trigger for sending the document is clearly defined."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Contact Has Email",
+          "description": "The correct contact always has a valid email address."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Rules and Next Action Known",
+          "description": "The sender and signer rules are correct, and the next action is known."
+        }
+      ]
+    },
+    {
+      "title": "Workflow Example",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "tag",
+          "color": "purple",
+          "title": "Trigger",
+          "description": "Opportunity moves to 'Proposal Approved'."
+        },
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Action",
+          "description": "Send Documents and Contracts using the Consulting Agreement — Standard template."
+        },
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Sending Mode",
+          "description": "Create as Draft for team review before sending."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Next Action",
+          "description": "Notify the assigned user. After team checks the draft, it can be sent manually."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Draw the Automation",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "lightbulb",
+          "color": "green",
+          "title": "Complete the Sentence",
+          "description": "When [trigger] happens, LeadProspectrr should create/send [document]. If it is completed, the next step is [action]. If it is not completed after [days] days, [follow-up] should happen."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Start manually until the template is tested, the trigger is clear, contacts have email addresses, and the next action is known. A workflow can create a draft instead of sending directly to let a person check client details and terms before the document goes out. A valid email address is required before a document can be sent correctly.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Check Prerequisites",
+      "description": "Ensure template is tested, trigger is clear, contact has valid email, and next action is known."
+    },
+    {
+      "number": 2,
+      "title": "Map Your Workflow",
+      "description": "Complete the sentence: When [trigger] happens, create/send [document]. If completed, next step is [action]. If not completed after [days], [follow-up] should happen."
+    },
+    {
+      "number": 3,
+      "title": "Decide on Draft vs Direct Send",
+      "description": "Choose whether the workflow should create a draft for review or send directly."
+    }
+  ],
+  "nextLessonTitle": "Module Complete",
+  "quizzes": [
+    {
+      "question": "Name two possible workflow triggers for a document.",
+      "options": [
+        {
+          "option_text": "A tag being added or an opportunity stage changing",
+          "is_correct": true
+        },
+        {
+          "option_text": "The user logging in or logging out",
+          "is_correct": false
+        },
+        {
+          "option_text": "A calendar event starting or ending",
+          "is_correct": false
+        },
+        {
+          "option_text": "A payment being received or refunded",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Common triggers include a tag being added to a contact or an opportunity stage changing, such as moving to 'Proposal Approved'."
+    },
+    {
+      "question": "Why might a workflow create a draft instead of sending directly?",
+      "options": [
+        {
+          "option_text": "To let a person check client details and terms before the document goes out",
+          "is_correct": true
+        },
+        {
+          "option_text": "To save storage space in LeadProspectrr",
+          "is_correct": false
+        },
+        {
+          "option_text": "To prevent the document from being signed",
+          "is_correct": false
+        },
+        {
+          "option_text": "To automatically delete the document after review",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Creating a draft allows a team member to review client details and terms before the document is actually sent to the client."
+    },
+    {
+      "question": "What contact detail is required before a document can be sent correctly through the workflow?",
+      "options": [
+        {
+          "option_text": "A valid email address",
+          "is_correct": true
+        },
+        {
+          "option_text": "A phone number",
+          "is_correct": false
+        },
+        {
+          "option_text": "A mailing address",
+          "is_correct": false
+        },
+        {
+          "option_text": "A social media profile",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A valid email address is required for the contact to receive the secure link and complete the document."
+    }
+  ]
+}

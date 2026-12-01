@@ -1,0 +1,708 @@
+[
+  {
+    "lessonNumber": 1,
+    "slug": "think-like-a-shopkeeper",
+    "title": "Think Like a Shopkeeper",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Define the purpose of your store and select one offer to sell.",
+    "sections": [
+      {
+        "title": "What Is an Online Store?",
+        "icon": "lightbulb",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "info",
+            "color": "blue",
+            "title": "Browse, Cart, Pay",
+            "description": "An online store is where visitors browse your offer, add something to a cart, and pay."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Fulfillment Still Required",
+            "description": "After payment, someone still has to provide the file, service, appointment, course access, or physical product."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "Start with One Offer",
+            "description": "One well-tested product is more useful than ten unfinished listings."
+          }
+        ]
+      },
+      {
+        "title": "Examples by Business Type",
+        "icon": "users",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "video",
+            "color": "purple",
+            "title": "Speaker \u2014 $19 Workbook",
+            "description": "PDF download accompanying a keynote presentation."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Coach \u2014 $99 Intro Package",
+            "description": "Introductory coaching package with booking instructions or automation."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Consultant \u2014 $249 Assessment",
+            "description": "Paid business assessment with intake form and appointment scheduling."
+          },
+          {
+            "icon": "star",
+            "color": "rose",
+            "title": "Trainer \u2014 $49 Workshop Ticket",
+            "description": "Workshop ticket or replay with event instructions and access workflow."
+          }
+        ]
+      },
+      {
+        "title": "Product Passport Exercise",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Product Name",
+            "description": "What will you call your offer?"
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Who Is It For?",
+            "description": "Define your target buyer clearly."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "Specific Result",
+            "description": "What specific outcome does it help with?"
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Delivery Method",
+            "description": "Digital download, service/access, or physical fulfillment?"
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Your first store needs one clear offer that can be explained in two sentences. If you cannot describe what the customer gets, they will not buy it.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Choose your business type and starter product",
+        "description": "Speaker, Coach, Consultant, Trainer, or Service Business."
+      },
+      {
+        "number": 2,
+        "title": "Complete the Product Passport",
+        "description": "Name, audience, result, deliverables, price, and delivery method."
+      },
+      {
+        "number": 3,
+        "title": "Test your clarity",
+        "description": "Can you tell a visitor what they get before asking them to pay?"
+      }
+    ],
+    "nextLessonTitle": "Create the Store",
+    "quizzes": [
+      {
+        "question": "What is the most important rule for your first online store?",
+        "options": [
+          {
+            "option_text": "Offer the lowest price in your market",
+            "is_correct": false
+          },
+          {
+            "option_text": "Start with one well-tested product",
+            "is_correct": true
+          },
+          {
+            "option_text": "Copy your competitor's entire catalog",
+            "is_correct": false
+          },
+          {
+            "option_text": "List as many products as possible",
+            "is_correct": false
+          }
+        ],
+        "explanation": "One well-tested product is more useful than ten unfinished listings. Focus on clarity and quality first."
+      },
+      {
+        "question": "Which of these is a good starter product for a coach?",
+        "options": [
+          {
+            "option_text": "A free consultation with no clear next step",
+            "is_correct": false
+          },
+          {
+            "option_text": "A $2,000 year-long programme",
+            "is_correct": false
+          },
+          {
+            "option_text": "A $5 e-book about general wellness",
+            "is_correct": false
+          },
+          {
+            "option_text": "A $99 introductory coaching package with booking instructions",
+            "is_correct": true
+          }
+        ],
+        "explanation": "A $99 introductory coaching package is a clear, testable offer with defined delivery through booking instructions or automation."
+      },
+      {
+        "question": "What must you be able to explain before asking visitors to pay?",
+        "options": [
+          {
+            "option_text": "What the customer receives after purchase",
+            "is_correct": true
+          },
+          {
+            "option_text": "Your personal credentials and degrees",
+            "is_correct": false
+          },
+          {
+            "option_text": "Your competitor's weaknesses",
+            "is_correct": false
+          },
+          {
+            "option_text": "Your entire business history",
+            "is_correct": false
+          }
+        ],
+        "explanation": "You must be able to tell a visitor what they get before asking them to pay. Clarity builds trust and drives conversions."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 2,
+    "slug": "create-the-store",
+    "title": "Create the Store",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Locate and initialise the online store in LeadProspectrr.",
+    "sections": [
+      {
+        "title": "Finding the Stores Menu",
+        "icon": "search",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "settings",
+            "color": "blue",
+            "title": "Log Into Your Sub-Account",
+            "description": "Use the correct LeadProspectrr business account."
+          },
+          {
+            "icon": "link",
+            "color": "indigo",
+            "title": "Navigate to Sites \u2192 Stores",
+            "description": "Open the Stores section from the left sidebar."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Create a New Store",
+            "description": "Use the available creation or guided setup option."
+          }
+        ]
+      },
+      {
+        "title": "Store Setup Basics",
+        "icon": "settings",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Name Your Store",
+            "description": "The store name is for your business identification."
+          },
+          {
+            "icon": "image",
+            "color": "purple",
+            "title": "Choose an Initial Layout",
+            "description": "Select a starting design that fits your brand."
+          },
+          {
+            "icon": "eye",
+            "color": "cyan",
+            "title": "Open the Store Builder",
+            "description": "Identify pages and settings before making changes."
+          }
+        ]
+      },
+      {
+        "title": "Important Distinctions",
+        "icon": "info",
+        "color": "green",
+        "items": [
+          {
+            "icon": "warning",
+            "color": "rose",
+            "title": "Store Name vs Domain",
+            "description": "A store name is for your business; a domain is the web address customers visit."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Save, Do Not Publish",
+            "description": "Save progress regularly. Do not publish an unfinished store."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "The Stores menu lives under Sites \u2192 Stores. A store name and a domain are different decisions\u2014do not confuse them.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Open Sites \u2192 Stores",
+        "description": "Navigate to the Stores section in your LeadProspectrr account."
+      },
+      {
+        "number": 2,
+        "title": "Create a new store",
+        "description": "Name it and choose an initial layout."
+      },
+      {
+        "number": 3,
+        "title": "Explore the Store Builder",
+        "description": "Identify pages and settings. Save progress without publishing."
+      }
+    ],
+    "nextLessonTitle": "Add Your First Product",
+    "quizzes": [
+      {
+        "question": "Where do you find the online store feature in LeadProspectrr?",
+        "options": [
+          {
+            "option_text": "Sites \u2192 Stores",
+            "is_correct": true
+          },
+          {
+            "option_text": "Payments \u2192 Products",
+            "is_correct": false
+          },
+          {
+            "option_text": "Marketing \u2192 Campaigns",
+            "is_correct": false
+          },
+          {
+            "option_text": "Contacts \u2192 Smart Lists",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The online store feature is located under Sites \u2192 Stores in the left sidebar."
+      },
+      {
+        "question": "What is the difference between a store name and a domain?",
+        "options": [
+          {
+            "option_text": "A store name is for your business; a domain is the web address customers visit",
+            "is_correct": true
+          },
+          {
+            "option_text": "A domain is only needed for physical stores",
+            "is_correct": false
+          },
+          {
+            "option_text": "A store name appears on customer receipts",
+            "is_correct": false
+          },
+          {
+            "option_text": "They are the same thing",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A store name identifies your business internally; a domain is the public web address customers will use to visit your store."
+      },
+      {
+        "question": "What should you do before publishing your store?",
+        "options": [
+          {
+            "option_text": "Save progress and finish all setup first",
+            "is_correct": true
+          },
+          {
+            "option_text": "Add 100 products before publishing",
+            "is_correct": false
+          },
+          {
+            "option_text": "Share the link on social media",
+            "is_correct": false
+          },
+          {
+            "option_text": "Publish immediately to secure the URL",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Save progress regularly but do not publish an unfinished store. Complete setup and testing before going live."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 3,
+    "slug": "add-your-first-product",
+    "title": "Add Your First Product",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Create a saleable product record and make it available in the store.",
+    "sections": [
+      {
+        "title": "Creating a Product",
+        "icon": "document",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "link",
+            "color": "blue",
+            "title": "Go to Payments \u2192 Products",
+            "description": "Navigate to the Products section under Payments."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Choose Create Product",
+            "description": "Start a new product record."
+          },
+          {
+            "icon": "pencil",
+            "color": "indigo",
+            "title": "Enter Product Name",
+            "description": "Use a clear, benefit-led name."
+          }
+        ]
+      },
+      {
+        "title": "Product Details",
+        "icon": "settings",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "image",
+            "color": "purple",
+            "title": "Add Product Image",
+            "description": "Use an accurate image or cover that represents your offer."
+          },
+          {
+            "icon": "tag",
+            "color": "cyan",
+            "title": "Set Price and Currency",
+            "description": "Choose one-time or recurring, amount and currency."
+          },
+          {
+            "icon": "settings",
+            "color": "indigo",
+            "title": "Delivery Settings",
+            "description": "Select the appropriate product and delivery settings."
+          }
+        ]
+      },
+      {
+        "title": "Description Template",
+        "icon": "pencil",
+        "color": "green",
+        "items": [
+          {
+            "icon": "info",
+            "color": "blue",
+            "title": "Benefit-Led Description",
+            "description": "For [audience], this [product] helps [specific outcome]. You'll receive [deliverables]. After purchase, [what happens next]."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Include in Online Store",
+            "description": "Enable this setting so the product appears in your storefront."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A product must have a clear name, image, price, and description\u2014and it must be included in the online store\u2014to appear on your storefront.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Go to Payments \u2192 Products \u2192 Create Product",
+        "description": "Start a new product record."
+      },
+      {
+        "number": 2,
+        "title": "Fill in name, description, image, and price",
+        "description": "Use the benefit-led description template."
+      },
+      {
+        "number": 3,
+        "title": "Enable Include in Online Store",
+        "description": "Save and confirm the item appears in the Store Builder."
+      }
+    ],
+    "nextLessonTitle": "Make the Shop Easy to Use",
+    "quizzes": [
+      {
+        "question": "Where do you create a product in LeadProspectrr?",
+        "options": [
+          {
+            "option_text": "Marketing \u2192 Social Planner",
+            "is_correct": false
+          },
+          {
+            "option_text": "Payments \u2192 Products",
+            "is_correct": true
+          },
+          {
+            "option_text": "Sites \u2192 Stores",
+            "is_correct": false
+          },
+          {
+            "option_text": "Automation \u2192 Workflows",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Products are created under Payments \u2192 Products, separate from the store builder."
+      },
+      {
+        "question": "What setting must be enabled for a product to appear in your store?",
+        "options": [
+          {
+            "option_text": "Include in Online Store",
+            "is_correct": true
+          },
+          {
+            "option_text": "Set as Subscription",
+            "is_correct": false
+          },
+          {
+            "option_text": "Mark as Featured",
+            "is_correct": false
+          },
+          {
+            "option_text": "Enable Reviews",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The Include in Online Store setting must be enabled for the product to appear in your storefront."
+      },
+      {
+        "question": "What should a product description include?",
+        "options": [
+          {
+            "option_text": "Only the product name and price",
+            "is_correct": false
+          },
+          {
+            "option_text": "Your company's full history",
+            "is_correct": false
+          },
+          {
+            "option_text": "Audience, outcome, deliverables, and what happens after purchase",
+            "is_correct": true
+          },
+          {
+            "option_text": "A list of all your other products",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A benefit-led description covers who it is for, what outcome it delivers, what the customer receives, and what happens after purchase."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 4,
+    "slug": "make-shop-easy-to-use",
+    "title": "Make the Shop Easy to Use",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Check the main customer-facing store pages and branding.",
+    "sections": [
+      {
+        "title": "The Five-Room Store Tour",
+        "icon": "eye",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "search",
+            "color": "blue",
+            "title": "Products List",
+            "description": "Visitors browse your items here."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Product Details",
+            "description": "Visitors review the particular offer."
+          },
+          {
+            "icon": "checklist",
+            "color": "amber",
+            "title": "Cart",
+            "description": "Customers see their selections."
+          },
+          {
+            "icon": "tag",
+            "color": "purple",
+            "title": "Checkout",
+            "description": "Customers enter details and pay."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Thank You",
+            "description": "Order confirmation and next steps."
+          }
+        ]
+      },
+      {
+        "title": "Branding and Design",
+        "icon": "image",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "image",
+            "color": "purple",
+            "title": "Apply Your Logo",
+            "description": "Use your brand logo consistently across all pages."
+          },
+          {
+            "icon": "settings",
+            "color": "cyan",
+            "title": "Brand Colours",
+            "description": "Apply navy and bright-blue brand colours where appropriate."
+          },
+          {
+            "icon": "eye",
+            "color": "blue",
+            "title": "Preview on Mobile",
+            "description": "Check the phone-sized preview. Text and buttons must be readable."
+          }
+        ]
+      },
+      {
+        "title": "Five-Second Shopper Test",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "question",
+            "color": "amber",
+            "title": "What Is Being Sold?",
+            "description": "Can a stranger tell in five seconds?"
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Who Is It For?",
+            "description": "Is the target audience obvious?"
+          },
+          {
+            "icon": "tag",
+            "color": "purple",
+            "title": "What Does It Cost?",
+            "description": "Is the price clearly visible?"
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "How Do I Buy It?",
+            "description": "Is the call to action obvious and easy to find?"
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A good-looking desktop page can still have unreadable text or awkward buttons on mobile. Always preview on a phone-sized screen before publishing.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Review all five store pages",
+        "description": "Products List, Product Details, Cart, Checkout, Thank You."
+      },
+      {
+        "number": 2,
+        "title": "Apply branding and check mobile preview",
+        "description": "Logo, colours, readable text, clear call to action."
+      },
+      {
+        "number": 3,
+        "title": "Run the five-second shopper test",
+        "description": "Ask someone unfamiliar with your business to answer four key questions."
+      }
+    ],
+    "nextLessonTitle": "Payments, Delivery and Order Emails",
+    "quizzes": [
+      {
+        "question": "Which page shows the customer's order confirmation?",
+        "options": [
+          {
+            "option_text": "Products List",
+            "is_correct": false
+          },
+          {
+            "option_text": "Checkout",
+            "is_correct": false
+          },
+          {
+            "option_text": "Cart",
+            "is_correct": false
+          },
+          {
+            "option_text": "Thank You",
+            "is_correct": true
+          }
+        ],
+        "explanation": "The Thank You page appears after payment and shows order confirmation and next steps."
+      },
+      {
+        "question": "Why should you preview the store on a phone?",
+        "options": [
+          {
+            "option_text": "Desktop preview is not available",
+            "is_correct": false
+          },
+          {
+            "option_text": "Customers may buy on mobile; layout and actions must work there",
+            "is_correct": true
+          },
+          {
+            "option_text": "Mobile preview is required by law",
+            "is_correct": false
+          },
+          {
+            "option_text": "Phone previews load faster",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Many customers shop on mobile. A good desktop design can still have unreadable text or awkward buttons on a phone."
+      },
+      {
+        "question": "What is the five-second shopper test checking?",
+        "options": [
+          {
+            "option_text": "How many products can be viewed in five seconds",
+            "is_correct": false
+          },
+          {
+            "option_text": "If the checkout process takes less than five seconds",
+            "is_correct": false
+          },
+          {
+            "option_text": "Whether a stranger can understand the offer, audience, price, and purchase method quickly",
+            "is_correct": true
+          },
+          {
+            "option_text": "How fast the page loads",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The five-second test checks if a stranger can quickly understand what is sold, who it is for, what it costs, and how to buy it."
+      }
+    ]
+  }
+]

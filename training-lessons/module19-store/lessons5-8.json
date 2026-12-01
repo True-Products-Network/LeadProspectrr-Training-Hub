@@ -1,0 +1,760 @@
+[
+  {
+    "lessonNumber": 5,
+    "slug": "payments-delivery-order-emails",
+    "title": "Payments, Delivery and Order Emails",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Understand the money-and-fulfillment chain before taking real orders.",
+    "sections": [
+      {
+        "title": "Payment Setup",
+        "icon": "tag",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "link",
+            "color": "blue",
+            "title": "Open Payments \u2192 Integrations",
+            "description": "Check which supported payment providers are available in your account and region."
+          },
+          {
+            "icon": "settings",
+            "color": "indigo",
+            "title": "Connect Your Provider",
+            "description": "Follow the provider's instructions, including any account verification."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Confirm Store Settings",
+            "description": "Verify correct price, currency, and checkout settings."
+          }
+        ]
+      },
+      {
+        "title": "Fulfillment Setup",
+        "icon": "download",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "download",
+            "color": "blue",
+            "title": "Downloadable File",
+            "description": "Attach files in Shipping and Delivery controls. Enable Store Order Confirmation Email."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Service or Coaching",
+            "description": "Define confirmation message, appointment booking, and intake workflow."
+          },
+          {
+            "icon": "book",
+            "color": "purple",
+            "title": "Course or Membership",
+            "description": "Set up separate access path. Do not assume a listing alone grants login."
+          },
+          {
+            "icon": "location",
+            "color": "rose",
+            "title": "Physical Item",
+            "description": "Check shipping, pickup, order notification and actual fulfillment procedures."
+          }
+        ]
+      },
+      {
+        "title": "Important Reminders",
+        "icon": "warning",
+        "color": "rose",
+        "items": [
+          {
+            "icon": "warning",
+            "color": "rose",
+            "title": "Tax and Refund Policies",
+            "description": "Review applicable tax, refund, privacy and shipping requirements."
+          },
+          {
+            "icon": "info",
+            "color": "blue",
+            "title": "Payment Does Not Equal Fulfillment",
+            "description": "A successful charge with no product access is not a successful customer experience."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A successful charge with no access to the product is not a successful customer experience. You must configure and test delivery for every product type.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Connect a payment provider",
+        "description": "Go to Payments \u2192 Integrations and connect a supported provider."
+      },
+      {
+        "number": 2,
+        "title": "Configure fulfillment for your product type",
+        "description": "Download, service, course, or physical\u2014set up the correct delivery method."
+      },
+      {
+        "number": 3,
+        "title": "Complete the Delivery Promise",
+        "description": "After I pay, I receive __________ through __________ within __________."
+      }
+    ],
+    "nextLessonTitle": "The Mystery Shopper Test",
+    "quizzes": [
+      {
+        "question": "Where do you connect a payment provider?",
+        "options": [
+          {
+            "option_text": "Contacts \u2192 Forms",
+            "is_correct": false
+          },
+          {
+            "option_text": "Payments \u2192 Integrations",
+            "is_correct": true
+          },
+          {
+            "option_text": "Sites \u2192 Stores",
+            "is_correct": false
+          },
+          {
+            "option_text": "Marketing \u2192 Funnels",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Payment providers are connected under Payments \u2192 Integrations, separate from the store builder."
+      },
+      {
+        "question": "True or False: Connecting a payment provider automatically delivers every kind of digital product correctly.",
+        "options": [
+          {
+            "option_text": "False",
+            "is_correct": true
+          },
+          {
+            "option_text": "True",
+            "is_correct": false
+          }
+        ],
+        "explanation": "False. Fulfillment and access must be configured for each product type and tested separately."
+      },
+      {
+        "question": "What is the danger of a successful charge with no product access?",
+        "options": [
+          {
+            "option_text": "The payment provider will close your account immediately",
+            "is_correct": false
+          },
+          {
+            "option_text": "It is not a successful customer experience and will lead to refunds and complaints",
+            "is_correct": true
+          },
+          {
+            "option_text": "The customer might pay twice",
+            "is_correct": false
+          },
+          {
+            "option_text": "The product will be automatically refunded",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A successful charge means nothing if the customer cannot access what they purchased. Always test the full delivery flow."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 6,
+    "slug": "mystery-shopper-test",
+    "title": "The Mystery Shopper Test",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Verify the complete customer experience safely before launch.",
+    "sections": [
+      {
+        "title": "Safe Testing Methods",
+        "icon": "warning",
+        "color": "rose",
+        "items": [
+          {
+            "icon": "warning",
+            "color": "rose",
+            "title": "Use Test/Sandbox Mode",
+            "description": "Use the payment provider's documented test method. Never guess whether a transaction is a test."
+          },
+          {
+            "icon": "info",
+            "color": "blue",
+            "title": "Real Charges May Apply",
+            "description": "If you are unsure, real charges and fees may apply. Always verify test mode first."
+          }
+        ]
+      },
+      {
+        "title": "Ten-Point Scorecard",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "eye",
+            "color": "blue",
+            "title": "Store Access",
+            "description": "I can open the store URL or preview."
+          },
+          {
+            "icon": "search",
+            "color": "indigo",
+            "title": "Product Visibility",
+            "description": "My product is easy to find."
+          },
+          {
+            "icon": "document",
+            "color": "purple",
+            "title": "Product Details",
+            "description": "Photo, description, and price are correct."
+          },
+          {
+            "icon": "checklist",
+            "color": "amber",
+            "title": "Add to Cart",
+            "description": "Add to Cart works."
+          },
+          {
+            "icon": "tag",
+            "color": "cyan",
+            "title": "Cart Display",
+            "description": "Cart shows expected items and total."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Checkout",
+            "description": "Checkout collects the right details."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Test Transaction",
+            "description": "A supported test transaction completes."
+          },
+          {
+            "icon": "star",
+            "color": "amber",
+            "title": "Thank You Page",
+            "description": "Thank You page appears with accurate next steps."
+          },
+          {
+            "icon": "mail",
+            "color": "purple",
+            "title": "Confirmation Email",
+            "description": "Confirmation email arrives with correct details."
+          },
+          {
+            "icon": "download",
+            "color": "blue",
+            "title": "Fulfillment Works",
+            "description": "Download, access, booking, or fulfillment instructions work on mobile."
+          }
+        ]
+      },
+      {
+        "title": "Find One Friction Point",
+        "icon": "search",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Ask a Colleague to Test",
+            "description": "Have them test without prompting. Record one confusing moment."
+          },
+          {
+            "icon": "settings",
+            "color": "cyan",
+            "title": "Fix It",
+            "description": "Address the friction point before launch."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "All ten checks must pass for your intended product type. If a check is genuinely inapplicable, replace it with a relevant fulfillment check rather than automatically awarding a point.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Verify test mode with your payment provider",
+        "description": "Confirm you are using a documented test or sandbox method."
+      },
+      {
+        "number": 2,
+        "title": "Complete the ten-point scorecard",
+        "description": "Test every step from store access to fulfillment on mobile."
+      },
+      {
+        "number": 3,
+        "title": "Find and fix one friction point",
+        "description": "Ask a colleague to test without prompting. Record and fix one confusing moment."
+      }
+    ],
+    "nextLessonTitle": "Open for Business",
+    "quizzes": [
+      {
+        "question": "How should you test a purchase safely?",
+        "options": [
+          {
+            "option_text": "Use the payment provider's documented test or sandbox method",
+            "is_correct": true
+          },
+          {
+            "option_text": "Use a real credit card and hope for the best",
+            "is_correct": false
+          },
+          {
+            "option_text": "Ask a customer to test for you",
+            "is_correct": false
+          },
+          {
+            "option_text": "Skip testing and launch immediately",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Always use the payment provider's documented test or sandbox method. Never guess\u2014real charges and fees may apply."
+      },
+      {
+        "question": "What should you do if a scorecard check does not apply to your product type?",
+        "options": [
+          {
+            "option_text": "Replace it with a relevant fulfillment check",
+            "is_correct": true
+          },
+          {
+            "option_text": "Skip the entire scorecard",
+            "is_correct": false
+          },
+          {
+            "option_text": "Change your product to match the scorecard",
+            "is_correct": false
+          },
+          {
+            "option_text": "Automatically award the point anyway",
+            "is_correct": false
+          }
+        ],
+        "explanation": "If a check is genuinely inapplicable, replace it with a relevant fulfillment check rather than automatically awarding a point."
+      },
+      {
+        "question": "Why should you ask a colleague to test without prompting?",
+        "options": [
+          {
+            "option_text": "To discover friction points a familiar user would miss",
+            "is_correct": true
+          },
+          {
+            "option_text": "To verify they can follow instructions",
+            "is_correct": false
+          },
+          {
+            "option_text": "To save time explaining the process",
+            "is_correct": false
+          },
+          {
+            "option_text": "To train them as a backup administrator",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A fresh user will encounter friction points that you, as the builder, have become blind to. Their confusion reveals real problems."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 7,
+    "slug": "open-for-business",
+    "title": "Open for Business",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Publish only after completing a launch review.",
+    "sections": [
+      {
+        "title": "Pre-Launch Checklist",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "link",
+            "color": "blue",
+            "title": "Domain Connected",
+            "description": "The store is connected to the correct working domain/URL."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Product Accurate",
+            "description": "Name, price, description and image are accurate."
+          },
+          {
+            "icon": "eye",
+            "color": "cyan",
+            "title": "Mobile Display",
+            "description": "Store and checkout display correctly on mobile."
+          },
+          {
+            "icon": "tag",
+            "color": "purple",
+            "title": "Payment Connected",
+            "description": "Payment provider is connected for the intended live environment."
+          },
+          {
+            "icon": "settings",
+            "color": "amber",
+            "title": "Policies Reviewed",
+            "description": "Taxes, disclosures and refund policies have been reviewed."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Test Passed",
+            "description": "A safe full test checkout has passed."
+          },
+          {
+            "icon": "mail",
+            "color": "purple",
+            "title": "Delivery Works",
+            "description": "Confirmation and delivery methods work."
+          },
+          {
+            "icon": "eye",
+            "color": "blue",
+            "title": "Public URL Checked",
+            "description": "The public URL is checked in a private/incognito window."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Support Owner Assigned",
+            "description": "Someone is responsible for handling incoming orders and support requests."
+          }
+        ]
+      },
+      {
+        "title": "Five-Visitor Challenge",
+        "icon": "users",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Invite Friendly Reviewers",
+            "description": "Ask five people to look at your store and answer three questions."
+          },
+          {
+            "icon": "question",
+            "color": "amber",
+            "title": "Three Questions",
+            "description": "Was it clear what I sell? Was anything confusing? Would you know what to do next?"
+          }
+        ]
+      },
+      {
+        "title": "Grand Opening Message",
+        "icon": "mail",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "mail",
+            "color": "purple",
+            "title": "Announcement Template",
+            "description": "Big news! My online store is now live. I've created it for [audience] who want [outcome]. Our first product is [name], and you can see it here: [URL]. I'd love your feedback."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "The storefront is published only after the buying and fulfillment process has passed testing. Never publish an untested store.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Complete the pre-launch checklist",
+        "description": "All nine items must be checked before publishing."
+      },
+      {
+        "number": 2,
+        "title": "Run the five-visitor challenge",
+        "description": "Invite five people to review and answer the three questions."
+      },
+      {
+        "number": 3,
+        "title": "Publish and announce",
+        "description": "Use the grand opening message template to announce your store."
+      }
+    ],
+    "nextLessonTitle": "Manage Orders and Improve the Store",
+    "quizzes": [
+      {
+        "question": "What should you do before accepting real customer payments?",
+        "options": [
+          {
+            "option_text": "Hire a marketing agency",
+            "is_correct": false
+          },
+          {
+            "option_text": "Add 100 products first",
+            "is_correct": false
+          },
+          {
+            "option_text": "Complete a supported safe test and verify fulfillment",
+            "is_correct": true
+          },
+          {
+            "option_text": "Publish without testing",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Always complete a safe test checkout and verify delivery before accepting real customer payments."
+      },
+      {
+        "question": "Where should you check the public store before launch?",
+        "options": [
+          {
+            "option_text": "In the Store Builder preview only",
+            "is_correct": false
+          },
+          {
+            "option_text": "In a private or incognito browser window",
+            "is_correct": true
+          },
+          {
+            "option_text": "On your phone only",
+            "is_correct": false
+          },
+          {
+            "option_text": "You do not need to check it",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Always check the public URL in a private/incognito window to see what actual customers will see."
+      },
+      {
+        "question": "What is the five-visitor challenge?",
+        "options": [
+          {
+            "option_text": "A sales target of five customers in the first week",
+            "is_correct": false
+          },
+          {
+            "option_text": "A discount for the first five buyers",
+            "is_correct": false
+          },
+          {
+            "option_text": "A requirement to have five products before launch",
+            "is_correct": false
+          },
+          {
+            "option_text": "Inviting five reviewers to answer three questions about clarity and usability",
+            "is_correct": true
+          }
+        ],
+        "explanation": "The five-visitor challenge invites five friendly reviewers to look at your store and answer whether it is clear, confusing, and actionable."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 8,
+    "slug": "manage-orders-improve-store",
+    "title": "Manage Orders and Improve the Store",
+    "moduleWeek": 19,
+    "moduleName": "Your First Online Store",
+    "learningGoal": "Locate orders, handle issues, and choose one useful improvement.",
+    "sections": [
+      {
+        "title": "Important Menu Paths",
+        "icon": "link",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "link",
+            "color": "blue",
+            "title": "Sites \u2192 Stores",
+            "description": "Store Builder and storefront management."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Payments \u2192 Products",
+            "description": "Product records, prices, and settings."
+          },
+          {
+            "icon": "settings",
+            "color": "cyan",
+            "title": "Payments \u2192 Integrations",
+            "description": "Supported payment-provider connections."
+          },
+          {
+            "icon": "mail",
+            "color": "purple",
+            "title": "Payments \u2192 Settings \u2192 Notifications",
+            "description": "Store order confirmation options."
+          },
+          {
+            "icon": "checklist",
+            "color": "green",
+            "title": "Payments \u2192 Orders",
+            "description": "Customer orders and their status."
+          },
+          {
+            "icon": "tag",
+            "color": "amber",
+            "title": "Payments \u2192 Transactions",
+            "description": "Payment activity, where available."
+          }
+        ]
+      },
+      {
+        "title": "Simple Weekly Review",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "checklist",
+            "color": "green",
+            "title": "Check Orders",
+            "description": "Investigate any incomplete fulfillment."
+          },
+          {
+            "icon": "tag",
+            "color": "amber",
+            "title": "Check Payment Activity",
+            "description": "Review unsuccessful transactions."
+          },
+          {
+            "icon": "chat",
+            "color": "teal",
+            "title": "Respond to Questions",
+            "description": "Handle customer questions and refunds according to your policies."
+          },
+          {
+            "icon": "eye",
+            "color": "blue",
+            "title": "Review Product Performance",
+            "description": "Check which products attract views or sales, if tracking is available."
+          },
+          {
+            "icon": "star",
+            "color": "purple",
+            "title": "Make One Improvement",
+            "description": "Better image, better explanation, or easier post-sale instruction."
+          }
+        ]
+      },
+      {
+        "title": "Storeowner's First Week Plan",
+        "icon": "pencil",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "clock",
+            "color": "amber",
+            "title": "Check Orders Every...",
+            "description": "Define how often you will check for new orders."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Order Support Handled By...",
+            "description": "Assign someone responsible for customer support."
+          },
+          {
+            "icon": "star",
+            "color": "purple",
+            "title": "First Improvement Will Be...",
+            "description": "Choose one clear improvement to make in the first week."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Someone must own the post-purchase customer experience. A store without order management is a store that will disappoint customers.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Set your order checking schedule",
+        "description": "Define how often you will check for new orders and fulfillment status."
+      },
+      {
+        "number": 2,
+        "title": "Assign order support responsibility",
+        "description": "Ensure someone is responsible for handling questions and issues."
+      },
+      {
+        "number": 3,
+        "title": "Plan your first improvement",
+        "description": "Choose one clear improvement: better image, explanation, or post-sale instruction."
+      }
+    ],
+    "nextLessonTitle": "Module 19 Complete",
+    "quizzes": [
+      {
+        "question": "Where can you review customer orders?",
+        "options": [
+          {
+            "option_text": "Settings \u2192 My Profile",
+            "is_correct": false
+          },
+          {
+            "option_text": "Marketing \u2192 Campaigns",
+            "is_correct": false
+          },
+          {
+            "option_text": "Sites \u2192 Blogs",
+            "is_correct": false
+          },
+          {
+            "option_text": "Payments \u2192 Orders",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Customer orders and their status are reviewed under Payments \u2192 Orders."
+      },
+      {
+        "question": "What should you do during your simple weekly review?",
+        "options": [
+          {
+            "option_text": "Check orders, payment activity, respond to questions, and make one improvement",
+            "is_correct": true
+          },
+          {
+            "option_text": "Delete all old products",
+            "is_correct": false
+          },
+          {
+            "option_text": "Change your store name",
+            "is_correct": false
+          },
+          {
+            "option_text": "Add 10 new products every week",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A simple weekly review includes checking orders, payment activity, responding to questions, reviewing performance, and making one clear improvement."
+      },
+      {
+        "question": "Why must someone own the post-purchase customer experience?",
+        "options": [
+          {
+            "option_text": "It automatically increases sales",
+            "is_correct": false
+          },
+          {
+            "option_text": "It reduces the need for marketing",
+            "is_correct": false
+          },
+          {
+            "option_text": "It is required by law",
+            "is_correct": false
+          },
+          {
+            "option_text": "A store without order management will disappoint customers and damage reputation",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Without someone managing orders and support, customers will be left waiting, leading to refunds, complaints, and damaged reputation."
+      }
+    ]
+  }
+]

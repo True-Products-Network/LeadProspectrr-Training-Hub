@@ -1,0 +1,725 @@
+[
+  {
+    "lessonNumber": 1,
+    "slug": "find-audience-and-problem",
+    "title": "Find the Audience and Their Problem",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Choose a real prospect and a small problem you can solve quickly with a free resource.",
+    "sections": [
+      {
+        "title": "What Is a Lead Magnet?",
+        "icon": "lightbulb",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "info",
+            "color": "blue",
+            "title": "A Useful Free Resource",
+            "description": "A lead magnet is a useful free resource, not a giant sales brochure. It helps one kind of person with one immediate problem."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Specific Beats Vague",
+            "description": "Compare Improve your business with 7 Steps to Reduce Missed Client Enquiries. Specific promises win."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "One Audience, One Problem",
+            "description": "Start by helping one kind of person with one immediate problem they already know they have."
+          }
+        ]
+      },
+      {
+        "title": "Business Variations",
+        "icon": "users",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "video",
+            "color": "purple",
+            "title": "Speaker",
+            "description": "Leadership presentation checklist or speaker readiness guide."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Coach",
+            "description": "Goal-setting self-assessment or discovery worksheet."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Consultant",
+            "description": "Systems audit or efficiency assessment template."
+          },
+          {
+            "icon": "star",
+            "color": "rose",
+            "title": "Trainer",
+            "description": "Workshop readiness guide or pre-training checklist."
+          },
+          {
+            "icon": "checklist",
+            "color": "cyan",
+            "title": "Service Business",
+            "description": "Buyer's checklist or vendor comparison worksheet."
+          }
+        ]
+      },
+      {
+        "title": "Workbook Mission 1: Define Your Offer",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Write Your Audience",
+            "description": "Who is the one kind of person you want to help?"
+          },
+          {
+            "icon": "question",
+            "color": "amber",
+            "title": "Identify the Recurring Question",
+            "description": "What question do they ask you over and over again?"
+          },
+          {
+            "icon": "target",
+            "color": "green",
+            "title": "Define the Quick Win",
+            "description": "What small, useful result can you deliver in a one-page resource?"
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A lead magnet is a useful free resource that solves one specific problem for one clearly defined audience. If a stranger cannot tell who it is for and why it matters in one sentence, it is too vague.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Pick your audience",
+        "description": "Choose one specific type of prospect you want to attract."
+      },
+      {
+        "number": 2,
+        "title": "Identify their recurring question",
+        "description": "What do they ask you repeatedly? That is your clue."
+      },
+      {
+        "number": 3,
+        "title": "Draft your one-sentence offer",
+        "description": "Can a stranger tell who it is for and why it matters in one sentence?"
+      }
+    ],
+    "nextLessonTitle": "Create the Lead Magnet Resource",
+    "quizzes": [
+      {
+        "question": "What is the primary purpose of a lead magnet?",
+        "options": [
+          {
+            "option_text": "To help one kind of person with one immediate problem",
+            "is_correct": true
+          },
+          {
+            "option_text": "To be a giant sales brochure about your services",
+            "is_correct": false
+          },
+          {
+            "option_text": "To collect as much personal data as possible",
+            "is_correct": false
+          },
+          {
+            "option_text": "To replace your entire sales process",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A lead magnet is a useful free resource that helps one kind of person with one immediate problem. It is not a sales brochure or a data collection tool."
+      },
+      {
+        "question": "Which lead magnet promise is more effective?",
+        "options": [
+          {
+            "option_text": "A 200-page ebook on business theory",
+            "is_correct": false
+          },
+          {
+            "option_text": "The complete guide to everything",
+            "is_correct": false
+          },
+          {
+            "option_text": "7 Steps to Reduce Missed Client Enquiries",
+            "is_correct": true
+          },
+          {
+            "option_text": "Improve your business",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Specific promises like 7 Steps to Reduce Missed Client Enquiries are far more effective than vague statements like Improve your business."
+      },
+      {
+        "question": "What is the best starting point for choosing a lead magnet topic?",
+        "options": [
+          {
+            "option_text": "Ask what question your prospects ask you most often",
+            "is_correct": true
+          },
+          {
+            "option_text": "Choose whatever is trending on social media",
+            "is_correct": false
+          },
+          {
+            "option_text": "Pick the topic you find most interesting",
+            "is_correct": false
+          },
+          {
+            "option_text": "Copy what your biggest competitor is offering",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The recurring questions your prospects ask are the best source of lead magnet ideas because they represent real problems people already know they have."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 2,
+    "slug": "create-lead-magnet-resource",
+    "title": "Create the Lead Magnet Resource",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Build a resource you can genuinely give away and test that it works for strangers.",
+    "sections": [
+      {
+        "title": "Choose Your Format",
+        "icon": "document",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "checklist",
+            "color": "blue",
+            "title": "Checklist",
+            "description": "A one-page list of 5-7 action items with checkboxes. Easy to scan and act on."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Template",
+            "description": "A fill-in-the-blanks worksheet or framework your prospect can use immediately."
+          },
+          {
+            "icon": "book",
+            "color": "purple",
+            "title": "Short Guide",
+            "description": "A 2-3 page PDF that walks through one process step by step."
+          },
+          {
+            "icon": "pencil",
+            "color": "teal",
+            "title": "Worksheet",
+            "description": "An interactive exercise that helps the prospect diagnose or plan something."
+          }
+        ]
+      },
+      {
+        "title": "Build the Content",
+        "icon": "pencil",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Title and Subtitle",
+            "description": "Clear title that matches your promise. Subtitle explains what they will be able to do."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "5-7 Action Items",
+            "description": "Each item should be specific, actionable, and lead to a clear result."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "One Clear Next Step",
+            "description": "Tell the reader what to do after they finish the resource."
+          }
+        ]
+      },
+      {
+        "title": "Export and Test",
+        "icon": "check",
+        "color": "green",
+        "items": [
+          {
+            "icon": "download",
+            "color": "blue",
+            "title": "Export as PDF",
+            "description": "Create a clean, professional PDF that opens on any device."
+          },
+          {
+            "icon": "link",
+            "color": "indigo",
+            "title": "Upload to Shareable Location",
+            "description": "Place the file where the link can be opened by intended recipients without private account access."
+          },
+          {
+            "icon": "eye",
+            "color": "cyan",
+            "title": "Test in Incognito Mode",
+            "description": "Open the resource using a private or incognito window. The download should work without your account login."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Useful, short and finished is better than longer but unfinished. A one-page checklist that actually helps someone is more valuable than a 50-page ebook they never open.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Choose your format",
+        "description": "Checklist, template, short guide, or worksheet. Pick what fits your topic best."
+      },
+      {
+        "number": 2,
+        "title": "Create the content",
+        "description": "Title, 5-7 action items, and one clear next step."
+      },
+      {
+        "number": 3,
+        "title": "Export, upload, and test",
+        "description": "PDF export, upload to a shareable location, test in an incognito window."
+      }
+    ],
+    "nextLessonTitle": "Write the Offer and Create a Landing Page",
+    "quizzes": [
+      {
+        "question": "What is the golden rule for lead magnet length?",
+        "options": [
+          {
+            "option_text": "Useful, short and finished beats longer but unfinished",
+            "is_correct": true
+          },
+          {
+            "option_text": "It must be at least 20 pages to be taken seriously",
+            "is_correct": false
+          },
+          {
+            "option_text": "Longer is always better because it shows expertise",
+            "is_correct": false
+          },
+          {
+            "option_text": "The length does not matter at all",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A one-page checklist that actually helps someone is more valuable than a 50-page ebook they never open. Useful, short and finished wins."
+      },
+      {
+        "question": "Why should you test your resource link in an incognito or private window?",
+        "options": [
+          {
+            "option_text": "To verify it works without requiring your account login",
+            "is_correct": true
+          },
+          {
+            "option_text": "To see if the colours look different",
+            "is_correct": false
+          },
+          {
+            "option_text": "To test mobile responsiveness only",
+            "is_correct": false
+          },
+          {
+            "option_text": "To check the download speed",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Testing in incognito mode confirms that strangers can access the resource without needing your private account credentials."
+      },
+      {
+        "question": "How many action items should a typical checklist lead magnet contain?",
+        "options": [
+          {
+            "option_text": "5-7 items",
+            "is_correct": true
+          },
+          {
+            "option_text": "As many as possible",
+            "is_correct": false
+          },
+          {
+            "option_text": "At least 20 items",
+            "is_correct": false
+          },
+          {
+            "option_text": "Exactly 3 items",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A checklist with 5-7 specific action items is the sweet spot. It is substantial enough to be useful but short enough to be completed."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 3,
+    "slug": "write-offer-create-landing-page",
+    "title": "Write the Offer and Create a Landing Page",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Give prospective leads one obvious action with a focused opt-in landing page.",
+    "sections": [
+      {
+        "title": "Landing Page Essentials",
+        "icon": "eye",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Headline",
+            "description": "One clear promise that matches your lead magnet. The visitor should understand the offer in 3 seconds."
+          },
+          {
+            "icon": "info",
+            "color": "indigo",
+            "title": "Supporting Promise",
+            "description": "One or two sentences that explain what the resource does and who it is for."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "3 Benefit Bullets",
+            "description": "What will the visitor be able to do after downloading? Keep each bullet to one line."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "One Primary CTA",
+            "description": "A single, obvious button or form. Do not distract with secondary links or navigation."
+          }
+        ]
+      },
+      {
+        "title": "Building in LeadProspectrr",
+        "icon": "settings",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "link",
+            "color": "blue",
+            "title": "Navigate to Sites > Funnels",
+            "description": "Create a new funnel or page specifically for this opt-in."
+          },
+          {
+            "icon": "image",
+            "color": "purple",
+            "title": "Choose a Simple Layout",
+            "description": "A clean, single-column layout works best for opt-in pages."
+          },
+          {
+            "icon": "pencil",
+            "color": "teal",
+            "title": "Add Your Copy",
+            "description": "Headline, promise, bullets, and CTA button text."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Add a Privacy Note",
+            "description": "Brief statement about how you will use their information."
+          }
+        ]
+      },
+      {
+        "title": "Mobile and Clarity Checks",
+        "icon": "check",
+        "color": "green",
+        "items": [
+          {
+            "icon": "eye",
+            "color": "cyan",
+            "title": "Mobile Display",
+            "description": "Page displays well on phone. Text is readable without zooming."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Instant Understanding",
+            "description": "Visitor understands the offer without scrolling too far."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "One Primary Action",
+            "description": "There is exactly one thing you want the visitor to do. No competing CTAs."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A focused landing page with one clear offer and one obvious action will always outperform a page with five unrelated calls to action. Remove everything that does not directly support the signup.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Draft your headline and promise",
+        "description": "Get the Free Business Efficiency Checklist - spot seven avoidable gaps that can cost you time and missed enquiries."
+      },
+      {
+        "number": 2,
+        "title": "Write 3 benefit bullets",
+        "description": "What will they be able to do after downloading your resource?"
+      },
+      {
+        "number": 3,
+        "title": "Build the page in Sites > Funnels",
+        "description": "Create a simple opt-in page with headline, bullets, form, and privacy note."
+      }
+    ],
+    "nextLessonTitle": "Capture and Organise Prospects",
+    "quizzes": [
+      {
+        "question": "What is the most important design principle for a lead magnet landing page?",
+        "options": [
+          {
+            "option_text": "Use complex animations and video backgrounds",
+            "is_correct": false
+          },
+          {
+            "option_text": "One clear offer with one obvious action",
+            "is_correct": true
+          },
+          {
+            "option_text": "Include as many links as possible for navigation",
+            "is_correct": false
+          },
+          {
+            "option_text": "Make visitors scroll through 5 sections before they can sign up",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A focused landing page with one clear offer and one obvious action will always outperform a page with competing CTAs and distractions."
+      },
+      {
+        "question": "Where do you create an opt-in landing page in LeadProspectrr?",
+        "options": [
+          {
+            "option_text": "Automation > Workflows",
+            "is_correct": false
+          },
+          {
+            "option_text": "Marketing > Campaigns",
+            "is_correct": false
+          },
+          {
+            "option_text": "Contacts > Smart Lists",
+            "is_correct": false
+          },
+          {
+            "option_text": "Sites > Funnels",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Opt-in landing pages are created in Sites > Funnels in LeadProspectrr."
+      },
+      {
+        "question": "What should a visitor understand within 3 seconds of landing on your page?",
+        "options": [
+          {
+            "option_text": "Your entire company history and team bios",
+            "is_correct": false
+          },
+          {
+            "option_text": "All your other products and services",
+            "is_correct": false
+          },
+          {
+            "option_text": "What they get, who it is for, and what to do next",
+            "is_correct": true
+          },
+          {
+            "option_text": "Your pricing for premium services",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The headline and supporting promise should communicate what they get, who it is for, and what to do next within seconds."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 4,
+    "slug": "capture-organise-prospects",
+    "title": "Capture and Organise Prospects",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Save a contact record with a known source so you know where every lead came from.",
+    "sections": [
+      {
+        "title": "Build the Opt-In Form",
+        "icon": "document",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "settings",
+            "color": "blue",
+            "title": "Navigate to Sites > Forms",
+            "description": "Create a new form specifically for this lead magnet."
+          },
+          {
+            "icon": "pencil",
+            "color": "indigo",
+            "title": "Name the Form",
+            "description": "Use a descriptive name like LM - Business Efficiency Checklist so you can identify it later."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Choose Minimal Fields",
+            "description": "First name and email are often enough. Every extra field reduces conversions."
+          }
+        ]
+      },
+      {
+        "title": "Tag for Organisation",
+        "icon": "tag",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "tag",
+            "color": "blue",
+            "title": "Create a Descriptive Tag",
+            "description": "Use a tag like LM: Efficiency Checklist so you can identify the source of every lead."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Apply Tag in Workflow",
+            "description": "Do not assume the form applies the tag automatically. Configure the workflow action to add the tag."
+          },
+          {
+            "icon": "info",
+            "color": "indigo",
+            "title": "Tags Can Be Created in Multiple Places",
+            "description": "Depending on your account configuration, tags may be created in tag selection interfaces or account settings."
+          }
+        ]
+      },
+      {
+        "title": "Privacy and Consent",
+        "icon": "check",
+        "color": "green",
+        "items": [
+          {
+            "icon": "document",
+            "color": "blue",
+            "title": "Add Consent Wording",
+            "description": "Include appropriate privacy text near the form submit button."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Confirm Compliance",
+            "description": "Ensure your consent wording matches your business requirements and applicable regulations."
+          },
+          {
+            "icon": "warning",
+            "color": "amber",
+            "title": "Do Not Over-Collect",
+            "description": "Only ask for information you genuinely need. Do not collect sensitive personal information unnecessarily."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A form alone does not automatically apply a tag. You must configure the workflow to add the tag when the form is submitted. Every lead should arrive with a label that tells you where they came from.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Create the form",
+        "description": "Navigate to Sites > Forms and build a form with first name and email fields."
+      },
+      {
+        "number": 2,
+        "title": "Name it descriptively",
+        "description": "Use LM - [Your Resource] so you can identify it in reports and workflows."
+      },
+      {
+        "number": 3,
+        "title": "Create a source tag",
+        "description": "Create a tag like LM: Efficiency Checklist for source tracking."
+      },
+      {
+        "number": 4,
+        "title": "Add privacy wording",
+        "description": "Include appropriate consent text near your form."
+      }
+    ],
+    "nextLessonTitle": "Deliver the Resource Automatically",
+    "quizzes": [
+      {
+        "question": "Which two fields are often enough for a first lead-magnet form?",
+        "options": [
+          {
+            "option_text": "Social security number and date of birth",
+            "is_correct": false
+          },
+          {
+            "option_text": "Credit card and billing address",
+            "is_correct": false
+          },
+          {
+            "option_text": "Full name, email, phone, address, and company",
+            "is_correct": false
+          },
+          {
+            "option_text": "First name and email",
+            "is_correct": true
+          }
+        ],
+        "explanation": "First name and email are often enough for a lead magnet form. Every extra field you add reduces the chance someone will complete it."
+      },
+      {
+        "question": "Why should you create a descriptive tag for lead magnet contacts?",
+        "options": [
+          {
+            "option_text": "It is required by LeadProspectrr to save any contact",
+            "is_correct": false
+          },
+          {
+            "option_text": "It helps you identify where each lead came from for better follow-up",
+            "is_correct": true
+          },
+          {
+            "option_text": "Tags automatically send emails without workflows",
+            "is_correct": false
+          },
+          {
+            "option_text": "It makes the contact record look more colourful",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A descriptive tag like LM: Efficiency Checklist lets you identify the source of every lead and send more relevant follow-up communication."
+      },
+      {
+        "question": "Does a form automatically apply a tag when submitted?",
+        "options": [
+          {
+            "option_text": "Tags are not needed for lead magnets",
+            "is_correct": false
+          },
+          {
+            "option_text": "Only if the form has more than three fields",
+            "is_correct": false
+          },
+          {
+            "option_text": "No, you must configure the workflow action to add the tag",
+            "is_correct": true
+          },
+          {
+            "option_text": "Yes, forms always auto-apply tags by default",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Do not assume a form alone automatically applies a tag. You must configure and check the workflow action that adds the tag when the form is submitted."
+      }
+    ]
+  }
+]

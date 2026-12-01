@@ -74,6 +74,12 @@ const ids = data.map((item: ContactAssociation) => item.field);
 - Vercel: Live deployment target
 - Stack: Next.js 16, Supabase, Tailwind, shadcn/ui
 
+**LeadProspectrr Training Hub**
+- Path: `/root/.openclaw/workspace/leadprospectrr-training`
+- Repo: `https://github.com/True-Products-Network/LeadProspectrr-Training-Hub.git`
+- Purpose: Weekly course module production (Modules 13-23 complete as of Nov 2026)
+- Build process: See "Training Hub Module Build Process" section below
+
 **Other Repos (DO NOT PUSH HERE unless explicitly asked):**
 - `speaker-impact-engine` → Talkadot project
 - `focus-calendar` → Focus Calendar project
@@ -82,6 +88,30 @@ const ids = data.map((item: ContactAssociation) => item.field);
 ```bash
 pwd && git remote -v
 ```
+
+## Training Hub Module Build Process (Established Nov 2026)
+
+### Build Steps:
+1. Receive module requirements (markdown file)
+2. Create JSON lesson files with: lessonNumber, slug (m{module}- prefix), title, moduleWeek, moduleName, learningGoal, sections (with icons/colors), keyPoint, actionSteps, nextLessonTitle, quizzes (3 per lesson)
+3. Randomize quiz answer positions using Node.js shuffle script
+4. Generate SQL using course-content-creator skill: `npm start module{XX}-lessons-randomized.json`
+5. Create split SQL loads with cleanup migration header:
+   - Load 1: First half of lessons + cleanup block
+   - Load 2: Second half of lessons
+6. Push to `True-Products-Network/LeadProspectrr-Training-Hub` on `main`
+
+### Critical Rules:
+- **ALWAYS use module prefix on slugs** (m22-, m23-, etc.) to avoid `lessons_slug_key` unique constraint violations
+- **ALWAYS randomize quiz answers** before generating SQL
+- **ALWAYS include cleanup migration** that deletes existing module lessons/quizzes before insert
+- **ALWAYS split into 2 SQL files** for easier database loading
+- Lesson counts vary (6-9) based on content requirements
+
+### File Locations:
+- JSON source: `leadprospectrr-training/skills/course-content-creator/module{XX}-lessons-randomized.json`
+- SQL Load 1: `leadprospectrr-training/skills/course-content-creator/generated-sql/leadprospectrr-training/supabase/migrations/module{XX}-load1-lessons{X-X}.sql`
+- SQL Load 2: `leadprospectrr-training/skills/course-content-creator/generated-sql/leadprospectrr-training/supabase/migrations/module{XX}-load2-lessons{X-X}.sql`
 
 ## Recent Work Log (August 2026)
 

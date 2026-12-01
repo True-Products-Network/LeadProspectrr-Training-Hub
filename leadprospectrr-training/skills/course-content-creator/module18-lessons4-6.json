@@ -1,0 +1,410 @@
+[
+  {
+    "lessonNumber": 4,
+    "slug": "trigger-filters-conditions",
+    "title": "Trigger Filters and Conditions",
+    "moduleWeek": 18,
+    "moduleName": "Events and Triggers",
+    "learningGoal": "Learn how to use trigger filters and conditions to create precise, targeted automations that only fire when specific criteria are met.",
+    "sections": [
+      {
+        "title": "What Are Trigger Filters?",
+        "icon": "filter",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "info",
+            "color": "blue",
+            "title": "Narrowing Down Triggers",
+            "description": "Trigger filters let you specify exactly when a workflow should run. Instead of firing on every form submission, you can filter to only trigger when a specific form is submitted or when certain field values match."
+          },
+          {
+            "icon": "settings",
+            "color": "indigo",
+            "title": "Filter Types",
+            "description": "Common filter types include: equals, does not equal, contains, does not contain, greater than, less than, is empty, is not empty, starts with, and ends with."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Multiple Conditions",
+            "description": "You can combine multiple filters with AND/OR logic. ALL conditions must match (AND) or ANY condition can match (OR) for the trigger to fire."
+          }
+        ]
+      },
+      {
+        "title": "Setting Up Trigger Conditions",
+        "icon": "sliders",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "target",
+            "color": "purple",
+            "title": "Select the Trigger Event",
+            "description": "First, choose your base trigger (e.g., 'Form Submitted'). Then click 'Add Filter' to begin narrowing down when this trigger should activate."
+          },
+          {
+            "icon": "search",
+            "color": "cyan",
+            "title": "Choose the Field to Filter",
+            "description": "Select which field or property to evaluate. This could be form fields, contact tags, custom values, appointment types, or pipeline stages."
+          },
+          {
+            "icon": "check-circle",
+            "color": "green",
+            "title": "Set the Condition and Value",
+            "description": "Pick your comparison operator (equals, contains, etc.) and enter the value to match. For example: 'Form Name' equals 'Contact Us Form'."
+          }
+        ]
+      },
+      {
+        "title": "Advanced Filter Strategies",
+        "icon": "layers",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "users",
+            "color": "amber",
+            "title": "Contact-Based Filters",
+            "description": "Filter triggers based on contact properties like tags, custom fields, lead source, or assigned user. Example: Only trigger if contact has tag 'VIP Customer'."
+          },
+          {
+            "icon": "calendar",
+            "color": "rose",
+            "title": "Time-Based Filters",
+            "description": "Use date and time conditions like 'appointment is within 24 hours' or 'contact created in last 7 days' for time-sensitive automations."
+          },
+          {
+            "icon": "dollar-sign",
+            "color": "green",
+            "title": "Value-Based Filters",
+            "description": "Numeric comparisons for deal values, opportunity amounts, or custom number fields. Example: Only trigger if opportunity value is greater than $1000."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Trigger filters are the precision tool of automation. They prevent workflows from firing unnecessarily and ensure your automations only run for the right contacts at the right time. Mastering filters means fewer errors and more targeted messaging.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Review Your Existing Triggers",
+        "description": "Go to your workflows and identify triggers that might be too broad. Look for workflows that run on 'any form submission' or 'any tag applied'."
+      },
+      {
+        "number": 2,
+        "title": "Add Your First Filter",
+        "description": "Pick one workflow and add a filter to narrow it down. Start simple: filter by form name, tag, or a specific custom field value."
+      },
+      {
+        "number": 3,
+        "title": "Test with AND/OR Logic",
+        "description": "Create a trigger with two conditions using AND logic, then test with OR logic. Observe how the behavior changes with different contact scenarios."
+      }
+    ],
+    "nextLessonTitle": "Custom Events and Webhooks",
+    "quizzes": [
+      {
+        "question": "What happens when you use AND logic with multiple trigger filters?",
+        "options": [
+          { "option_text": "The trigger fires if ANY of the conditions are met", "is_correct": false },
+          { "option_text": "The trigger only fires if ALL conditions are met", "is_correct": true },
+          { "option_text": "The trigger fires randomly based on system load", "is_correct": false },
+          { "option_text": "AND logic is not supported in trigger filters", "is_correct": false }
+        ],
+        "explanation": "AND logic requires ALL conditions to be true before the trigger fires. This is useful when you need multiple criteria to match simultaneously, such as a specific form submission AND a particular tag."
+      },
+      {
+        "question": "Which filter type would you use to check if a contact's email contains a specific domain?",
+        "options": [
+          { "option_text": "Equals", "is_correct": false },
+          { "option_text": "Contains", "is_correct": true },
+          { "option_text": "Greater than", "is_correct": false },
+          { "option_text": "Is empty", "is_correct": false }
+        ],
+        "explanation": "The 'Contains' filter checks if the field value includes the specified text anywhere within it. This is perfect for matching email domains (e.g., '@company.com') without needing the exact full email address."
+      },
+      {
+        "question": "What is a common use case for time-based trigger filters?",
+        "options": [
+          { "option_text": "Sending different emails based on contact tags", "is_correct": false },
+          { "option_text": "Triggering reminders for appointments within 24 hours", "is_correct": true },
+          { "option_text": "Filtering contacts by their country", "is_correct": false },
+          { "option_text": "Checking if a form field is required", "is_correct": false }
+        ],
+        "explanation": "Time-based filters are essential for time-sensitive automations like appointment reminders, follow-up sequences based on contact creation date, or re-engagement campaigns for contacts who haven't been active recently."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 5,
+    "slug": "custom-events-webhooks",
+    "title": "Custom Events and Webhooks",
+    "moduleWeek": 18,
+    "moduleName": "Events and Triggers",
+    "learningGoal": "Understand how to create custom events and use webhooks to connect GoHighLevel with external systems for advanced automation scenarios.",
+    "sections": [
+      {
+        "title": "What Are Custom Events?",
+        "icon": "star",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "info",
+            "color": "purple",
+            "title": "Beyond Built-in Triggers",
+            "description": "Custom events allow you to create your own trigger types that aren't available in the standard GHL trigger list. You define the event name and when it should fire."
+          },
+          {
+            "icon": "code",
+            "color": "indigo",
+            "title": "Event Naming Conventions",
+            "description": "Use clear, descriptive names for custom events like 'payment_received', 'course_completed', or 'support_ticket_escalated'. Good naming makes workflows easier to manage."
+          },
+          {
+            "icon": "zap",
+            "color": "amber",
+            "title": "When to Use Custom Events",
+            "description": "Use custom events when you need to trigger workflows from external systems, after complex business logic, or for actions that don't have a native GHL trigger."
+          }
+        ]
+      },
+      {
+        "title": "Working with Webhooks",
+        "icon": "link",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "globe",
+            "color": "blue",
+            "title": "Incoming Webhooks",
+            "description": "Incoming webhooks allow external systems to send data to GoHighLevel and trigger workflows. You get a unique URL that other systems can POST data to."
+          },
+          {
+            "icon": "send",
+            "color": "green",
+            "title": "Outgoing Webhooks",
+            "description": "Outgoing webhooks send data FROM GoHighLevel TO external systems when triggers fire. Use these to notify other platforms about events in GHL."
+          },
+          {
+            "icon": "shield",
+            "color": "rose",
+            "title": "Webhook Security",
+            "description": "Always validate webhook payloads using signatures or tokens. Never expose sensitive data in webhook URLs. Use HTTPS endpoints only."
+          }
+        ]
+      },
+      {
+        "title": "Setting Up Custom Event Triggers",
+        "icon": "settings",
+        "color": "cyan",
+        "items": [
+          {
+            "icon": "plus-circle",
+            "color": "cyan",
+            "title": "Create the Custom Event",
+            "description": "In your workflow, select 'Custom Event' as the trigger type. Give it a unique name and optionally define expected payload structure."
+          },
+          {
+            "icon": "plug",
+            "color": "indigo",
+            "title": "Connect External Systems",
+            "description": "Configure your external system (like Stripe, Shopify, or a custom app) to send POST requests to the webhook URL when relevant events occur."
+          },
+          {
+            "icon": "test",
+            "color": "green",
+            "title": "Test the Integration",
+            "description": "Use tools like Postman or webhook.site to test your custom event trigger. Send sample payloads and verify the workflow fires correctly."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Custom events and webhooks are the bridge between GoHighLevel and the rest of your tech stack. They enable you to create automations that span multiple platforms and handle complex business scenarios that native triggers can't address alone.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Identify an External Integration Need",
+        "description": "Think about a system you use that isn't natively integrated with GHL. This could be a payment processor, learning management system, or custom application."
+      },
+      {
+        "number": 2,
+        "title": "Create a Test Webhook",
+        "description": "Set up a test webhook using webhook.site or a similar service. Create a custom event trigger in GHL and send a test payload to verify it works."
+      },
+      {
+        "number": 3,
+        "title": "Map the Data Fields",
+        "description": "Document which fields from the external system map to GHL contact fields or custom values. Plan how you'll use this data in your workflow actions."
+      }
+    ],
+    "nextLessonTitle": "Troubleshooting Events and Triggers",
+    "quizzes": [
+      {
+        "question": "What is the primary purpose of an incoming webhook in GoHighLevel?",
+        "options": [
+          { "option_text": "To send data from GHL to external systems", "is_correct": false },
+          { "option_text": "To receive data from external systems and trigger workflows", "is_correct": true },
+          { "option_text": "To schedule recurring tasks within GHL", "is_correct": false },
+          { "option_text": "To backup contact data to external storage", "is_correct": false }
+        ],
+        "explanation": "Incoming webhooks receive data from external systems via HTTP POST requests. When data arrives at the webhook URL, it can trigger workflows and update contact records in GoHighLevel."
+      },
+      {
+        "question": "When should you use a custom event instead of a built-in trigger?",
+        "options": [
+          { "option_text": "When you want faster workflow execution", "is_correct": false },
+          { "option_text": "When no built-in trigger exists for your specific scenario", "is_correct": true },
+          { "option_text": "When you have fewer than 100 contacts", "is_correct": false },
+          { "option_text": "Custom events are always preferred over built-in triggers", "is_correct": false }
+        ],
+        "explanation": "Custom events are designed for scenarios where no native GHL trigger exists, such as integrating with external systems, handling complex business logic, or triggering workflows from custom applications."
+      },
+      {
+        "question": "What security measure should you always implement with webhooks?",
+        "options": [
+          { "option_text": "Use HTTP instead of HTTPS for better performance", "is_correct": false },
+          { "option_text": "Include API keys in the webhook URL for easy access", "is_correct": false },
+          { "option_text": "Validate webhook payloads using signatures or tokens", "is_correct": true },
+          { "option_text": "Share webhook URLs publicly for testing purposes", "is_correct": false }
+        ],
+        "explanation": "Webhook security is critical. Always validate incoming payloads using signatures, tokens, or other authentication methods. Never expose sensitive data in URLs and always use HTTPS endpoints to encrypt data in transit."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 6,
+    "slug": "troubleshooting-events-triggers",
+    "title": "Troubleshooting Events and Triggers",
+    "moduleWeek": 18,
+    "moduleName": "Events and Triggers",
+    "learningGoal": "Learn systematic troubleshooting techniques to diagnose and fix common issues with events, triggers, and workflow automation in GoHighLevel.",
+    "sections": [
+      {
+        "title": "Common Trigger Problems",
+        "icon": "alert-triangle",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "x-circle",
+            "color": "rose",
+            "title": "Trigger Not Firing",
+            "description": "The most common issue. Check if the trigger is published, if filters are too restrictive, if the contact meets all conditions, and if there are conflicting workflows."
+          },
+          {
+            "icon": "repeat",
+            "color": "amber",
+            "title": "Trigger Firing Multiple Times",
+            "description": "This happens when multiple conditions match or when an action updates the contact, causing the trigger to re-evaluate. Add filters to prevent loops."
+          },
+          {
+            "icon": "clock",
+            "color": "blue",
+            "title": "Delayed Trigger Execution",
+            "description": "Some triggers have built-in delays or batch processing. Check if the trigger is time-based and allow 5-10 minutes for execution before troubleshooting."
+          }
+        ]
+      },
+      {
+        "title": "Diagnostic Tools and Techniques",
+        "icon": "search",
+        "color": "cyan",
+        "items": [
+          {
+            "icon": "activity",
+            "color": "cyan",
+            "title": "Workflow History",
+            "description": "Check the workflow execution history to see if the trigger fired and what actions were taken. Look for error messages and execution timestamps."
+          },
+          {
+            "icon": "user",
+            "color": "indigo",
+            "title": "Contact Timeline",
+            "description": "Review the contact's timeline to verify the event actually occurred. Check if tags were applied, forms were submitted, or appointments were booked as expected."
+          },
+          {
+            "icon": "filter",
+            "color": "purple",
+            "title": "Filter Validation",
+            "description": "Temporarily remove filters to test if the base trigger works. If it does, add filters back one at a time to identify which one is causing the issue."
+          }
+        ]
+      },
+      {
+        "title": "Best Practices for Reliable Triggers",
+        "icon": "shield-check",
+        "color": "green",
+        "items": [
+          {
+            "icon": "check-circle",
+            "color": "green",
+            "title": "Test Before Publishing",
+            "description": "Always test workflows with a test contact before enabling them for real contacts. Use the 'Test' button in the workflow builder to simulate trigger events."
+          },
+          {
+            "icon": "git-branch",
+            "color": "blue",
+            "title": "Avoid Trigger Loops",
+            "description": "Be careful when workflows update contacts that have update-based triggers. This can create infinite loops. Use tags or custom values to prevent re-triggering."
+          },
+          {
+            "icon": "file-text",
+            "color": "amber",
+            "title": "Document Your Workflows",
+            "description": "Keep notes on what each workflow does, what triggers it, and any special conditions. This documentation is invaluable when troubleshooting months later."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Systematic troubleshooting saves hours of frustration. Always start with the simplest explanation (Is the workflow published? Did the event actually occur?), then work methodically through filters, conditions, and external integrations. Good documentation and testing practices prevent most trigger issues before they happen.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Audit Your Active Workflows",
+        "description": "Make a list of all published workflows and verify their triggers are still relevant. Check for any workflows that might conflict with each other."
+      },
+      {
+        "number": 2,
+        "title": "Test a Problematic Trigger",
+        "description": "Pick one workflow that hasn't been working as expected. Use the workflow history and contact timeline to trace through the execution path and identify where it failed."
+      },
+      {
+        "number": 3,
+        "title": "Create a Troubleshooting Checklist",
+        "description": "Document your troubleshooting process. Create a checklist you can follow when triggers don't work: published status, filters, contact conditions, conflicting workflows."
+      }
+    ],
+    "nextLessonTitle": "Module 19: Advanced Workflow Strategies",
+    "quizzes": [
+      {
+        "question": "What should you check first when a trigger is not firing?",
+        "options": [
+          { "option_text": "The contact's email deliverability score", "is_correct": false },
+          { "option_text": "Whether the workflow is published and the event actually occurred", "is_correct": true },
+          { "option_text": "The server's CPU usage", "is_correct": false },
+          { "option_text": "The contact's billing history", "is_correct": false }
+        ],
+        "explanation": "Always start with the basics: verify the workflow is published (not in draft mode) and confirm the triggering event actually happened by checking the contact timeline. Most trigger issues are caused by unpublished workflows or events that didn't occur as expected."
+      },
+      {
+        "question": "How can you prevent a workflow from creating an infinite loop?",
+        "options": [
+          { "option_text": "Delete the workflow after it runs once", "is_correct": false },
+          { "option_text": "Use tags or custom values to prevent re-triggering", "is_correct": true },
+          { "option_text": "Limit the workflow to run only during business hours", "is_correct": false },
+          { "option_text": "Infinite loops are not possible in GoHighLevel", "is_correct": false }
+        ],
+        "explanation": "To prevent loops, add a tag at the beginning of the workflow and use a filter to check for that tag in the trigger. If the tag exists, don't run the workflow again. Alternatively, use custom values to track workflow execution state."
+      },
+      {
+        "question": "What is the best way to identify which filter is causing a trigger to fail?",
+        "options": [
+          { "option_text": "Delete all filters and recreate them in a different order", "is_correct": false },
+          { "option_text": "Temporarily remove all filters, then add them back one at a time", "is_correct": true },
+          { "option_text": "Change the trigger type to a different event", "is_correct": false },
+          { "option_text": "Contact GoHighLevel support immediately", "is_correct": false }
+        ],
+        "explanation": "The most effective troubleshooting technique is to simplify: remove all filters and confirm the base trigger works, then add filters back one at a time, testing after each addition. This isolates the problematic filter quickly and methodically."
+      }
+    ]
+  }
+]

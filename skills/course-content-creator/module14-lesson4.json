@@ -1,0 +1,147 @@
+{
+  "lessonNumber": 4,
+  "slug": "test-send-complete-document",
+  "title": "Test, Send, and Complete the Document",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Use a test contact to check the complete sender and signer experience.",
+  "sections": [
+    {
+      "title": "Test Routine",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Create and Preview",
+          "description": "Create a document from the template, choose the test contact, and preview the complete document."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Check Details",
+          "description": "Check names, prices, dates, links, and inserted information. Verify the owner of every fillable field."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Save as Draft",
+          "description": "Save as a draft and review the sending message before sending."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Send and Complete",
+          "description": "Send to the test contact, open the secure link, complete assigned fields, and verify in LeadProspectrr."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Complete a Full Test",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Document Points",
+          "description": "Take a screenshot or note at each point: draft created, message received, document opened, fields completed, completed document visible."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "Fix and Repeat",
+          "description": "Fix any error and repeat the test until the experience is smooth."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Always test a new template with a test contact first to find mistakes before real client information or terms are sent. Create as Draft is useful when a person must review or approve the document before sending. The signer does NOT need a LeadProspectrr login — they use the secure link.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Create a Test Document",
+      "description": "Create a document from your template and choose a test contact with a valid email address."
+    },
+    {
+      "number": 2,
+      "title": "Preview and Check",
+      "description": "Preview the complete document and check all names, prices, dates, links, and field ownership."
+    },
+    {
+      "number": 3,
+      "title": "Send and Complete Test",
+      "description": "Send to the test contact, open the secure link from the test inbox, complete fields, and verify in LeadProspectrr."
+    }
+  ],
+  "nextLessonTitle": "Track and Follow Up",
+  "quizzes": [
+    {
+      "question": "Why should a new template be sent to a test contact first?",
+      "options": [
+        {
+          "option_text": "It finds mistakes before real client information or terms are sent",
+          "is_correct": true
+        },
+        {
+          "option_text": "It automatically saves the template to the library",
+          "is_correct": false
+        },
+        {
+          "option_text": "It is required by LeadProspectrr terms of service",
+          "is_correct": false
+        },
+        {
+          "option_text": "It sends a copy to the support team",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Testing with a test contact finds mistakes before real client information or terms are sent, protecting your business reputation."
+    },
+    {
+      "question": "When is 'Create as Draft' useful?",
+      "options": [
+        {
+          "option_text": "When you want to send immediately without review",
+          "is_correct": false
+        },
+        {
+          "option_text": "When a person must review or approve the document before sending",
+          "is_correct": true
+        },
+        {
+          "option_text": "When the document has no fillable fields",
+          "is_correct": false
+        },
+        {
+          "option_text": "When sending to multiple recipients at once",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Create as Draft is useful when a team member must review client details and terms before the document goes out."
+    },
+    {
+      "question": "Does the signer need a LeadProspectrr login to complete the document?",
+      "options": [
+        {
+          "option_text": "Yes, they must create a LeadProspectrr account first",
+          "is_correct": false
+        },
+        {
+          "option_text": "No, the signer uses the secure link",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only if the document contains payment fields",
+          "is_correct": false
+        },
+        {
+          "option_text": "Yes, but they can use a simplified guest account",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The signer does not need a LeadProspectrr login. They receive a secure link and complete the document through that link."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "lessonNumber": 2,
+  "slug": "connect-test-review-destination",
+  "title": "Connect and Test the Review Destination",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Connect the correct business page and confirm the customer reaches the right destination.",
+  "sections": [
+    {
+      "title": "Connection Steps",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Open Reputation",
+          "description": "Navigate to the Reputation section in LeadProspectrr."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Use Setup Wizard",
+          "description": "Use the setup wizard when available to guide the connection."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Connect Review Platforms",
+          "description": "Select Connect Review Platforms and sign in to the correct Google or Facebook account."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Grant Permissions",
+          "description": "Grant the requested permissions for LeadProspectrr to access the review platform."
+        },
+        {
+          "icon": "location",
+          "color": "blue",
+          "title": "Select Business Location",
+          "description": "Select the correct business page or location from the list."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Check Connection",
+          "description": "Return to LeadProspectrr and verify the connection is active."
+        }
+      ]
+    },
+    {
+      "title": "Review Link Test",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "Open Settings",
+          "description": "Open Settings → Review Link in LeadProspectrr."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Confirm or Edit Link",
+          "description": "Confirm or edit the default review link."
+        },
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Copy the Link",
+          "description": "Copy the review link to your clipboard."
+        },
+        {
+          "icon": "eye",
+          "color": "green",
+          "title": "Open Private Browser",
+          "description": "Open a private browser window to test without cached sessions."
+        },
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "Paste and Confirm",
+          "description": "Paste the link and confirm the business name, location, and review destination are correct."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "Stop if Wrong",
+          "description": "If anything is wrong, stop and fix the connection before sending requests."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Pass the Link Test",
+      "icon": "pencil",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "document",
+          "color": "amber",
+          "title": "Record Connection Details",
+          "description": "Write down: connected platform, connected business location, date tested, test result, and person responsible for future checks."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Always test the review link in a private browser window to simulate the customer experience. Confirm the business name, location, and review destination are correct before sending any requests.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Connect Your Review Platform",
+      "description": "Follow the connection steps to link your Google or Facebook review platform."
+    },
+    {
+      "number": 2,
+      "title": "Test the Review Link",
+      "description": "Copy the review link, open a private browser, and verify it leads to the correct business page."
+    },
+    {
+      "number": 3,
+      "title": "Document the Test",
+      "description": "Record the platform, location, test date, result, and who is responsible for future checks."
+    }
+  ],
+  "nextLessonTitle": "Write and Send the Request",
+  "quizzes": [
+    {
+      "question": "Why should the review link be opened in a private browser window?",
+      "options": [
+        {
+          "option_text": "It tests the customer's direct experience without relying on an active signed-in session.",
+          "is_correct": true
+        },
+        {
+          "option_text": "It makes the page load faster.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It hides the test from analytics.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It is required by LeadProspectrr.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A private browser window tests the customer's direct experience without relying on cached sessions or saved passwords, giving an accurate view of what they will see."
+    },
+    {
+      "question": "What should you check after the link opens?",
+      "options": [
+        {
+          "option_text": "The correct business name, location, and review destination.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The number of existing reviews.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The page loading speed.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The browser version.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After the link opens, verify the correct business name, location, and review destination to ensure customers will leave reviews on the right page."
+    },
+    {
+      "question": "Should review requests be sent when the link points to the wrong location?",
+      "options": [
+        {
+          "option_text": "No",
+          "is_correct": true
+        },
+        {
+          "option_text": "Yes, the customer will find the right page.",
+          "is_correct": false
+        },
+        {
+          "option_text": "Only if the business name is correct.",
+          "is_correct": false
+        },
+        {
+          "option_text": "Yes, but only for test contacts.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Never send review requests when the link points to the wrong location. This is the most damaging simple setup error and will result in lost reviews or reviews on the wrong business."
+    }
+  ]
+}

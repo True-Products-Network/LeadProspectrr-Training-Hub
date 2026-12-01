@@ -1,0 +1,346 @@
+[
+  {
+    "lessonNumber": 5,
+    "slug": "create-use-custom-values",
+    "title": "How to Create and Use Custom Values",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Learn the simple setup process for creating Custom Values in LeadProspectrr.",
+    "sections": [
+      {
+        "title": "Creating Custom Values",
+        "icon": "settings",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "arrow-right",
+            "color": "blue",
+            "title": "Step 1: Go to Settings",
+            "description": "Navigate to Settings → Custom Values."
+          },
+          {
+            "icon": "plus",
+            "color": "green",
+            "title": "Step 2: New Custom Value",
+            "description": "Click New Custom Value to start creating."
+          },
+          {
+            "icon": "tag",
+            "color": "cyan",
+            "title": "Step 3: Give It a Name",
+            "description": "Give it a clear name that describes what it contains."
+          },
+          {
+            "icon": "edit",
+            "color": "purple",
+            "title": "Step 4: Enter the Value",
+            "description": "Enter the actual value (URL, email, phone number, etc.)."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Step 5: Save",
+            "description": "Save the Custom Value to make it available."
+          },
+          {
+            "icon": "cursor",
+            "color": "indigo",
+            "title": "Step 6: Use the Picker",
+            "description": "Insert it with the picker in supported areas like emails and workflows."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Creating Custom Values is a simple 6-step process. Use the picker to insert them—never type tokens manually.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Navigate to Custom Values",
+        "description": "Go to Settings → Custom Values and review any existing values in your account."
+      },
+      {
+        "number": 2,
+        "title": "Create Your First Value",
+        "description": "Create a Custom Value called Main Consultation Link with your booking URL."
+      },
+      {
+        "number": 3,
+        "title": "Identify Usage Places",
+        "description": "Identify 3 places you could use this Custom Value (email templates, workflows, pages)."
+      }
+    ],
+    "nextLessonTitle": "Common Mistakes to Avoid",
+    "quizzes": [
+      {
+        "question": "What is the first step to create a Custom Value?",
+        "options": [
+          { "option_text": "Open an email template", "is_correct": false },
+          { "option_text": "Go to Settings → Custom Values", "is_correct": true },
+          { "option_text": "Create a workflow", "is_correct": false },
+          { "option_text": "Edit a contact record", "is_correct": false }
+        ],
+        "explanation": "To create a Custom Value, start by navigating to Settings → Custom Values in the main menu."
+      },
+      {
+        "question": "How should you insert a Custom Value into an email or workflow?",
+        "options": [
+          { "option_text": "Type the token manually", "is_correct": false },
+          { "option_text": "Use the picker", "is_correct": true },
+          { "option_text": "Copy and paste from another email", "is_correct": false },
+          { "option_text": "Ask an admin to insert it", "is_correct": false }
+        ],
+        "explanation": "Always use the picker to insert Custom Values. This ensures the correct token is inserted and reduces errors."
+      },
+      {
+        "question": "What happens when you update a Custom Value's content?",
+        "options": [
+          { "option_text": "Only new records get the updated value", "is_correct": false },
+          { "option_text": "Every place using it automatically shows the new value", "is_correct": true },
+          { "option_text": "You have to manually update each email template", "is_correct": false },
+          { "option_text": "It only updates in workflows", "is_correct": false }
+        ],
+        "explanation": "When you update a Custom Value, every email, workflow, page, or template that uses it will automatically display the new value."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 6,
+    "slug": "common-mistakes",
+    "title": "Common Mistakes to Avoid",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Keep your setup clean and useful by avoiding common mistakes with Custom Fields and Custom Values.",
+    "sections": [
+      {
+        "title": "Common Mistakes",
+        "icon": "warning",
+        "color": "rose",
+        "items": [
+          {
+            "icon": "layers",
+            "color": "rose",
+            "title": "Creating Too Many Fields",
+            "description": "Don't create fields for everything. Focus on information you actually use for segmentation, workflows, or reporting."
+          },
+          {
+            "icon": "x",
+            "color": "amber",
+            "title": "Using a Field for Company-Wide Info",
+            "description": "Don't store information that is the same for everyone (like your phone number) in a Custom Field. Use a Custom Value instead."
+          },
+          {
+            "icon": "user",
+            "color": "purple",
+            "title": "Using a Value for Contact-Specific Info",
+            "description": "Don't store unique information about each contact in a Custom Value. Use a Custom Field instead."
+          },
+          {
+            "icon": "shuffle",
+            "color": "cyan",
+            "title": "Mixing Contact and Deal Data",
+            "description": "Don't put deal-specific information on contacts just because it's easier. Keep them properly separated."
+          },
+          {
+            "icon": "edit",
+            "color": "orange",
+            "title": "Typing Tokens Manually",
+            "description": "Don't type Custom Value tokens manually. Always use the picker to avoid mistakes."
+          },
+          {
+            "icon": "tag",
+            "color": "blue",
+            "title": "Confusing Names",
+            "description": "Don't name items in a confusing way. Use clear, descriptive names everyone understands."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Avoid these common mistakes: too many fields, wrong tool for the data, mixing record types, typing tokens manually, and confusing names.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Review Your Current Setup",
+        "description": "Review your current CRM setup and write down 3 items you would fix based on what you've learned."
+      },
+      {
+        "number": 2,
+        "title": "Identify Misused Fields",
+        "description": "Find any Custom Fields storing company-wide info that should be Custom Values, or vice versa."
+      },
+      {
+        "number": 3,
+        "title": "Plan Corrections",
+        "description": "Create a plan to fix the mistakes you've identified, prioritizing the most impactful changes."
+      }
+    ],
+    "nextLessonTitle": "Final Business Project",
+    "quizzes": [
+      {
+        "question": "Which is a mistake when using Custom Fields and Custom Values?",
+        "options": [
+          { "option_text": "Using the picker to insert Custom Values", "is_correct": false },
+          { "option_text": "Storing your company phone number in a Custom Field on every contact", "is_correct": true },
+          { "option_text": "Creating fields for information you actually use", "is_correct": false },
+          { "option_text": "Naming fields clearly", "is_correct": false }
+        ],
+        "explanation": "Storing company-wide information in a Custom Field is a mistake. This should be stored as a Custom Value instead."
+      },
+      {
+        "question": "Why shouldn't you type Custom Value tokens manually?",
+        "options": [
+          { "option_text": "Because it's slower", "is_correct": false },
+          { "option_text": "Because you might make a typo that breaks the token", "is_correct": true },
+          { "option_text": "Because it's not allowed", "is_correct": false },
+          { "option_text": "Because tokens are secret", "is_correct": false }
+        ],
+        "explanation": "Typing tokens manually can lead to typos that break the token. Always use the picker."
+      },
+      {
+        "question": "What should you do if you have deal-specific information stored on contact records?",
+        "options": [
+          { "option_text": "Leave it there since it's already set up", "is_correct": false },
+          { "option_text": "Move it to opportunity fields where it belongs", "is_correct": true },
+          { "option_text": "Delete the information", "is_correct": false },
+          { "option_text": "Convert it to a Custom Value", "is_correct": false }
+        ],
+        "explanation": "Deal-specific information should be stored on opportunities, not contacts."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 7,
+    "slug": "final-business-project",
+    "title": "Final Business Project",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Build a clean Custom Fields and Custom Values setup for your business.",
+    "sections": [
+      {
+        "title": "Your Task",
+        "icon": "target",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "checklist",
+            "color": "blue",
+            "title": "Create a Complete Setup",
+            "description": "Create a simple setup for your own business with: 5 Custom Fields, 2 Opportunity Custom Fields, and 5 Custom Values."
+          }
+        ]
+      },
+      {
+        "title": "If You Are a Speaker",
+        "icon": "mic",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "document",
+            "color": "blue",
+            "title": "Suggested Contact Fields",
+            "description": "Event Type, Speaking Topic, Event Date, Referral Source, Follow-Up Status."
+          },
+          {
+            "icon": "link",
+            "color": "cyan",
+            "title": "Suggested Custom Values",
+            "description": "Main booking link, Speaker one-sheet link, Media page URL, Office phone number, Standard sign-off."
+          }
+        ]
+      },
+      {
+        "title": "If You Are a Coach or Consultant",
+        "icon": "users",
+        "color": "green",
+        "items": [
+          {
+            "icon": "document",
+            "color": "blue",
+            "title": "Suggested Contact Fields",
+            "description": "Service Interested In, Business Stage, Budget Range, Referral Source, Preferred Contact Method."
+          },
+          {
+            "icon": "link",
+            "color": "cyan",
+            "title": "Suggested Custom Values",
+            "description": "Discovery call link, Support email, Company phone number, Client portal URL, Pricing page URL."
+          }
+        ]
+      },
+      {
+        "title": "If You Are a Service Business",
+        "icon": "tool",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "document",
+            "color": "blue",
+            "title": "Suggested Contact Fields",
+            "description": "Service Requested, Service Area, Estimate Needed, Lead Source, Project Date."
+          },
+          {
+            "icon": "link",
+            "color": "cyan",
+            "title": "Suggested Custom Values",
+            "description": "Quote request link, Main office number, Support email, Review link, Payment page URL."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Create a complete setup tailored to your business type. Start with the suggested fields and values, then customize for your specific needs.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Choose Your Business Type",
+        "description": "Identify whether you are a speaker, coach/consultant, or service business to use the appropriate suggestions."
+      },
+      {
+        "number": 2,
+        "title": "Create Your Custom Fields",
+        "description": "Create 5 Contact Custom Fields based on the suggestions for your business type."
+      },
+      {
+        "number": 3,
+        "title": "Create Your Opportunity Fields",
+        "description": "Create 2 Opportunity Custom Fields for deal-specific information."
+      },
+      {
+        "number": 4,
+        "title": "Create Your Custom Values",
+        "description": "Create 5 Custom Values for reusable business information you use repeatedly."
+      }
+    ],
+    "nextLessonTitle": "Module Complete",
+    "quizzes": [
+      {
+        "question": "How many Custom Fields should you create for the final project?",
+        "options": [
+          { "option_text": "2", "is_correct": false },
+          { "option_text": "5", "is_correct": true },
+          { "option_text": "10", "is_correct": false },
+          { "option_text": "Unlimited", "is_correct": false }
+        ],
+        "explanation": "The final project asks you to create 5 Custom Fields for contacts, plus 2 Opportunity Custom Fields, for a total of 7 fields."
+      },
+      {
+        "question": "What should you do after creating your Custom Fields and Custom Values?",
+        "options": [
+          { "option_text": "Nothing, the setup is complete", "is_correct": false },
+          { "option_text": "Test them in forms, workflows, and records to ensure they work correctly", "is_correct": true },
+          { "option_text": "Delete them and start over", "is_correct": false },
+          { "option_text": "Tell your clients to stop using the CRM", "is_correct": false }
+        ],
+        "explanation": "After creating your fields and values, you should test them in real scenarios—add them to forms, use them in workflows, and verify they appear correctly on records."
+      },
+      {
+        "question": "Which business type suggestion includes 'Event Type' as a recommended Custom Field?",
+        "options": [
+          { "option_text": "Coach or Consultant", "is_correct": false },
+          { "option_text": "Service Business", "is_correct": false },
+          { "option_text": "Speaker", "is_correct": true },
+          { "option_text": "All of the above", "is_correct": false }
+        ],
+        "explanation": "Event Type is listed as a suggested Contact Field for speakers, along with Speaking Topic, Event Date, Referral Source, and Follow-Up Status."
+      }
+    ]
+  }
+]

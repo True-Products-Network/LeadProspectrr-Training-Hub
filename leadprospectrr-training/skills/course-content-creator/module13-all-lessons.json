@@ -1,0 +1,224 @@
+[
+  {
+    "lessonNumber": 1,
+    "slug": "what-custom-fields-are",
+    "title": "What Custom Fields Are",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Understand what a Custom Field is and why it matters for storing record-specific information.",
+    "sections": [
+      {
+        "title": "What Is a Custom Field?",
+        "icon": "info",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "document",
+            "color": "blue",
+            "title": "Stores Information About a Record",
+            "description": "A Custom Field stores information about a record. The information can be different for each person or deal."
+          },
+          {
+            "icon": "users",
+            "color": "cyan",
+            "title": "Works Across Record Types",
+            "description": "You can use fields on contacts, opportunities, companies, and other supported record types."
+          }
+        ]
+      },
+      {
+        "title": "Common Examples",
+        "icon": "list",
+        "color": "green",
+        "items": [
+          {
+            "icon": "tag",
+            "color": "purple",
+            "title": "Service Interested In",
+            "description": "Track which service a lead is interested in."
+          },
+          {
+            "icon": "share",
+            "color": "cyan",
+            "title": "Referral Source",
+            "description": "Know where your leads are coming from."
+          },
+          {
+            "icon": "dollar",
+            "color": "green",
+            "title": "Budget",
+            "description": "Store budget information for each contact or deal."
+          },
+          {
+            "icon": "calendar",
+            "color": "amber",
+            "title": "Event Date",
+            "description": "Track important dates specific to each record."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Custom Fields store record-specific information that varies from person to person or deal to deal.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "List Your Lead Information",
+        "description": "List 5 pieces of information you collect from leads right now. Mark which of those should be Custom Fields."
+      },
+      {
+        "number": 2,
+        "title": "Identify Field Candidates",
+        "description": "Identify which pieces of information are unique to each contact and would work well as Custom Fields."
+      },
+      {
+        "number": 3,
+        "title": "Plan Your Fields",
+        "description": "Write down 3 Custom Fields you want to create first."
+      }
+    ],
+    "nextLessonTitle": "What Custom Values Are",
+    "quizzes": [
+      {
+        "question": "What is the main purpose of a Custom Field?",
+        "options": [
+          { "option_text": "To store reusable business information like company phone numbers", "is_correct": false },
+          { "option_text": "To store record-specific information that varies for each person or deal", "is_correct": true },
+          { "option_text": "To replace all other CRM features", "is_correct": false },
+          { "option_text": "To send emails automatically", "is_correct": false }
+        ],
+        "explanation": "Custom Fields store information about a record that can be different for each person or deal."
+      },
+      {
+        "question": "Which of these should be stored in a Custom Field?",
+        "options": [
+          { "option_text": "Company main phone number", "is_correct": false },
+          { "option_text": "A lead's budget amount", "is_correct": true },
+          { "option_text": "Your booking link", "is_correct": false },
+          { "option_text": "Support email address", "is_correct": false }
+        ],
+        "explanation": "A lead's budget is specific to that lead and varies from person to person."
+      },
+      {
+        "question": "Where can Custom Fields be used?",
+        "options": [
+          { "option_text": "Only on contacts", "is_correct": false },
+          { "option_text": "On contacts, opportunities, companies, and other supported record types", "is_correct": true },
+          { "option_text": "Only in emails", "is_correct": false },
+          { "option_text": "Only by admins", "is_correct": false }
+        ],
+        "explanation": "Custom Fields can be used on contacts, opportunities, companies, and other supported record types."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 2,
+    "slug": "what-custom-values-are",
+    "title": "What Custom Values Are",
+    "moduleWeek": 13,
+    "moduleName": "Custom Fields vs Custom Values",
+    "learningGoal": "Understand what a Custom Value is and why it saves time by storing reusable business information.",
+    "sections": [
+      {
+        "title": "What Is a Custom Value?",
+        "icon": "info",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "refresh",
+            "color": "blue",
+            "title": "Reusable Business Information",
+            "description": "A Custom Value stores reusable business information. You set it once and use it in many places."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Update Once, Apply Everywhere",
+            "description": "When it changes, you update it once. Every place that uses it updates automatically."
+          }
+        ]
+      },
+      {
+        "title": "Common Examples",
+        "icon": "list",
+        "color": "green",
+        "items": [
+          {
+            "icon": "link",
+            "color": "cyan",
+            "title": "Main Booking Link",
+            "description": "Your primary calendar booking URL used across emails and pages."
+          },
+          {
+            "icon": "mail",
+            "color": "blue",
+            "title": "Support Email",
+            "description": "Your support email address used in templates and workflows."
+          },
+          {
+            "icon": "phone",
+            "color": "green",
+            "title": "Company Phone Number",
+            "description": "Your main business phone number for signatures and contact info."
+          },
+          {
+            "icon": "video",
+            "color": "purple",
+            "title": "Zoom Room Link",
+            "description": "Your standard meeting room link for calls and appointments."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Custom Values store reusable business information that stays the same across all records. Update once, use everywhere.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "List Repeated Information",
+        "description": "List 5 things you type over and over in emails, workflows, or pages. Mark which of those should be Custom Values."
+      },
+      {
+        "number": 2,
+        "title": "Identify Value Candidates",
+        "description": "Identify information that is the same for your entire business and would work well as Custom Values."
+      },
+      {
+        "number": 3,
+        "title": "Plan Your Values",
+        "description": "Write down 3 Custom Values you want to create first."
+      }
+    ],
+    "nextLessonTitle": "Contact Fields vs Opportunity Fields",
+    "quizzes": [
+      {
+        "question": "What is the main purpose of a Custom Value?",
+        "options": [
+          { "option_text": "To store unique information about each contact", "is_correct": false },
+          { "option_text": "To store reusable business information used across many places", "is_correct": true },
+          { "option_text": "To replace custom fields", "is_correct": false },
+          { "option_text": "To track deal stages", "is_correct": false }
+        ],
+        "explanation": "Custom Values store reusable business information that you set once and use in many places."
+      },
+      {
+        "question": "Which of these should be stored as a Custom Value?",
+        "options": [
+          { "option_text": "A lead's preferred contact method", "is_correct": false },
+          { "option_text": "Your main booking link", "is_correct": true },
+          { "option_text": "A client's event date", "is_correct": false },
+          { "option_text": "A prospect's budget range", "is_correct": false }
+        ],
+        "explanation": "Your main booking link is the same for everyone and used repeatedly across emails and pages."
+      },
+      {
+        "question": "What happens when you update a Custom Value?",
+        "options": [
+          { "option_text": "Only one email template updates", "is_correct": false },
+          { "option_text": "Every place using it updates automatically", "is_correct": true },
+          { "option_text": "Nothing changes until you manually update each place", "is_correct": false },
+          { "option_text": "It only updates in workflows", "is_correct": false }
+        ],
+        "explanation": "When you update a Custom Value, every place that uses it updates automatically."
+      }
+    ]
+  }
+]

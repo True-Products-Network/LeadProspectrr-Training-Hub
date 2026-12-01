@@ -1,0 +1,214 @@
+{
+  "lessonNumber": 5,
+  "slug": "manage-posts-fix-problems",
+  "title": "Manage Posts and Fix Problems",
+  "moduleWeek": 16,
+  "moduleName": "Social Media Planner",
+  "learningGoal": "Use calendar and list views to check status and correct common publishing problems.",
+  "sections": [
+    {
+      "title": "Status-to-Action Guide",
+      "icon": "eye",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Draft",
+          "description": "Not ready or not scheduled. Action: Finish, review, approve, or remove."
+        },
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Scheduled",
+          "description": "Waiting for the selected time. Action: Check account, date, timezone, and content."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Published",
+          "description": "Accepted by the platform. Action: Open the live post and check it."
+        },
+        {
+          "icon": "warning",
+          "color": "blue",
+          "title": "Failed",
+          "description": "Not published. Action: Check connection, permissions, media, wording, and link."
+        },
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Approval Needed",
+          "description": "Waiting for an authorised person. Action: Review and approve or request changes."
+        }
+      ]
+    },
+    {
+      "title": "Troubleshooting Order",
+      "icon": "checklist",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "link",
+          "color": "amber",
+          "title": "Check Connected Account",
+          "description": "Verify the social account is still connected."
+        },
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Check Permissions",
+          "description": "Check whether the connection or permission expired."
+        },
+        {
+          "icon": "users",
+          "color": "amber",
+          "title": "Check Ownership and Role",
+          "description": "Verify platform ownership and publishing role."
+        },
+        {
+          "icon": "image",
+          "color": "amber",
+          "title": "Check Media",
+          "description": "Check media size, format, and upload status."
+        },
+        {
+          "icon": "document",
+          "color": "amber",
+          "title": "Check Caption and Link",
+          "description": "Review caption, mentions, and link for errors."
+        },
+        {
+          "icon": "clock",
+          "color": "amber",
+          "title": "Check Date and Time",
+          "description": "Verify scheduled date, time, and timezone."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Test Again",
+          "description": "Correct one item and test again."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Post Check Routine",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "green",
+          "title": "Create Weekly Appointment",
+          "description": "Create a ten-minute weekly calendar appointment called 'Social Post Check'."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "Check Failed Posts",
+          "description": "Review any failed posts and fix issues."
+        },
+        {
+          "icon": "calendar",
+          "color": "green",
+          "title": "Check Next Seven Days",
+          "description": "Review upcoming scheduled posts for the next week."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Fix and Confirm",
+          "description": "Fix wrong dates or accounts, confirm media and links, and record any recurring problems."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Use calendar and list views to manage posts. After publishing, open and check the live post. Common failure causes include expired connections, missing permissions, unsupported media, invalid wording, or broken links. Create a weekly ten-minute check routine.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Review Post Statuses",
+      "description": "Check the status of all posts in calendar and list views."
+    },
+    {
+      "number": 2,
+      "title": "Fix Failed Posts",
+      "description": "Follow the troubleshooting order to diagnose and fix failed posts."
+    },
+    {
+      "number": 3,
+      "title": "Create Weekly Check Routine",
+      "description": "Schedule a ten-minute weekly appointment to check failed posts, upcoming posts, and recurring problems."
+    }
+  ],
+  "nextLessonTitle": "Read Results and Repeat the Weekly Plan",
+  "quizzes": [
+    {
+      "question": "What should happen after a post shows Published?",
+      "options": [
+        {
+          "option_text": "Delete the post immediately",
+          "is_correct": false
+        },
+        {
+          "option_text": "Open and check the live post",
+          "is_correct": true
+        },
+        {
+          "option_text": "Schedule another post right away",
+          "is_correct": false
+        },
+        {
+          "option_text": "Change the post status to Draft",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After a post shows Published, open and check the live post on the platform to ensure it looks correct and the link works."
+    },
+    {
+      "question": "Name two common causes of a failed post.",
+      "options": [
+        {
+          "option_text": "Expired connection and missing permission",
+          "is_correct": true
+        },
+        {
+          "option_text": "Too many likes and comments",
+          "is_correct": false
+        },
+        {
+          "option_text": "High engagement rate",
+          "is_correct": false
+        },
+        {
+          "option_text": "Correct timezone settings",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Common causes of failed posts include expired connections, missing permissions, unsupported media, invalid wording, or broken links."
+    },
+    {
+      "question": "Which two views help you manage planned posts?",
+      "options": [
+        {
+          "option_text": "Calendar and list views",
+          "is_correct": true
+        },
+        {
+          "option_text": "Map and chart views",
+          "is_correct": false
+        },
+        {
+          "option_text": "Grid and timeline views",
+          "is_correct": false
+        },
+        {
+          "option_text": "Report and analytics views",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Calendar and list views in Social Planner help you manage planned posts, check statuses, and identify issues."
+    }
+  ]
+}

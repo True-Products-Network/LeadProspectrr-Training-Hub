@@ -1,0 +1,184 @@
+{
+  "lessonNumber": 1,
+  "slug": "understand-social-planner",
+  "title": "Understand the Social Planner",
+  "moduleWeek": 16,
+  "moduleName": "Social Media Planner",
+  "learningGoal": "Know what the Social Planner does and choose a realistic weekly publishing goal.",
+  "sections": [
+    {
+      "title": "What It Can Do",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Connect Social Accounts",
+          "description": "Connect supported social accounts to manage from one place."
+        },
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Create Posts",
+          "description": "Create posts with images, videos, links, hashtags, and mentions where supported."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Save Drafts",
+          "description": "Save drafts to work on later or get approval before publishing."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Publish Immediately",
+          "description": "Publish posts right away when they are ready."
+        },
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Schedule Future Posts",
+          "description": "Schedule posts to publish at the best time for your audience."
+        },
+        {
+          "icon": "image",
+          "color": "blue",
+          "title": "Adapt Content by Platform",
+          "description": "Adjust content to fit each platform's requirements and audience."
+        },
+        {
+          "icon": "calendar",
+          "color": "blue",
+          "title": "Organise on Calendar",
+          "description": "View and manage all posts on a visual calendar."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Check Statistics",
+          "description": "Review available post and account statistics to measure results."
+        }
+      ]
+    },
+    {
+      "title": "Current Supported Connections",
+      "icon": "link",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "info",
+          "color": "purple",
+          "title": "Platforms",
+          "description": "Facebook, Instagram, Threads, Google Business Profile, LinkedIn, TikTok, YouTube, Pinterest, HighLevel Community, and Bluesky. Features differ by platform."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Choose One Weekly Goal",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "lightbulb",
+          "color": "green",
+          "title": "Complete the Sentence",
+          "description": "For the next four weeks, we will publish ______ posts each week to __________________. The main audience is __________________. The main business action is __________________."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Start with Three",
+          "description": "Start with three posts if no regular schedule exists: Help, Proof, and Invitation."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Social Planner connects social accounts, creates posts, saves drafts, publishes immediately, schedules future posts, adapts content by platform, and checks statistics. Start with three posts per week if no regular schedule exists.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Navigate to Social Planner",
+      "description": "Go to Marketing → Social Planner and explore the interface."
+    },
+    {
+      "number": 2,
+      "title": "Choose Your Weekly Goal",
+      "description": "Complete the sentence with your realistic weekly publishing goal, target platform, audience, and business action."
+    },
+    {
+      "number": 3,
+      "title": "Review Supported Platforms",
+      "description": "Check which platforms are supported and what features differ between them."
+    }
+  ],
+  "nextLessonTitle": "Connect the Correct Social Account",
+  "quizzes": [
+    {
+      "question": "Where is Social Planner found?",
+      "options": [
+        {
+          "option_text": "CRM → Social Planner",
+          "is_correct": false
+        },
+        {
+          "option_text": "Marketing → Social Planner",
+          "is_correct": true
+        },
+        {
+          "option_text": "Settings → Social Planner",
+          "is_correct": false
+        },
+        {
+          "option_text": "Automation → Social Planner",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Social Planner is found under Marketing → Social Planner in LeadProspectrr."
+    },
+    {
+      "question": "Do all connected platforms support the same post types and statistics?",
+      "options": [
+        {
+          "option_text": "Yes, all platforms are identical",
+          "is_correct": false
+        },
+        {
+          "option_text": "No, features and statistics vary by platform",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only Facebook and Instagram are supported",
+          "is_correct": false
+        },
+        {
+          "option_text": "Yes, but only for paid accounts",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Features and statistics vary by platform. Each social network has different capabilities, post types, and available metrics."
+    },
+    {
+      "question": "What is a sensible first weekly goal for this module?",
+      "options": [
+        {
+          "option_text": "Ten posts per day",
+          "is_correct": false
+        },
+        {
+          "option_text": "Three posts: Help, Proof, and Invitation",
+          "is_correct": true
+        },
+        {
+          "option_text": "One post per month",
+          "is_correct": false
+        },
+        {
+          "option_text": "Fifty posts per week",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A sensible first weekly goal is three posts: one Help, one Proof, and one Invitation. This is manageable and builds a consistent routine."
+    }
+  ]
+}

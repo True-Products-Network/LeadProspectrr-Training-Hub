@@ -1,0 +1,1044 @@
+[
+{
+  "lessonNumber": 1,
+  "slug": "understand-document-journey",
+  "title": "Understand the Document Journey",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Understand what Documents and Contracts does and how a file moves from template to completion.",
+  "sections": [
+    {
+      "title": "The Simple Journey",
+      "icon": "document",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Template",
+          "description": "Holds the reusable wording and fields that can be used repeatedly."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Document",
+          "description": "Created for a particular contact or deal from a template."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Draft",
+          "description": "Checked before sending to ensure accuracy."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Recipient & Signer",
+          "description": "Receives a secure link and completes assigned fields."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Completion",
+          "description": "Document and activity record remain available in LeadProspectrr."
+        }
+      ]
+    },
+    {
+      "title": "Main Areas",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Templates",
+          "description": "Reusable documents used more than once."
+        },
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Drafts",
+          "description": "Documents being prepared or checked before sending."
+        },
+        {
+          "icon": "clock",
+          "color": "purple",
+          "title": "Waiting for Others",
+          "description": "Documents that still need action from a signer."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Completed",
+          "description": "Documents with all required actions finished."
+        },
+        {
+          "icon": "tag",
+          "color": "purple",
+          "title": "Payments",
+          "description": "Payment activity connected to documents."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Map One Document",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Speaker Example",
+          "description": "Speaking agreement → event organiser → organiser and speaker sign → fee/date/location change → invoice and event preparation begin."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Coach Example",
+          "description": "Coaching agreement → new coaching client → coach and client sign → programme/date/fee change → welcome and intake begin."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Consultant Example",
+          "description": "Project proposal → approved prospect → client signs → scope/timeline/price change → payment and kickoff begin."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Service Business Example",
+          "description": "Service estimate → qualified customer → customer signs → service/date/price change → job scheduling begins."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "A template is reusable; a document is a copy prepared for a particular contact or deal. The business should complete its planned next step immediately after completion, such as onboarding, payment, or scheduling.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Navigate to Documents and Contracts",
+      "description": "Go to Payments → Documents and Contracts and explore the main areas."
+    },
+    {
+      "number": 2,
+      "title": "Map Your Document Journey",
+      "description": "Choose one document you send regularly and map: what starts it, who receives it, who signs it, what changes, and what happens after completion."
+    },
+    {
+      "number": 3,
+      "title": "Review the Status Areas",
+      "description": "Familiarize yourself with Templates, Drafts, Waiting for Others, Completed, and Payments areas."
+    }
+  ],
+  "nextLessonTitle": "Plan the Template Before Building",
+  "quizzes": [
+    {
+      "question": "What is the main difference between a template and a document?",
+      "options": [
+        {
+          "option_text": "A template is reusable; a document is a copy prepared for a particular contact or deal.",
+          "is_correct": true
+        },
+        {
+          "option_text": "A template is sent directly; a document is only a draft.",
+          "is_correct": false
+        },
+        {
+          "option_text": "A template is for payments; a document is for signatures.",
+          "is_correct": false
+        },
+        {
+          "option_text": "There is no difference between a template and a document.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A template holds reusable wording and fields, while a document is created for a specific contact or deal from that template."
+    },
+    {
+      "question": "What does 'Waiting for Others' usually mean?",
+      "options": [
+        {
+          "option_text": "The document has been completed successfully.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The document is still in draft mode.",
+          "is_correct": false
+        },
+        {
+          "option_text": "One or more signers still need to complete an assigned action.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The document has been deleted.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "'Waiting for Others' means one or more signers still need to complete their assigned fields or actions on the document."
+    },
+    {
+      "question": "What should happen immediately after a document is completed?",
+      "options": [
+        {
+          "option_text": "Delete the document from the system.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The business should complete its planned next step, such as onboarding, payment, or scheduling.",
+          "is_correct": true
+        },
+        {
+          "option_text": "Wait for the client to request the next step.",
+          "is_correct": false
+        },
+        {
+          "option_text": "Create a new template from the completed document.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After completion, the business should immediately begin its planned next step, such as onboarding, payment collection, or scheduling."
+    }
+  ]
+},
+{
+  "lessonNumber": 2,
+  "slug": "plan-template-before-building",
+  "title": "Plan the Template Before Building",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Decide what belongs in the template, what changes for each contact, and who must complete each field.",
+  "sections": [
+    {
+      "title": "Three Types of Information",
+      "icon": "document",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Fixed Information",
+          "description": "Stays the same in most copies: business name, contact details, standard service description, standard terms, general responsibilities."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Changing Information",
+          "description": "Changes for each client or project: client name, service or package, price, start date, delivery date, project details."
+        },
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Action Fields",
+          "description": "Must be completed by a person: signature, signature date, initials, checkbox, text box, payment information."
+        }
+      ]
+    },
+    {
+      "title": "Field Ownership",
+      "icon": "settings",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Correct Assignment",
+          "description": "Every action field must belong to the correct signer. A client should not receive the sender's signature field."
+        },
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Common Error",
+          "description": "A team member should not receive the client's fields. Field ownership is the most common setup error."
+        }
+      ]
+    },
+    {
+      "title": "Planning Worksheet",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Template Details",
+          "description": "Write down: template name, purpose, sending point, recipient, signer or signers."
+        },
+        {
+          "icon": "pencil",
+          "color": "green",
+          "title": "Content Details",
+          "description": "List: fixed information, changing information, required fields."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Next Action",
+          "description": "Define the next action after completion: onboarding, scheduling, payment, etc."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "The client's name should become a custom value, not standard legal wording. Every fillable field must have the correct owner so the right person can see and complete it. Legal terms should be reviewed by a qualified attorney before use with clients.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Complete the Planning Worksheet",
+      "description": "Write down template name, purpose, sending point, recipient, signers, fixed information, changing information, required fields, and next action."
+    },
+    {
+      "number": 2,
+      "title": "Identify Fixed vs Changing Information",
+      "description": "Review your current document and categorize each piece of information as fixed or changing."
+    },
+    {
+      "number": 3,
+      "title": "Assign Field Ownership",
+      "description": "For every action field, clearly identify which signer must complete it."
+    }
+  ],
+  "nextLessonTitle": "Build the Template",
+  "quizzes": [
+    {
+      "question": "Which information should become a custom value: standard legal wording or the client's name?",
+      "options": [
+        {
+          "option_text": "Standard legal wording",
+          "is_correct": false
+        },
+        {
+          "option_text": "The client's name",
+          "is_correct": true
+        },
+        {
+          "option_text": "Both should be custom values",
+          "is_correct": false
+        },
+        {
+          "option_text": "Neither should be custom values",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The client's name is changing information that should be a custom value. Standard legal wording is fixed information that stays the same."
+    },
+    {
+      "question": "Why must each fillable field have the correct owner?",
+      "options": [
+        {
+          "option_text": "To make the document look more professional",
+          "is_correct": false
+        },
+        {
+          "option_text": "The correct person must be able to see and complete the field",
+          "is_correct": true
+        },
+        {
+          "option_text": "To reduce the number of fields in the document",
+          "is_correct": false
+        },
+        {
+          "option_text": "To automatically fill in the field data",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Field ownership ensures the correct signer receives and can complete their assigned fields. A client should not receive the sender's signature field."
+    },
+    {
+      "question": "Who should review legal terms before the template is used with clients?",
+      "options": [
+        {
+          "option_text": "The marketing team",
+          "is_correct": false
+        },
+        {
+          "option_text": "A qualified attorney",
+          "is_correct": true
+        },
+        {
+          "option_text": "The sales team",
+          "is_correct": false
+        },
+        {
+          "option_text": "No review is necessary",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A qualified attorney should review all legal terms before templates are used with clients. This module teaches the software process, not legal advice."
+    }
+  ]
+},
+{
+  "lessonNumber": 3,
+  "slug": "build-the-template",
+  "title": "Build the Template",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Create a clear, reusable template inside LeadProspectrr.",
+  "sections": [
+    {
+      "title": "Step-by-Step Build",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Navigate to Templates",
+          "description": "Go to Payments → Documents and Contracts → Templates."
+        },
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Create New Template",
+          "description": "Select + New → Create New Template."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Name and Brand",
+          "description": "Enter a clear name, add the business logo and document title."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Add Wording and Fields",
+          "description": "Add main wording in short labelled sections, insert custom values, add product lists, fillable fields, and assign every field to the correct signer."
+        }
+      ]
+    },
+    {
+      "title": "Naming Pattern",
+      "icon": "tag",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Pattern: Document Type — Service or Audience — Version",
+          "description": "Use a consistent naming pattern to make templates easier to find."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Examples",
+          "description": "Speaking Agreement — Keynote — 2026, Coaching Agreement — Group Programme — 2026, Consulting Proposal — Strategy Project — 2026."
+        }
+      ]
+    },
+    {
+      "title": "Quick Review Checklist",
+      "icon": "eye",
+      "color": "green",
+      "items": [
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Title and Client",
+          "description": "Is the title clear? Is the client named correctly?"
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Scope and Price",
+          "description": "Are the scope and price easy to find?"
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Dates and Fields",
+          "description": "Are dates clear? Does every signer have the correct fields?"
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Legal Review",
+          "description": "Has legal wording been reviewed when needed?"
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Reusable templates are created in Payments → Documents and Contracts → Templates. Use the naming pattern: Document Type — Service or Audience — Version. Changes to a template do NOT alter documents that have already been sent.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Create Your First Template",
+      "description": "Go to Payments → Documents and Contracts → Templates and create a new template with a clear name."
+    },
+    {
+      "number": 2,
+      "title": "Add Content and Fields",
+      "description": "Add your wording, custom values, product lists, and fillable fields. Assign every field to the correct signer."
+    },
+    {
+      "number": 3,
+      "title": "Save and Review",
+      "description": "Save the template and run through the Quick Review Checklist before testing."
+    }
+  ],
+  "nextLessonTitle": "Test, Send, and Complete the Document",
+  "quizzes": [
+    {
+      "question": "Where are reusable templates created?",
+      "options": [
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        },
+        {
+          "option_text": "Payments → Documents and Contracts → Templates",
+          "is_correct": true
+        },
+        {
+          "option_text": "Contacts → Documents",
+          "is_correct": false
+        },
+        {
+          "option_text": "Settings → Templates",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Reusable templates are created in Payments → Documents and Contracts → Templates by selecting + New → Create New Template."
+    },
+    {
+      "question": "What naming pattern makes templates easier to find?",
+      "options": [
+        {
+          "option_text": "Date — Client Name — Version",
+          "is_correct": false
+        },
+        {
+          "option_text": "Document Type — Service or Audience — Version",
+          "is_correct": true
+        },
+        {
+          "option_text": "Version — Date — Document Type",
+          "is_correct": false
+        },
+        {
+          "option_text": "Client Name — Date — Service",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Use the pattern: Document Type — Service or Audience — Version. Examples: Speaking Agreement — Keynote — 2026."
+    },
+    {
+      "question": "Do changes to a template alter a document that has already been sent?",
+      "options": [
+        {
+          "option_text": "Yes, all sent documents are automatically updated",
+          "is_correct": false
+        },
+        {
+          "option_text": "No, sent documents are not changed by later template edits",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only if the document is in draft status",
+          "is_correct": false
+        },
+        {
+          "option_text": "Only if the recipient has not yet opened it",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Sent documents are not changed by later template edits. Each document is a snapshot created at the time of sending."
+    }
+  ]
+},
+{
+  "lessonNumber": 4,
+  "slug": "test-send-complete-document",
+  "title": "Test, Send, and Complete the Document",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Use a test contact to check the complete sender and signer experience.",
+  "sections": [
+    {
+      "title": "Test Routine",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Create and Preview",
+          "description": "Create a document from the template, choose the test contact, and preview the complete document."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Check Details",
+          "description": "Check names, prices, dates, links, and inserted information. Verify the owner of every fillable field."
+        },
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Save as Draft",
+          "description": "Save as a draft and review the sending message before sending."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Send and Complete",
+          "description": "Send to the test contact, open the secure link, complete assigned fields, and verify in LeadProspectrr."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Complete a Full Test",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Document Points",
+          "description": "Take a screenshot or note at each point: draft created, message received, document opened, fields completed, completed document visible."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "Fix and Repeat",
+          "description": "Fix any error and repeat the test until the experience is smooth."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Always test a new template with a test contact first to find mistakes before real client information or terms are sent. Create as Draft is useful when a person must review or approve the document before sending. The signer does NOT need a LeadProspectrr login — they use the secure link.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Create a Test Document",
+      "description": "Create a document from your template and choose a test contact with a valid email address."
+    },
+    {
+      "number": 2,
+      "title": "Preview and Check",
+      "description": "Preview the complete document and check all names, prices, dates, links, and field ownership."
+    },
+    {
+      "number": 3,
+      "title": "Send and Complete Test",
+      "description": "Send to the test contact, open the secure link from the test inbox, complete fields, and verify in LeadProspectrr."
+    }
+  ],
+  "nextLessonTitle": "Track and Follow Up",
+  "quizzes": [
+    {
+      "question": "Why should a new template be sent to a test contact first?",
+      "options": [
+        {
+          "option_text": "It finds mistakes before real client information or terms are sent",
+          "is_correct": true
+        },
+        {
+          "option_text": "It automatically saves the template to the library",
+          "is_correct": false
+        },
+        {
+          "option_text": "It is required by LeadProspectrr terms of service",
+          "is_correct": false
+        },
+        {
+          "option_text": "It sends a copy to the support team",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Testing with a test contact finds mistakes before real client information or terms are sent, protecting your business reputation."
+    },
+    {
+      "question": "When is 'Create as Draft' useful?",
+      "options": [
+        {
+          "option_text": "When you want to send immediately without review",
+          "is_correct": false
+        },
+        {
+          "option_text": "When a person must review or approve the document before sending",
+          "is_correct": true
+        },
+        {
+          "option_text": "When the document has no fillable fields",
+          "is_correct": false
+        },
+        {
+          "option_text": "When sending to multiple recipients at once",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Create as Draft is useful when a team member must review client details and terms before the document goes out."
+    },
+    {
+      "question": "Does the signer need a LeadProspectrr login to complete the document?",
+      "options": [
+        {
+          "option_text": "Yes, they must create a LeadProspectrr account first",
+          "is_correct": false
+        },
+        {
+          "option_text": "No, the signer uses the secure link",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only if the document contains payment fields",
+          "is_correct": false
+        },
+        {
+          "option_text": "Yes, but they can use a simplified guest account",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The signer does not need a LeadProspectrr login. They receive a secure link and complete the document through that link."
+    }
+  ]
+},
+{
+  "lessonNumber": 5,
+  "slug": "track-and-follow-up",
+  "title": "Track and Follow Up",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Use document status to decide the next action.",
+  "sections": [
+    {
+      "title": "Status-to-Action Guide",
+      "icon": "eye",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Draft — Not Sent",
+          "description": "Review and send, or delete an unneeded draft."
+        },
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Waiting for Others — Action Needed",
+          "description": "A signer has not finished. Check the signer and send a polite reminder."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Completed — All Done",
+          "description": "All required actions are finished. Begin onboarding, scheduling, payment, or delivery."
+        },
+        {
+          "icon": "tag",
+          "color": "blue",
+          "title": "Payment Incomplete",
+          "description": "The document step may be done but payment is not. Send the correct payment follow-up."
+        }
+      ]
+    },
+    {
+      "title": "A Clear Reminder Message",
+      "icon": "mail",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "document",
+          "color": "amber",
+          "title": "What Was Sent",
+          "description": "State clearly what document was sent and when."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Required Action",
+          "description": "Explain what action is still needed from the signer."
+        },
+        {
+          "icon": "link",
+          "color": "amber",
+          "title": "Secure Link Location",
+          "description": "Tell them where to find the secure link."
+        },
+        {
+          "icon": "chat",
+          "color": "amber",
+          "title": "How to Ask Questions",
+          "description": "Provide a way for the signer to ask questions if needed."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Write Two Follow-Ups",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "green",
+          "title": "Reminder for Unsigned Document",
+          "description": "Write a polite reminder that includes what was sent, what action is needed, where the link is, and how to ask questions."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Thank-You After Completion",
+          "description": "Write a thank-you message that confirms completion and outlines the next steps."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Use document status to decide the next action: Draft means review and send, Waiting for Others means send a reminder, Completed means begin the next business step. A reminder message should contain four pieces: what was sent, the required action, where the link is, and how to ask questions.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Review Document Statuses",
+      "description": "Go to Documents and Contracts and review the status of your documents."
+    },
+    {
+      "number": 2,
+      "title": "Write a Reminder Message",
+      "description": "Write a reminder for an unsigned document that includes all four required pieces."
+    },
+    {
+      "number": 3,
+      "title": "Write a Completion Message",
+      "description": "Write a thank-you message after completion that confirms next steps."
+    }
+  ],
+  "nextLessonTitle": "Add a Simple Workflow",
+  "quizzes": [
+    {
+      "question": "Which status tells you that a signer still needs to act?",
+      "options": [
+        {
+          "option_text": "Draft",
+          "is_correct": false
+        },
+        {
+          "option_text": "Completed",
+          "is_correct": false
+        },
+        {
+          "option_text": "Waiting for Others",
+          "is_correct": true
+        },
+        {
+          "option_text": "Payment Incomplete",
+          "is_correct": false
+        }
+      ],
+      "explanation": "'Waiting for Others' means a signer has not finished their required actions. This is when you should check the signer and send a polite reminder."
+    },
+    {
+      "question": "What four pieces should a reminder contain?",
+      "options": [
+        {
+          "option_text": "What was sent, the required action, where the link is, and how to ask a question",
+          "is_correct": true
+        },
+        {
+          "option_text": "The price, the deadline, the contract terms, and the payment method",
+          "is_correct": false
+        },
+        {
+          "option_text": "The sender's name, the date sent, the document type, and the client ID",
+          "is_correct": false
+        },
+        {
+          "option_text": "The template name, the version number, the module name, and the lesson number",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A clear reminder message should state: what was sent, what action is still needed, where to find the secure link, and how to ask a question."
+    },
+    {
+      "question": "Name one action that can begin after completion.",
+      "options": [
+        {
+          "option_text": "Delete the document",
+          "is_correct": false
+        },
+        {
+          "option_text": "Onboarding, scheduling, payment, or service delivery",
+          "is_correct": true
+        },
+        {
+          "option_text": "Create a new template",
+          "is_correct": false
+        },
+        {
+          "option_text": "Send another reminder",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After completion, begin the planned next step such as onboarding, scheduling, payment collection, project kickoff, or service delivery."
+    }
+  ]
+},
+{
+  "lessonNumber": 6,
+  "slug": "add-simple-workflow",
+  "title": "Add a Simple Workflow",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Decide whether a workflow should create, send, or follow up on the document.",
+  "sections": [
+    {
+      "title": "Start Manually",
+      "icon": "settings",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Template Tested",
+          "description": "Use the process manually until the template has passed a full test."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Trigger is Clear",
+          "description": "The trigger for sending the document is clearly defined."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Contact Has Email",
+          "description": "The correct contact always has a valid email address."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Rules and Next Action Known",
+          "description": "The sender and signer rules are correct, and the next action is known."
+        }
+      ]
+    },
+    {
+      "title": "Workflow Example",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "tag",
+          "color": "purple",
+          "title": "Trigger",
+          "description": "Opportunity moves to 'Proposal Approved'."
+        },
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Action",
+          "description": "Send Documents and Contracts using the Consulting Agreement — Standard template."
+        },
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Sending Mode",
+          "description": "Create as Draft for team review before sending."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Next Action",
+          "description": "Notify the assigned user. After team checks the draft, it can be sent manually."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Draw the Automation",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "lightbulb",
+          "color": "green",
+          "title": "Complete the Sentence",
+          "description": "When [trigger] happens, LeadProspectrr should create/send [document]. If it is completed, the next step is [action]. If it is not completed after [days] days, [follow-up] should happen."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Start manually until the template is tested, the trigger is clear, contacts have email addresses, and the next action is known. A workflow can create a draft instead of sending directly to let a person check client details and terms before the document goes out. A valid email address is required before a document can be sent correctly.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Check Prerequisites",
+      "description": "Ensure template is tested, trigger is clear, contact has valid email, and next action is known."
+    },
+    {
+      "number": 2,
+      "title": "Map Your Workflow",
+      "description": "Complete the sentence: When [trigger] happens, create/send [document]. If completed, next step is [action]. If not completed after [days], [follow-up] should happen."
+    },
+    {
+      "number": 3,
+      "title": "Decide on Draft vs Direct Send",
+      "description": "Choose whether the workflow should create a draft for review or send directly."
+    }
+  ],
+  "nextLessonTitle": "Module Complete",
+  "quizzes": [
+    {
+      "question": "Name two possible workflow triggers for a document.",
+      "options": [
+        {
+          "option_text": "A tag being added or an opportunity stage changing",
+          "is_correct": true
+        },
+        {
+          "option_text": "The user logging in or logging out",
+          "is_correct": false
+        },
+        {
+          "option_text": "A calendar event starting or ending",
+          "is_correct": false
+        },
+        {
+          "option_text": "A payment being received or refunded",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Common triggers include a tag being added to a contact or an opportunity stage changing, such as moving to 'Proposal Approved'."
+    },
+    {
+      "question": "Why might a workflow create a draft instead of sending directly?",
+      "options": [
+        {
+          "option_text": "To let a person check client details and terms before the document goes out",
+          "is_correct": true
+        },
+        {
+          "option_text": "To save storage space in LeadProspectrr",
+          "is_correct": false
+        },
+        {
+          "option_text": "To prevent the document from being signed",
+          "is_correct": false
+        },
+        {
+          "option_text": "To automatically delete the document after review",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Creating a draft allows a team member to review client details and terms before the document is actually sent to the client."
+    },
+    {
+      "question": "What contact detail is required before a document can be sent correctly through the workflow?",
+      "options": [
+        {
+          "option_text": "A valid email address",
+          "is_correct": true
+        },
+        {
+          "option_text": "A phone number",
+          "is_correct": false
+        },
+        {
+          "option_text": "A mailing address",
+          "is_correct": false
+        },
+        {
+          "option_text": "A social media profile",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A valid email address is required for the contact to receive the secure link and complete the document."
+    }
+  ]
+}]

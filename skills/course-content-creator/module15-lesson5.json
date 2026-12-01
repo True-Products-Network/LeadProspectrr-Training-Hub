@@ -1,0 +1,227 @@
+{
+  "lessonNumber": 5,
+  "slug": "respond-professionally-fairly",
+  "title": "Respond Professionally and Fairly",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Reply to feedback without arguing, revealing private information, or using the same canned sentence every time.",
+  "sections": [
+    {
+      "title": "Four Response Rules",
+      "icon": "checklist",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Respond Promptly",
+          "description": "Reply to reviews in a timely manner to show you value customer feedback."
+        },
+        {
+          "icon": "users",
+          "color": "blue",
+          "title": "Use the Reviewer's Name",
+          "description": "Personalize the response by using the reviewer's name when appropriate."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Refer to the Experience",
+          "description": "Mention the experience without repeating private details."
+        },
+        {
+          "icon": "chat",
+          "color": "blue",
+          "title": "Move Private Discussion Offline",
+          "description": "Move sensitive or detailed problem-solving to a private channel."
+        }
+      ]
+    },
+    {
+      "title": "Response Patterns",
+      "icon": "document",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "star",
+          "color": "green",
+          "title": "Positive Review",
+          "description": "Thank them + mention a real detail + state appreciation."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Neutral Review",
+          "description": "Thank them + acknowledge both parts + state what will be reviewed."
+        },
+        {
+          "icon": "warning",
+          "color": "rose",
+          "title": "Negative Review",
+          "description": "Acknowledge the concern + stay calm + invite direct contact."
+        },
+        {
+          "icon": "eye",
+          "color": "indigo",
+          "title": "Suspected Fake Review",
+          "description": "Save records + avoid a public argument + use the review platform's reporting process."
+        }
+      ]
+    },
+    {
+      "title": "Fair-Review Practices",
+      "icon": "check",
+      "color": "green",
+      "items": [
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Request from Genuine Customers",
+          "description": "Only request reviews from real customers who have used your service."
+        },
+        {
+          "icon": "pencil",
+          "color": "green",
+          "title": "Ask for Honest Feedback",
+          "description": "Ask for honest feedback rather than a guaranteed positive rating."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "No Fake Reviews",
+          "description": "Do not buy or create fake reviews."
+        },
+        {
+          "icon": "warning",
+          "color": "green",
+          "title": "No Reward Manipulation",
+          "description": "Do not reward only positive reviews or pressure people to change truthful criticism."
+        },
+        {
+          "icon": "document",
+          "color": "green",
+          "title": "Disclose Relationships",
+          "description": "Disclose relationships or permitted incentives when required."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Follow FTC and Platform Rules",
+          "description": "Follow current FTC and platform rules for reviews and testimonials."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Write Three Replies",
+      "icon": "pencil",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "star",
+          "color": "green",
+          "title": "Five-Star Review",
+          "description": "Write a reply to a five-star review with useful detail."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Three-Star Review",
+          "description": "Write a reply to a three-star review with a fair suggestion."
+        },
+        {
+          "icon": "warning",
+          "color": "rose",
+          "title": "One-Star Review",
+          "description": "Write a reply to a one-star review that needs private follow-up."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Respond promptly, use the reviewer's name, refer to the experience without private details, and move sensitive discussions offline. Never place private client, account, health, payment, or case details in a public response. Always request honest reviews, not guaranteed positive ratings.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Write a Positive Response",
+      "description": "Write a reply to a five-star review that thanks them, mentions a detail, and states appreciation."
+    },
+    {
+      "number": 2,
+      "title": "Write a Neutral Response",
+      "description": "Write a reply to a three-star review that acknowledges both praise and concern."
+    },
+    {
+      "number": 3,
+      "title": "Write a Negative Response",
+      "description": "Write a reply to a one-star review that acknowledges the concern calmly and invites direct contact."
+    }
+  ],
+  "nextLessonTitle": "Display Reviews and Plan Automation",
+  "quizzes": [
+    {
+      "question": "What should never be placed in a public response?",
+      "options": [
+        {
+          "option_text": "A thank-you message",
+          "is_correct": false
+        },
+        {
+          "option_text": "Private client, account, health, payment, or case details",
+          "is_correct": true
+        },
+        {
+          "option_text": "The business name",
+          "is_correct": false
+        },
+        {
+          "option_text": "An invitation to contact directly",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Never place private client, account, health, payment, or case details in a public response. Move sensitive discussions to a private channel."
+    },
+    {
+      "question": "What should a business request: an honest review or a five-star review?",
+      "options": [
+        {
+          "option_text": "A five-star review",
+          "is_correct": false
+        },
+        {
+          "option_text": "An honest review",
+          "is_correct": true
+        },
+        {
+          "option_text": "Only positive reviews",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reviews with photos",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Businesses should request honest reviews, not guaranteed positive ratings. Asking for five-star reviews violates fair-review practices and platform rules."
+    },
+    {
+      "question": "What is the first public-response goal when a review is negative?",
+      "options": [
+        {
+          "option_text": "Argue with the reviewer publicly",
+          "is_correct": false
+        },
+        {
+          "option_text": "Acknowledge the concern calmly and invite the right next step",
+          "is_correct": true
+        },
+        {
+          "option_text": "Delete the review immediately",
+          "is_correct": false
+        },
+        {
+          "option_text": "Offer a refund in the public response",
+          "is_correct": false
+        }
+      ],
+      "explanation": "When responding to a negative review, acknowledge the concern calmly and invite the customer to take the next step privately, such as contacting you directly."
+    }
+  ]
+}

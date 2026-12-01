@@ -1,0 +1,233 @@
+{
+  "lessonNumber": 3,
+  "slug": "build-useful-post",
+  "title": "Build One Useful Post",
+  "moduleWeek": 16,
+  "moduleName": "Social Media Planner",
+  "learningGoal": "Create one post with a single purpose and a clear next action.",
+  "sections": [
+    {
+      "title": "Pick One Purpose",
+      "icon": "lightbulb",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "help",
+          "color": "blue",
+          "title": "Help",
+          "description": "Answer a common question or give a useful tip."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Proof",
+          "description": "Share a genuine result, review, example, process, or lesson with permission."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Invitation",
+          "description": "Invite the reader to register, book, reply, download, watch, or visit."
+        }
+      ]
+    },
+    {
+      "title": "Simple Post Formula",
+      "icon": "document",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Opening",
+          "description": "Name the question, situation, or result."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "purple",
+          "title": "Value",
+          "description": "Give one useful point or short story."
+        },
+        {
+          "icon": "link",
+          "color": "purple",
+          "title": "Next Action",
+          "description": "Tell the reader what to do next."
+        }
+      ]
+    },
+    {
+      "title": "Build Steps",
+      "icon": "checklist",
+      "color": "green",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "green",
+          "title": "Create New Post",
+          "description": "Select New Post → Create New Post."
+        },
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "Choose Account",
+          "description": "Choose one connected account."
+        },
+        {
+          "icon": "pencil",
+          "color": "green",
+          "title": "Write Opening",
+          "description": "Write the opening line that names the question or situation."
+        },
+        {
+          "icon": "lightbulb",
+          "color": "green",
+          "title": "Add Value",
+          "description": "Add the useful point or short story."
+        },
+        {
+          "icon": "image",
+          "color": "green",
+          "title": "Add Media",
+          "description": "Add approved images or videos."
+        },
+        {
+          "icon": "link",
+          "color": "green",
+          "title": "Test Link",
+          "description": "Add and test the link when needed."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Add Next Action",
+          "description": "Add one clear next action for the reader."
+        },
+        {
+          "icon": "eye",
+          "color": "green",
+          "title": "Preview",
+          "description": "Preview the post before saving or publishing."
+        }
+      ]
+    },
+    {
+      "title": "Audience Examples",
+      "icon": "users",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "users",
+          "color": "amber",
+          "title": "Speaker",
+          "description": "Help: one question event organisers should ask before booking a keynote."
+        },
+        {
+          "icon": "users",
+          "color": "amber",
+          "title": "Coach",
+          "description": "Help: one small exercise connected to the coaching topic."
+        },
+        {
+          "icon": "users",
+          "color": "amber",
+          "title": "Consultant",
+          "description": "Proof: a project lesson with identifying details removed or approved."
+        },
+        {
+          "icon": "users",
+          "color": "amber",
+          "title": "Service Business",
+          "description": "Invitation: book a seasonal service before a clear deadline."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Every post should have one purpose: Help, Proof, or Invitation. Use the simple formula: Opening, Value, Next Action. Only use client results or images with the right permission and after removing private information.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Choose a Purpose",
+      "description": "Decide if your post will Help, provide Proof, or be an Invitation."
+    },
+    {
+      "number": 2,
+      "title": "Write the Post",
+      "description": "Follow the formula: Opening, Value, Next Action. Add media and test links."
+    },
+    {
+      "number": 3,
+      "title": "Save as Draft",
+      "description": "Save the post as a draft and ask someone to read it and identify the one action it asks them to take."
+    }
+  ],
+  "nextLessonTitle": "Adapt, Preview, and Schedule",
+  "quizzes": [
+    {
+      "question": "What are the three suggested post purposes?",
+      "options": [
+        {
+          "option_text": "Help, Proof, and Invitation",
+          "is_correct": true
+        },
+        {
+          "option_text": "Sell, Promote, and Advertise",
+          "is_correct": false
+        },
+        {
+          "option_text": "Image, Video, and Text",
+          "is_correct": false
+        },
+        {
+          "option_text": "Morning, Afternoon, and Evening",
+          "is_correct": false
+        }
+      ],
+      "explanation": "The three suggested post purposes are Help (answer a question), Proof (share a result), and Invitation (offer a next step)."
+    },
+    {
+      "question": "How many main next actions should a simple post contain?",
+      "options": [
+        {
+          "option_text": "One",
+          "is_correct": true
+        },
+        {
+          "option_text": "Two",
+          "is_correct": false
+        },
+        {
+          "option_text": "Three",
+          "is_correct": false
+        },
+        {
+          "option_text": "As many as possible",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A simple post should contain one main next action to avoid confusing the reader and make it clear what to do next."
+    },
+    {
+      "question": "When should client results or images be used?",
+      "options": [
+        {
+          "option_text": "Only with the right permission and after private information has been removed or approved",
+          "is_correct": true
+        },
+        {
+          "option_text": "Whenever they are available",
+          "is_correct": false
+        },
+        {
+          "option_text": "Only for paid clients",
+          "is_correct": false
+        },
+        {
+          "option_text": "Never, they are not allowed",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Client results or images should only be used with the right permission and after private information has been removed or approved."
+    }
+  ]
+}

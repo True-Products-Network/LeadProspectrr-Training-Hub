@@ -1,0 +1,190 @@
+{
+  "lessonNumber": 6,
+  "slug": "display-reviews-plan-automation",
+  "title": "Display Reviews and Plan Automation",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Prepare a simple website widget and decide when a workflow should send requests.",
+  "sections": [
+    {
+      "title": "Widget Steps",
+      "icon": "image",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Open Reputation → Widgets",
+          "description": "Navigate to Reputation → Widgets in LeadProspectrr."
+        },
+        {
+          "icon": "image",
+          "color": "blue",
+          "title": "Choose Widget Layout",
+          "description": "Select a widget layout that fits your website design."
+        },
+        {
+          "icon": "link",
+          "color": "blue",
+          "title": "Select Review Sources",
+          "description": "Choose the connected review sources to display."
+        },
+        {
+          "icon": "settings",
+          "color": "blue",
+          "title": "Adjust Colors and Settings",
+          "description": "Customize colors and display settings to match your brand."
+        },
+        {
+          "icon": "eye",
+          "color": "blue",
+          "title": "Preview Layouts",
+          "description": "Preview both desktop and mobile layouts before publishing."
+        },
+        {
+          "icon": "document",
+          "color": "blue",
+          "title": "Copy Embed Code",
+          "description": "Copy the embed code to add to your website."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Test Live Result",
+          "description": "Add to a test page and verify the live result looks correct."
+        }
+      ]
+    },
+    {
+      "title": "Simple Workflow Plan",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "tag",
+          "color": "purple",
+          "title": "Trigger",
+          "description": "Opportunity moves to 'Service Complete'."
+        },
+        {
+          "icon": "clock",
+          "color": "purple",
+          "title": "Wait",
+          "description": "Wait one day before sending the request."
+        },
+        {
+          "icon": "mail",
+          "color": "purple",
+          "title": "Action",
+          "description": "Send Review Request via email or text based on contact permissions."
+        },
+        {
+          "icon": "warning",
+          "color": "purple",
+          "title": "Stop Rule",
+          "description": "Do not keep sending after the chosen completion or response condition."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Plan Before Building",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "lightbulb",
+          "color": "green",
+          "title": "Complete the Sentence",
+          "description": "When __________________ is completed, wait ______, then send the review request by __________________. The request process stops when __________________."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Review widgets are created in Reputation → Widgets with customizable layouts and colors. A workflow should include a trigger, wait period, action, and stop rule to prevent repeated requests. Always test the widget on a test page before going live.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Create a Review Widget",
+      "description": "Go to Reputation → Widgets, choose a layout, select sources, adjust colors, and preview."
+    },
+    {
+      "number": 2,
+      "title": "Test the Widget",
+      "description": "Copy the embed code, add it to a test page, and verify desktop and mobile views."
+    },
+    {
+      "number": 3,
+      "title": "Plan Your Workflow",
+      "description": "Complete the sentence: When [trigger] is completed, wait [time], then send by [channel]. Stop when [condition]."
+    }
+  ],
+  "nextLessonTitle": "Module Complete",
+  "quizzes": [
+    {
+      "question": "Where are review widgets created?",
+      "options": [
+        {
+          "option_text": "Settings → Review Link",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Widgets",
+          "is_correct": true
+        },
+        {
+          "option_text": "Automation → Workflows",
+          "is_correct": false
+        },
+        {
+          "option_text": "Reputation → Requests",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Review widgets are created in Reputation → Widgets, where you can choose layouts, select sources, and customize display settings."
+    },
+    {
+      "question": "Name one suitable workflow trigger for a service business.",
+      "options": [
+        {
+          "option_text": "A completed appointment, job, or opportunity stage",
+          "is_correct": true
+        },
+        {
+          "option_text": "A new contact being added",
+          "is_correct": false
+        },
+        {
+          "option_text": "A calendar event starting",
+          "is_correct": false
+        },
+        {
+          "option_text": "A payment being refunded",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A completed appointment, job, or opportunity stage (like 'Service Complete') is a suitable trigger for sending review requests in a service business."
+    },
+    {
+      "question": "Why does the workflow need a stop rule?",
+      "options": [
+        {
+          "option_text": "It prevents repeated requests after the process is complete.",
+          "is_correct": true
+        },
+        {
+          "option_text": "It reduces the cost of sending messages.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It hides the workflow from other users.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It automatically deletes old reviews.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A stop rule prevents the workflow from sending repeated review requests to the same customer after they have already responded or the process is complete."
+    }
+  ]
+}

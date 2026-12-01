@@ -1,0 +1,166 @@
+{
+  "lessonNumber": 4,
+  "slug": "track-requests-fix-failures",
+  "title": "Track Requests and Fix Failures",
+  "moduleWeek": 15,
+  "moduleName": "Reviews and Reputation Management",
+  "learningGoal": "Use request status to see whether the system sent the message and what needs attention.",
+  "sections": [
+    {
+      "title": "Status Guide",
+      "icon": "eye",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Queued",
+          "description": "Waiting to send. Check scheduled delay and sending queue."
+        },
+        {
+          "icon": "mail",
+          "color": "blue",
+          "title": "Sent",
+          "description": "The system sent the request. Wait for the person to act."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Delivered",
+          "description": "Delivery was confirmed where supported. Avoid chasing too quickly."
+        },
+        {
+          "icon": "warning",
+          "color": "blue",
+          "title": "Failed",
+          "description": "The message could not be delivered. Check email, phone number, sender, and connection."
+        }
+      ]
+    },
+    {
+      "title": "Important Note",
+      "icon": "info",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "warning",
+          "color": "amber",
+          "title": "Channel Differences",
+          "description": "Email and text channels may report delivery differently. Do not assume a missing delivery label means the customer ignored the message."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Diagnose Three Cases",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "mail",
+          "color": "green",
+          "title": "Failed Email Request",
+          "description": "First check: Verify the email address is correct and the contact has not unsubscribed."
+        },
+        {
+          "icon": "chat",
+          "color": "green",
+          "title": "Failed Text Request",
+          "description": "First check: Verify the phone number is correct and formatted properly with country code."
+        },
+        {
+          "icon": "clock",
+          "color": "green",
+          "title": "Request Still Queued",
+          "description": "First check: Verify the scheduled delay and sending queue are working correctly."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Use request status to diagnose issues: Queued means waiting, Sent means wait for action, Delivered means confirmed, Failed means check contact details and connection. Do not assume missing delivery labels mean the customer ignored the message.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Review Request Statuses",
+      "description": "Go to Reputation → Requests and review the status of recent requests."
+    },
+    {
+      "number": 2,
+      "title": "Diagnose Failed Requests",
+      "description": "For any failed requests, check the email address, phone number, sender settings, and connection."
+    },
+    {
+      "number": 3,
+      "title": "Document Common Issues",
+      "description": "Write down the most common failure reasons and fixes for your business."
+    }
+  ],
+  "nextLessonTitle": "Respond Professionally and Fairly",
+  "quizzes": [
+    {
+      "question": "What does 'Failed' tell you?",
+      "options": [
+        {
+          "option_text": "The customer ignored the message.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The request could not be delivered.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The request is still queued.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The review was negative.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "'Failed' means the message could not be delivered. Check the email address, phone number, sender settings, and connection to fix the issue."
+    },
+    {
+      "question": "Name two contact details that may cause a request failure.",
+      "options": [
+        {
+          "option_text": "The email address and phone number.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The customer's name and address.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The business name and location.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The review platform and widget settings.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Incorrect or missing email addresses and phone numbers are the most common causes of request delivery failures."
+    },
+    {
+      "question": "Why should you avoid sending another request immediately when the first one shows Sent?",
+      "options": [
+        {
+          "option_text": "The customer may already have received it and needs reasonable time to respond.",
+          "is_correct": true
+        },
+        {
+          "option_text": "LeadProspectrr does not allow multiple requests.",
+          "is_correct": false
+        },
+        {
+          "option_text": "It will cost extra credits.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The first request will be cancelled.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "When a request shows Sent, the customer may already have received it. Give them reasonable time to respond before sending a follow-up."
+    }
+  ]
+}

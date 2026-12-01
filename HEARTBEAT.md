@@ -8,6 +8,17 @@
 # - Awaiting Nigel's approval before implementation
 # - 5-phase implementation plan ready (8 weeks total)
 
+# Dec 5, 2026 - Speaker Interact V3.1 Phase 0-4 COMPLETE (see below)
+# - All 5 phases delivered Dec 5, 2026
+# - V3.1 is feature-complete, awaiting UI polish and bug fixes
+
+# Dec 5, 2026 - Notifications Webhook Update
+# - Added fullSpeakerName and phoneNumber to notification settings webhook payload
+# - File: app/api/settings/notifications/route.ts
+# - Pulls display_name from speakers table (falls back to users first_name/last_name/email)
+# - Pulls phone from speakers.phone (falls back to users.phone)
+# - GHL webhook URL: https://services.leadconnectorhq.com/hooks/Y75D8z0j5aPHXtDyWr3y/webhook-trigger/...
+
 # Dec 5, 2026 - Speaker Interact V3.1 Phase 0 COMPLETE
 # - Nigel approved V3.1 direction, all 8 offer types, auto-routing
 # - Phase 0 DELIVERED:

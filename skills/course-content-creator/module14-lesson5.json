@@ -1,0 +1,178 @@
+{
+  "lessonNumber": 5,
+  "slug": "track-and-follow-up",
+  "title": "Track and Follow Up",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Use document status to decide the next action.",
+  "sections": [
+    {
+      "title": "Status-to-Action Guide",
+      "icon": "eye",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "pencil",
+          "color": "blue",
+          "title": "Draft — Not Sent",
+          "description": "Review and send, or delete an unneeded draft."
+        },
+        {
+          "icon": "clock",
+          "color": "blue",
+          "title": "Waiting for Others — Action Needed",
+          "description": "A signer has not finished. Check the signer and send a polite reminder."
+        },
+        {
+          "icon": "check",
+          "color": "blue",
+          "title": "Completed — All Done",
+          "description": "All required actions are finished. Begin onboarding, scheduling, payment, or delivery."
+        },
+        {
+          "icon": "tag",
+          "color": "blue",
+          "title": "Payment Incomplete",
+          "description": "The document step may be done but payment is not. Send the correct payment follow-up."
+        }
+      ]
+    },
+    {
+      "title": "A Clear Reminder Message",
+      "icon": "mail",
+      "color": "amber",
+      "items": [
+        {
+          "icon": "document",
+          "color": "amber",
+          "title": "What Was Sent",
+          "description": "State clearly what document was sent and when."
+        },
+        {
+          "icon": "check",
+          "color": "amber",
+          "title": "Required Action",
+          "description": "Explain what action is still needed from the signer."
+        },
+        {
+          "icon": "link",
+          "color": "amber",
+          "title": "Secure Link Location",
+          "description": "Tell them where to find the secure link."
+        },
+        {
+          "icon": "chat",
+          "color": "amber",
+          "title": "How to Ask Questions",
+          "description": "Provide a way for the signer to ask questions if needed."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Write Two Follow-Ups",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "clock",
+          "color": "green",
+          "title": "Reminder for Unsigned Document",
+          "description": "Write a polite reminder that includes what was sent, what action is needed, where the link is, and how to ask questions."
+        },
+        {
+          "icon": "check",
+          "color": "green",
+          "title": "Thank-You After Completion",
+          "description": "Write a thank-you message that confirms completion and outlines the next steps."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "Use document status to decide the next action: Draft means review and send, Waiting for Others means send a reminder, Completed means begin the next business step. A reminder message should contain four pieces: what was sent, the required action, where the link is, and how to ask questions.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Review Document Statuses",
+      "description": "Go to Documents and Contracts and review the status of your documents."
+    },
+    {
+      "number": 2,
+      "title": "Write a Reminder Message",
+      "description": "Write a reminder for an unsigned document that includes all four required pieces."
+    },
+    {
+      "number": 3,
+      "title": "Write a Completion Message",
+      "description": "Write a thank-you message after completion that confirms next steps."
+    }
+  ],
+  "nextLessonTitle": "Add a Simple Workflow",
+  "quizzes": [
+    {
+      "question": "Which status tells you that a signer still needs to act?",
+      "options": [
+        {
+          "option_text": "Draft",
+          "is_correct": false
+        },
+        {
+          "option_text": "Completed",
+          "is_correct": false
+        },
+        {
+          "option_text": "Waiting for Others",
+          "is_correct": true
+        },
+        {
+          "option_text": "Payment Incomplete",
+          "is_correct": false
+        }
+      ],
+      "explanation": "'Waiting for Others' means a signer has not finished their required actions. This is when you should check the signer and send a polite reminder."
+    },
+    {
+      "question": "What four pieces should a reminder contain?",
+      "options": [
+        {
+          "option_text": "What was sent, the required action, where the link is, and how to ask a question",
+          "is_correct": true
+        },
+        {
+          "option_text": "The price, the deadline, the contract terms, and the payment method",
+          "is_correct": false
+        },
+        {
+          "option_text": "The sender's name, the date sent, the document type, and the client ID",
+          "is_correct": false
+        },
+        {
+          "option_text": "The template name, the version number, the module name, and the lesson number",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A clear reminder message should state: what was sent, what action is still needed, where to find the secure link, and how to ask a question."
+    },
+    {
+      "question": "Name one action that can begin after completion.",
+      "options": [
+        {
+          "option_text": "Delete the document",
+          "is_correct": false
+        },
+        {
+          "option_text": "Onboarding, scheduling, payment, or service delivery",
+          "is_correct": true
+        },
+        {
+          "option_text": "Create a new template",
+          "is_correct": false
+        },
+        {
+          "option_text": "Send another reminder",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After completion, begin the planned next step such as onboarding, scheduling, payment collection, project kickoff, or service delivery."
+    }
+  ]
+}

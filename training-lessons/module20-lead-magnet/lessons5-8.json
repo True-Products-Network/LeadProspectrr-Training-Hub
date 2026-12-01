@@ -1,0 +1,780 @@
+[
+  {
+    "lessonNumber": 5,
+    "slug": "deliver-resource-automatically",
+    "title": "Deliver the Resource Automatically",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Keep the promise instantly after signup with an automated delivery email and workflow.",
+    "sections": [
+      {
+        "title": "Build the Workflow",
+        "icon": "settings",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "settings",
+            "color": "blue",
+            "title": "Navigate to Automation > Workflows",
+            "description": "Create a new workflow specifically for this lead magnet delivery."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "Add Form Submitted Trigger",
+            "description": "Use the Form Submitted trigger and filter it to your specific form. Do not leave it unfiltered."
+          },
+          {
+            "icon": "tag",
+            "color": "indigo",
+            "title": "Add Contact Tag Action",
+            "description": "Add the descriptive tag you created, such as LM: Efficiency Checklist."
+          },
+          {
+            "icon": "mail",
+            "color": "teal",
+            "title": "Add Send Email Action",
+            "description": "Create the delivery email that sends the resource link."
+          }
+        ]
+      },
+      {
+        "title": "Write the Delivery Email",
+        "icon": "mail",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Subject Line",
+            "description": "Here is your [Resource Title]. Clear, expected, and friendly."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Personal Greeting",
+            "description": "Hi {{contact.first_name}}. Use the merge field so it feels personal."
+          },
+          {
+            "icon": "link",
+            "color": "indigo",
+            "title": "Tested Download Link",
+            "description": "Include the promised, tested resource link with clear instructions on how to access it."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Brief Next Step",
+            "description": "Tell them what to do first. Start with the first step today."
+          }
+        ]
+      },
+      {
+        "title": "Publish and Test",
+        "icon": "check",
+        "color": "green",
+        "items": [
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Save and Publish the Workflow",
+            "description": "Make sure the workflow is active and the trigger is correctly filtered."
+          },
+          {
+            "icon": "mail",
+            "color": "blue",
+            "title": "Run a Test Submission",
+            "description": "Submit the form with a permitted test email address."
+          },
+          {
+            "icon": "eye",
+            "color": "cyan",
+            "title": "Verify Everything",
+            "description": "Check workflow execution, tag application, and received email including the working resource link."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "The delivery email must contain the promised, tested resource link with clear instructions. If the link is broken or the instructions are unclear, you have broken your promise within minutes of making it.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Create the workflow",
+        "description": "Automation > Workflows. Form Submitted trigger filtered to your specific form."
+      },
+      {
+        "number": 2,
+        "title": "Add tag and email actions",
+        "description": "Add Contact Tag, then Send Email with your delivery message."
+      },
+      {
+        "number": 3,
+        "title": "Write and test the delivery email",
+        "description": "Subject, greeting, tested link, brief instructions. Test with a real submission."
+      }
+    ],
+    "nextLessonTitle": "Follow Up Without Overdoing It",
+    "quizzes": [
+      {
+        "question": "Where does the Form Submitted trigger belong?",
+        "options": [
+          {
+            "option_text": "In Marketing > Campaigns",
+            "is_correct": false
+          },
+          {
+            "option_text": "In Automation > Workflows",
+            "is_correct": true
+          },
+          {
+            "option_text": "In Contacts > Smart Lists",
+            "is_correct": false
+          },
+          {
+            "option_text": "In Sites > Funnels",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The Form Submitted trigger belongs in Automation > Workflows. This is where you build the automated sequence that runs when someone submits your form."
+      },
+      {
+        "question": "Why should you filter the Form Submitted trigger to one specific form?",
+        "options": [
+          {
+            "option_text": "Filtering is optional and not really necessary",
+            "is_correct": false
+          },
+          {
+            "option_text": "Because LeadProspectrr requires all triggers to be filtered",
+            "is_correct": false
+          },
+          {
+            "option_text": "To avoid firing when an unrelated form is submitted",
+            "is_correct": true
+          },
+          {
+            "option_text": "To make the workflow look more organised",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Filtering the trigger to one specific form prevents the workflow from firing when unrelated forms are submitted, ensuring the right message goes to the right people."
+      },
+      {
+        "question": "What must the delivery email contain?",
+        "options": [
+          {
+            "option_text": "A sales pitch for your most expensive service",
+            "is_correct": false
+          },
+          {
+            "option_text": "The promised, tested resource link with clear instructions",
+            "is_correct": true
+          },
+          {
+            "option_text": "Links to all your social media profiles",
+            "is_correct": false
+          },
+          {
+            "option_text": "A request for the prospect's phone number and address",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The delivery email must contain the promised, tested resource link with clear instructions. This is the promise you made on the landing page, and you must keep it instantly."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 6,
+    "slug": "follow-up-without-overdoing",
+    "title": "Follow Up Without Overdoing It",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Add a helpful, spaced series that points towards an appropriate next step.",
+    "sections": [
+      {
+        "title": "The Follow-Up Sequence",
+        "icon": "mail",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "mail",
+            "color": "blue",
+            "title": "Delivery Email",
+            "description": "Sent immediately at signup. Contains the resource link. This is operational, not promotional."
+          },
+          {
+            "icon": "clock",
+            "color": "amber",
+            "title": "Wait Actions",
+            "description": "Add Wait actions between emails to create space. Day 2, Day 4, Day 6 is a common pattern."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Value-First Messages",
+            "description": "Each follow-up should deliver value, not just ask for a sale."
+          }
+        ]
+      },
+      {
+        "title": "The Three Follow-Up Emails",
+        "icon": "document",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "lightbulb",
+            "color": "blue",
+            "title": "Day 2: A Quick Tip",
+            "description": "Subject: A quick tip to use your [resource]. Explain one useful technique with no sales pitch."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Day 4: Example in Practice",
+            "description": "Subject: What this looks like in practice. Give a short scenario and lesson from real use."
+          },
+          {
+            "icon": "target",
+            "color": "amber",
+            "title": "Day 6: Optional Next Step",
+            "description": "Subject: Want help putting this into practice? Offer an optional booking or reply link with a clear reason to act."
+          }
+        ]
+      },
+      {
+        "title": "Compliance and Best Practice",
+        "icon": "check",
+        "color": "green",
+        "items": [
+          {
+            "icon": "document",
+            "color": "blue",
+            "title": "Sender Identity",
+            "description": "Confirm the sender name and email address are clear and recognisable."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Consent and Unsubscribe",
+            "description": "Follow applicable marketing-email and privacy requirements. Honour opt-outs promptly."
+          },
+          {
+            "icon": "warning",
+            "color": "amber",
+            "title": "Distinguish Message Types",
+            "description": "Distinguish promotional from operational communications. The delivery email is operational; follow-ups may be promotional."
+          },
+          {
+            "icon": "target",
+            "color": "rose",
+            "title": "One Clear Action",
+            "description": "Each email should have one unambiguous next action. Do not overwhelm with multiple requests."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "Follow-up emails should be helpful, spaced, and consent-aware. Each message delivers value first and offers an optional next step. Avoid aggressive volume. Three well-timed value emails beat ten rushed sales pitches.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Draft three follow-up emails",
+        "description": "Day 2 tip, Day 4 example, Day 6 optional next step."
+      },
+      {
+        "number": 2,
+        "title": "Add Wait actions to your workflow",
+        "description": "Place Wait actions between the delivery email and each follow-up."
+      },
+      {
+        "number": 3,
+        "title": "Confirm compliance",
+        "description": "Check sender identity, consent handling, unsubscribe method, and clear next actions."
+      }
+    ],
+    "nextLessonTitle": "Promote the Free Resource",
+    "quizzes": [
+      {
+        "question": "What is the main purpose of a follow-up email sequence?",
+        "options": [
+          {
+            "option_text": "To unsubscribe people who downloaded the resource",
+            "is_correct": false
+          },
+          {
+            "option_text": "To send as many sales pitches as possible in one week",
+            "is_correct": false
+          },
+          {
+            "option_text": "To ask for the prospect's credit card details",
+            "is_correct": false
+          },
+          {
+            "option_text": "To deliver helpful value and offer an optional next step",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Follow-up emails should deliver helpful value first and offer an optional next step. They build trust, not pressure."
+      },
+      {
+        "question": "Which of these is a good Day 2 follow-up email subject?",
+        "options": [
+          {
+            "option_text": "A quick tip to use your Business Efficiency Checklist",
+            "is_correct": true
+          },
+          {
+            "option_text": "Unsubscribe if you are not interested",
+            "is_correct": false
+          },
+          {
+            "option_text": "We noticed you have not spent any money yet",
+            "is_correct": false
+          },
+          {
+            "option_text": "BUY NOW - Limited Time Only!!!",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A good Day 2 follow-up delivers a useful tip related to the resource with no sales pitch. It continues the value relationship."
+      },
+      {
+        "question": "Why should you add Wait actions between follow-up emails?",
+        "options": [
+          {
+            "option_text": "To create space and avoid overwhelming the recipient",
+            "is_correct": true
+          },
+          {
+            "option_text": "To give the system time to process each email",
+            "is_correct": false
+          },
+          {
+            "option_text": "To make the workflow look more complex",
+            "is_correct": false
+          },
+          {
+            "option_text": "Wait actions are required for all workflows",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Wait actions create breathing room between emails. Spaced follow-ups feel helpful rather than aggressive."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 7,
+    "slug": "promote-free-resource",
+    "title": "Promote the Free Resource",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Put the offer in front of the right people through multiple channels.",
+    "sections": [
+      {
+        "title": "Promotion Channels",
+        "icon": "share",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "link",
+            "color": "blue",
+            "title": "Website",
+            "description": "Add the landing page link to your website header, footer, or dedicated resources page."
+          },
+          {
+            "icon": "share",
+            "color": "purple",
+            "title": "Social Posts",
+            "description": "Share the link in relevant social media posts with a brief description of the value."
+          },
+          {
+            "icon": "mail",
+            "color": "teal",
+            "title": "Email Signature",
+            "description": "Add a short line and link to your regular email signature."
+          },
+          {
+            "icon": "image",
+            "color": "indigo",
+            "title": "QR Code",
+            "description": "Generate a QR code that opens your landing page. Use it on presentations, cards, or printed materials."
+          }
+        ]
+      },
+      {
+        "title": "Business-Specific Placements",
+        "icon": "users",
+        "color": "purple",
+        "items": [
+          {
+            "icon": "video",
+            "color": "purple",
+            "title": "Speaker",
+            "description": "Final slide after a keynote with a QR code and short URL."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "Coach",
+            "description": "Mention the worksheet in a podcast or session with the link in show notes."
+          },
+          {
+            "icon": "document",
+            "color": "indigo",
+            "title": "Consultant",
+            "description": "LinkedIn analysis post with the resource link in comments."
+          },
+          {
+            "icon": "star",
+            "color": "rose",
+            "title": "Trainer",
+            "description": "Workshop slide with QR code for participants to scan during the session."
+          },
+          {
+            "icon": "checklist",
+            "color": "cyan",
+            "title": "Service Business",
+            "description": "Website banner or follow-up card handed to every new enquiry."
+          }
+        ]
+      },
+      {
+        "title": "QR Code Generation",
+        "icon": "image",
+        "color": "green",
+        "items": [
+          {
+            "icon": "settings",
+            "color": "blue",
+            "title": "Sites > QR Codes",
+            "description": "In some account configurations, see Sites > QR Codes to generate a code directly in LeadProspectrr."
+          },
+          {
+            "icon": "link",
+            "color": "indigo",
+            "title": "Trusted QR Tool",
+            "description": "Alternatively, use a trusted external QR generator with your landing page URL."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Test the QR Code",
+            "description": "Scan with a phone and confirm it opens the correct live page. Test on multiple devices if possible."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "A lead magnet that nobody sees generates zero prospects. Pick one channel to start, test it, and add more once the first channel is working. A working page with one promotion source beats a perfect page with no promotion.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Record your published URL",
+        "description": "Save the live landing page URL in a document you can access easily."
+      },
+      {
+        "number": 2,
+        "title": "Generate a QR code",
+        "description": "Use Sites > QR Codes or a trusted external tool. Test it with your phone."
+      },
+      {
+        "number": 3,
+        "title": "Plan your first placement",
+        "description": "Pick one channel and commit to sharing it there this week."
+      }
+    ],
+    "nextLessonTitle": "Test, Launch and Improve",
+    "quizzes": [
+      {
+        "question": "What is the most important rule for promoting your lead magnet?",
+        "options": [
+          {
+            "option_text": "Wait for people to find it organically",
+            "is_correct": false
+          },
+          {
+            "option_text": "Only promote through paid advertising",
+            "is_correct": false
+          },
+          {
+            "option_text": "Pick one channel, test it, then add more",
+            "is_correct": true
+          },
+          {
+            "option_text": "Promote on every possible channel simultaneously",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A working page with one promotion source beats a perfect page with no promotion. Start with one channel, verify it works, then expand."
+      },
+      {
+        "question": "Where can you generate a QR code in LeadProspectrr?",
+        "options": [
+          {
+            "option_text": "Contacts > Smart Lists",
+            "is_correct": false
+          },
+          {
+            "option_text": "Sites > QR Codes (in some account configurations)",
+            "is_correct": true
+          },
+          {
+            "option_text": "Automation > Workflows",
+            "is_correct": false
+          },
+          {
+            "option_text": "QR codes are not supported in LeadProspectrr",
+            "is_correct": false
+          }
+        ],
+        "explanation": "In some account configurations, you can find QR code generation under Sites > QR Codes. Alternatively, use a trusted external QR tool."
+      },
+      {
+        "question": "Which of these is NOT a recommended promotion channel?",
+        "options": [
+          {
+            "option_text": "Website header or resources page",
+            "is_correct": false
+          },
+          {
+            "option_text": "Social media posts",
+            "is_correct": false
+          },
+          {
+            "option_text": "Sending unsolicited direct messages to strangers",
+            "is_correct": true
+          },
+          {
+            "option_text": "Email signature",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Unsolicited direct messages to strangers are spam, not promotion. Use legitimate channels like your website, email signature, social posts, and QR codes."
+      }
+    ]
+  },
+  {
+    "lessonNumber": 8,
+    "slug": "test-launch-improve",
+    "title": "Test, Launch and Improve",
+    "moduleWeek": 20,
+    "moduleName": "Build a Lead Magnet That Generates New Prospects",
+    "learningGoal": "Confirm the visitor experience before promotion and document your launch.",
+    "sections": [
+      {
+        "title": "The End-to-End Test",
+        "icon": "check",
+        "color": "blue",
+        "items": [
+          {
+            "icon": "eye",
+            "color": "blue",
+            "title": "Use a Fresh Test Email",
+            "description": "Submit the live form with an email address you can check. Not your admin account."
+          },
+          {
+            "icon": "users",
+            "color": "teal",
+            "title": "View the Contact Record",
+            "description": "Check that a contact was created or updated with the correct information."
+          },
+          {
+            "icon": "tag",
+            "color": "amber",
+            "title": "Confirm the Tag",
+            "description": "Verify the lead magnet tag was applied correctly to the contact."
+          },
+          {
+            "icon": "mail",
+            "color": "indigo",
+            "title": "Open the Email",
+            "description": "Check your inbox for the delivery email. Confirm sender, subject, and content."
+          },
+          {
+            "icon": "download",
+            "color": "green",
+            "title": "Download the Resource",
+            "description": "Click the link and confirm the resource downloads or opens correctly."
+          },
+          {
+            "icon": "settings",
+            "color": "cyan",
+            "title": "Inspect the Workflow",
+            "description": "Check that the workflow executed correctly and follow-up delays are set."
+          }
+        ]
+      },
+      {
+        "title": "Business Success Checklist",
+        "icon": "checklist",
+        "color": "green",
+        "items": [
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Landing Page Works",
+            "description": "Page works on phone and desktop. No broken layouts or missing images."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Form Submits Successfully",
+            "description": "Visitor can submit a test form without errors."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Contact Record Created",
+            "description": "Contact record is created or updated accurately."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Tag Applied",
+            "description": "Correct lead magnet tag is applied to the contact."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Email Arrives",
+            "description": "Delivery email arrives from the configured sender."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Download Works",
+            "description": "Download link opens the promised resource."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "Follow-Up Published",
+            "description": "Follow-up workflow is published, timed, and consent-aware."
+          },
+          {
+            "icon": "check",
+            "color": "green",
+            "title": "QR Code Tested",
+            "description": "QR code opens the correct landing page when scanned."
+          }
+        ]
+      },
+      {
+        "title": "Launch and Document",
+        "icon": "trophy",
+        "color": "amber",
+        "items": [
+          {
+            "icon": "pencil",
+            "color": "blue",
+            "title": "Record What Passed",
+            "description": "Document each test result. Note the date and any issues found."
+          },
+          {
+            "icon": "settings",
+            "color": "amber",
+            "title": "Fix Any Failures",
+            "description": "Repair any broken links, missing tags, or workflow errors before launch."
+          },
+          {
+            "icon": "target",
+            "color": "green",
+            "title": "Enter Launch Date",
+            "description": "Set a specific launch date and commit to it."
+          },
+          {
+            "icon": "share",
+            "color": "purple",
+            "title": "Record Promotion Channel",
+            "description": "Document your first promotion location and planned follow-up channels."
+          }
+        ]
+      }
+    ],
+    "keyPoint": "The final proof that your lead magnet system is ready is a successful live end-to-end test of page, form, contact, tag, email, resource, and workflow. A quiz score alone does not count as project completion. Only mark the business project complete when the end-to-end test succeeds.",
+    "actionSteps": [
+      {
+        "number": 1,
+        "title": "Run the full end-to-end test",
+        "description": "Fresh email, form submission, contact check, tag verify, email open, download test, workflow inspect."
+      },
+      {
+        "number": 2,
+        "title": "Record results and fix failures",
+        "description": "Document what passed. Repair anything that did not work before launch."
+      },
+      {
+        "number": 3,
+        "title": "Set launch date and promotion plan",
+        "description": "Enter your launch date and first promotion channel. Commit to going live."
+      }
+    ],
+    "nextLessonTitle": "Module Complete - Your Working Lead Magnet System",
+    "quizzes": [
+      {
+        "question": "What is the final proof that your lead magnet system is ready?",
+        "options": [
+          {
+            "option_text": "Completing all the lesson quizzes with a perfect score",
+            "is_correct": false
+          },
+          {
+            "option_text": "Writing the follow-up email sequence",
+            "is_correct": false
+          },
+          {
+            "option_text": "Having a beautifully designed landing page",
+            "is_correct": false
+          },
+          {
+            "option_text": "A successful live end-to-end test of page, form, contact, tag, email, resource and workflow",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Only a successful live end-to-end test proves the system works. A quiz score or good design alone does not count as project completion."
+      },
+      {
+        "question": "Which of these should you check during the end-to-end test?",
+        "options": [
+          {
+            "option_text": "Page, form, contact, tag, email, resource, and workflow",
+            "is_correct": true
+          },
+          {
+            "option_text": "Only the QR code colour",
+            "is_correct": false
+          },
+          {
+            "option_text": "Just the email subject line",
+            "is_correct": false
+          },
+          {
+            "option_text": "Only the landing page design",
+            "is_correct": false
+          }
+        ],
+        "explanation": "The end-to-end test must cover every step: landing page, form submission, contact creation, tag application, email delivery, resource download, and workflow execution."
+      },
+      {
+        "question": "What should you do if something fails during the end-to-end test?",
+        "options": [
+          {
+            "option_text": "Ignore it if it is only a small issue",
+            "is_correct": false
+          },
+          {
+            "option_text": "Change the lead magnet topic instead",
+            "is_correct": false
+          },
+          {
+            "option_text": "Launch anyway and fix it later",
+            "is_correct": false
+          },
+          {
+            "option_text": "Document the failure and repair it before launch",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Document each failure and repair it before launch. A broken system launched early creates a poor first impression that is hard to recover from."
+      }
+    ]
+  }
+]

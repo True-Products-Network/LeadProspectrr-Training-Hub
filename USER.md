@@ -31,9 +31,14 @@ _Learn about the person you're helping. Update this as you go._
 - AI Engine Settings: Google AI provider is listed but not wired up. Need to implement Gemini Pro/Ultra integration (API route, model support, etc.).
 - Clean up debug logging from pipeline/stage fetch and offer config UI
 - Clean up debug logging from GHL router (lib/ghl-router.ts) and opportunity route API
-- Help Module: Need to run SQL schema (help-module-schema.sql) and seed content (help-content-seed.sql) in production database
-- Help Module: Need to generate embeddings via POST /api/help/admin/generate-embeddings after schema is applied
-- Help Module: Need to enable pgvector extension in Supabase for vector support
+- Help Module: Test all admin CRUD operations (articles, tours, categories)
+- Help Module: Verify Help Center shows articles correctly on all pages
+- Help Module: Test AI Help Assistant search with embeddings
+- Help Module: Test guided tours launch and complete properly
+- Help Module: Verify analytics tracks views, searches, tour completions
+- Help Module: Remove debug endpoints (`/api/help/admin/debug`, `/api/help/admin/debug-auth`) before production
+- Clean up debug logging from pipeline/stage fetch and offer config UI
+- Clean up debug logging from GHL router (lib/ghl-router.ts) and opportunity route API
 
 **What annoys them:**
 - UI elements covering text (like search icons over letters)
@@ -80,6 +85,21 @@ _Learn about the person you're helping. Update this as you go._
 - **AI Help Assistant:** RAG-based chat using OpenAI embeddings, answers only from approved documentation, shows sources with relevance scores
 - **Database Schema:** help_categories, help_articles, help_page_associations, help_tours, user_onboarding_progress, help_analytics tables
 - **All pushed to Talkadot repo `main`**
+
+**Recent Work (Dec 1, 2026) - Help Module Fixes & Hardening:**
+- **Fixed Next.js 15 params type:** Updated route handlers to use `Promise<{ id: string }>` for dynamic routes
+- **Fixed missing imports:** Added `BarChart3` to admin help page
+- **Added embedding column migration:** `supabase/migrations/20241201_add_help_article_embedding.sql` for pgvector support
+- **Refactored guided tours:** Removed hardcoded `TOURS` object from `guided-tour.tsx`, now fetches from database via `/api/help/tours`
+- **Created tour seed SQL:** `supabase/migrations/20241201_seed_help_tours.sql` with all 11 tours (uses `gen_random_uuid()`)
+- **Built admin tour management UI:** Added Tours tab to `/admin/help` with full CRUD, step builder, and tour editor modal
+- **Added Generate Embeddings button:** Purple button in admin header calls `/api/help/admin/generate-embeddings` with progress feedback
+- **Fixed RLS policies:** Updated to accept both `admin` and `platform_admin` roles
+- **Fixed service client for role checks:** All admin APIs now use `createServiceClient()` to bypass RLS on roles/user_roles tables
+- **Resolved duplicate user issue:** User `da581a7c...` (auth-linked) now has `platform_admin` role assigned correctly
+- **Cleaned up duplicate tours:** Removed 11 duplicate tour records from double-seeding
+- **Cleaned up duplicate articles:** Removed old article batch, re-seeded to exactly 14 articles with proper associations
+- **Database state:** 14 articles, 11 tours, 12 categories, all page associations correct
 
 **Recent Work (Dec 5, 2026) - Speaker Interact V3.1 All Phases Complete:**
 - **Phase 0:** Production schema, 5 new tables, 11 enums, dashboard shell

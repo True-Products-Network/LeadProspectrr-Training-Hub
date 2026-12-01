@@ -1,0 +1,202 @@
+{
+  "lessonNumber": 1,
+  "slug": "understand-document-journey",
+  "title": "Understand the Document Journey",
+  "moduleWeek": 14,
+  "moduleName": "Documents and Contracts",
+  "learningGoal": "Understand what Documents and Contracts does and how a file moves from template to completion.",
+  "sections": [
+    {
+      "title": "The Simple Journey",
+      "icon": "document",
+      "color": "blue",
+      "items": [
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Template",
+          "description": "Holds the reusable wording and fields that can be used repeatedly."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Document",
+          "description": "Created for a particular contact or deal from a template."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Draft",
+          "description": "Checked before sending to ensure accuracy."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Recipient & Signer",
+          "description": "Receives a secure link and completes assigned fields."
+        },
+        {
+          "icon": "info",
+          "color": "blue",
+          "title": "Completion",
+          "description": "Document and activity record remain available in LeadProspectrr."
+        }
+      ]
+    },
+    {
+      "title": "Main Areas",
+      "icon": "settings",
+      "color": "purple",
+      "items": [
+        {
+          "icon": "document",
+          "color": "purple",
+          "title": "Templates",
+          "description": "Reusable documents used more than once."
+        },
+        {
+          "icon": "pencil",
+          "color": "purple",
+          "title": "Drafts",
+          "description": "Documents being prepared or checked before sending."
+        },
+        {
+          "icon": "clock",
+          "color": "purple",
+          "title": "Waiting for Others",
+          "description": "Documents that still need action from a signer."
+        },
+        {
+          "icon": "check",
+          "color": "purple",
+          "title": "Completed",
+          "description": "Documents with all required actions finished."
+        },
+        {
+          "icon": "tag",
+          "color": "purple",
+          "title": "Payments",
+          "description": "Payment activity connected to documents."
+        }
+      ]
+    },
+    {
+      "title": "Exercise: Map One Document",
+      "icon": "pencil",
+      "color": "green",
+      "items": [
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Speaker Example",
+          "description": "Speaking agreement → event organiser → organiser and speaker sign → fee/date/location change → invoice and event preparation begin."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Coach Example",
+          "description": "Coaching agreement → new coaching client → coach and client sign → programme/date/fee change → welcome and intake begin."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Consultant Example",
+          "description": "Project proposal → approved prospect → client signs → scope/timeline/price change → payment and kickoff begin."
+        },
+        {
+          "icon": "users",
+          "color": "green",
+          "title": "Service Business Example",
+          "description": "Service estimate → qualified customer → customer signs → service/date/price change → job scheduling begins."
+        }
+      ]
+    }
+  ],
+  "keyPoint": "A template is reusable; a document is a copy prepared for a particular contact or deal. The business should complete its planned next step immediately after completion, such as onboarding, payment, or scheduling.",
+  "actionSteps": [
+    {
+      "number": 1,
+      "title": "Navigate to Documents and Contracts",
+      "description": "Go to Payments → Documents and Contracts and explore the main areas."
+    },
+    {
+      "number": 2,
+      "title": "Map Your Document Journey",
+      "description": "Choose one document you send regularly and map: what starts it, who receives it, who signs it, what changes, and what happens after completion."
+    },
+    {
+      "number": 3,
+      "title": "Review the Status Areas",
+      "description": "Familiarize yourself with Templates, Drafts, Waiting for Others, Completed, and Payments areas."
+    }
+  ],
+  "nextLessonTitle": "Plan the Template Before Building",
+  "quizzes": [
+    {
+      "question": "What is the main difference between a template and a document?",
+      "options": [
+        {
+          "option_text": "A template is reusable; a document is a copy prepared for a particular contact or deal.",
+          "is_correct": true
+        },
+        {
+          "option_text": "A template is sent directly; a document is only a draft.",
+          "is_correct": false
+        },
+        {
+          "option_text": "A template is for payments; a document is for signatures.",
+          "is_correct": false
+        },
+        {
+          "option_text": "There is no difference between a template and a document.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A template holds reusable wording and fields, while a document is created for a specific contact or deal from that template."
+    },
+    {
+      "question": "What does 'Waiting for Others' usually mean?",
+      "options": [
+        {
+          "option_text": "The document has been completed successfully.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The document is still in draft mode.",
+          "is_correct": false
+        },
+        {
+          "option_text": "One or more signers still need to complete an assigned action.",
+          "is_correct": true
+        },
+        {
+          "option_text": "The document has been deleted.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "'Waiting for Others' means one or more signers still need to complete their assigned fields or actions on the document."
+    },
+    {
+      "question": "What should happen immediately after a document is completed?",
+      "options": [
+        {
+          "option_text": "Delete the document from the system.",
+          "is_correct": false
+        },
+        {
+          "option_text": "The business should complete its planned next step, such as onboarding, payment, or scheduling.",
+          "is_correct": true
+        },
+        {
+          "option_text": "Wait for the client to request the next step.",
+          "is_correct": false
+        },
+        {
+          "option_text": "Create a new template from the completed document.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "After completion, the business should immediately begin its planned next step, such as onboarding, payment collection, or scheduling."
+    }
+  ]
+}
