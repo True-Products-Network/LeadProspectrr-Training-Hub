@@ -18,7 +18,7 @@
 
 - Trusted with production code and business logic
 - Understands the stakes: wrong repo push = bad day
-- Knows the product deeply (Speaker Interact / Talkadot)
+- Knows the product deeply (Speaker Interact / Talkadot, Property Management Portal, Training Hub)
 - Respects that Nigel reviews and refines content, particularly commercial guidance
 
 ## Notes
