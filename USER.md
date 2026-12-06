@@ -10,8 +10,8 @@ _Learn about the person you're helping. Update this as you go._
 
 ## Context
 
-**This Project: Speaker Impact Engine / Talkadot**
-- Repo: `speaker-impact-engine` (Talkadot)
+**This Project: Speaker InterACT**
+- Repo: `Speaker-InterACT` (formerly Talkadot / speaker-impact-engine)
 - Stack: Next.js 15, Supabase, Tailwind, shadcn/ui
 - Primary focus: Speaker survey platform with AI lead scoring, GHL integration, commercial decision routing
 
@@ -30,7 +30,6 @@ _Learn about the person you're helping. Update this as you go._
 - Mobile-responsive tables and layouts
 
 **Bug List / Fix Later:**
-- Settings billing page: pricing is hardcoded in component (`app/(app)/settings/billing/page.tsx`), not database-driven or env-configurable. Need to make plans/pricing dynamic.
 - Settings security page: completely static/mock UI (`app/(app)/settings/security/page.tsx`). Password change, 2FA, and session management are all non-functional. Need to wire up to actual auth APIs.
 - AI Engine Settings: Google AI provider is listed but not wired up. Need to implement Gemini Pro/Ultra integration (API route, model support, etc.).
 - Clean up debug logging from pipeline/stage fetch and offer config UI
@@ -43,6 +42,9 @@ _Learn about the person you're helping. Update this as you go._
 - Help Module: Remove debug endpoints (`/api/help/admin/debug`, `/api/help/admin/debug-auth`) before production
 - Document: Survey versioning workflow (save → unpublish → publish for changes to show)
 - Testimonials not saving from survey — need to debug further
+- **Admin User Management:** Delete user needs cascade handling (currently may fail due to FK constraints)
+- **Plan Limits:** Need to verify cron job for monthly reset is scheduled in production
+- **Billing:** Stripe webhook handling for subscription cancellations/downgrades
 
 **What annoys them:**
 - UI elements covering text (like search icons over letters)
@@ -65,6 +67,33 @@ _Learn about the person you're helping. Update this as you go._
 - **Cron Schedules:** GHL sync hourly, event status daily at 6am CT.
 - **Commits:** `ff0b929` through `5cc76e5` on `main`
 
+**Recent Work (Dec 6, 2026) - Testing Phase Fixes:**
+- **Status:** Development complete, entered testing phase. Only testing fixes allowed; new features go to future enhancement log.
+- **AI Analysis Duplication Bug (CRITICAL - FIXED):** Root cause was RLS policy blocking `ai_processed` flag update. Fixed by using `createAdminClient()` (service role) to bypass RLS in `/api/ai/process-response/route.ts`.
+- **Lead Deletion (FIXED):** Added delete button to Event Leads page with confirmation dialog. Uses client-side `fetch` + `router.refresh()`. Also deletes related `commercial_opportunities` record.
+- **Debug Logging Cleanup:** Removed 106 lines of debug `console.log`/`warn` from 20 files. Build passes clean.
+- **Database Cleanup:** Removed duplicate `platform_admin` role, orphaned user `bfeb6c19`, duplicate speaker `763ef71e-...` (was breaking `.single()` queries).
+- **GHL Polling Fix:** Changed `locationId` → `location_id` in query params.
+- **Survey Question Type Persistence (FIXED):** `handleSaveQuestions` was missing `question_type` in the update. Fixed and corrected existing URL question saved as `'scale'`.
+- **AI Analysis Null Enum Handling:** Added string `"null"` checks for `opportunity_type`, `intent_stage`, `confidence_level`, `timeline`, `authority_level` in AI response parsing.
+- **Event Leads Search (FIXED):** Search bar was non-functional (static input only). Added form submission, client-side filtering across name/email/company/job/phone, preserves existing filters.
+- **Survey Custom Questions Display (FIXED):** Schema normalization was overwriting database `question_id` with frontend `key`. Fixed to preserve both `id` (DB UUID) and `key` (frontend key) so `response_answers` properly link to `survey_questions`.
+- **Commits:** `02864ae` through `43cd939` on `main`
+
+**Recent Work (Dec 5, 2026) - Plans, Limits & Billing + Admin Platform:**
+- **Phase 1 Plans & Limits:** Full plan system with 4 tiers (Free/Starter/Pro/Enterprise), entitlements engine, usage tracking
+- **Plan Entitlements:** Response limits, AI analysis limits, GHL sync limits, event limits, user limits per plan
+- **Billing Integration:** Stripe checkout, subscription management, usage warnings, grandfathering support
+- **Event Archiving:** Automatic archive when event limits reached, restore functionality
+- **Admin Dashboard:** `/admin` with real stats (accounts, users, events, responses, opportunities, plan distribution)
+- **Admin Plan Management:** `/admin/plans` - change user plans without payment, plan badges, status filters
+- **Admin User Management:** `/admin/users` - full CRUD for accounts and users, role editing modal, invite user with GHL webhook
+- **Role System:** `user`/`admin`/`platform_admin` roles, server-side role checks bypassing RLS
+- **GHL Invite Webhook:** Sends notification to GHL when inviting users (login URL, temp password, roles)
+- **Response Limits:** Enforced at survey submission, soft warnings at 80%, hard stop at 100%
+- **Cron Reset:** Monthly usage reset for all accounts
+- **Commits:** `ad9f813` through `a9882f4` on `main`
+
 **Recent Work (Dec 5, 2026) - Speaker Interact V3.1 All Phases Complete:**
 - **Phase 0:** Production schema, 5 new tables, 11 enums, dashboard shell
 - **Phase 1:** AI Intelligence Pilot - OpenAI analysis, 6-dimension scoring, review queue
@@ -75,7 +104,6 @@ _Learn about the person you're helping. Update this as you go._
 - **GHL Pipeline/Stage Selection:** Built pipeline/stage dropdowns in speaker offer config, queries GHL v2 API, validates config before routing
 - **Mobile Responsiveness:** Fixed tables, filters, stats cards, headers across all main pages
 - **Navigation Standardization:** Back arrows added to all main pages and sub-pages
-- **Status:** V3.1 feature-complete, awaiting UI polish and any bug fixes
 
 **Recent Work (Dec 4, 2026) - Lead Scoring V2 Proposal:**
 - Created `PROPOSAL_LEAD_SCORING_V2.md` with comprehensive technical brief

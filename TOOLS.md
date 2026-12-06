@@ -68,11 +68,12 @@ const ids = data.map((item: ContactAssociation) => item.field);
 
 ## Project Repositories
 
-**Speaker Impact Engine / Talkadot** (This Project)
+**Speaker InterACT** (This Project)
 - Path: `/root/.openclaw/workspace/speaker-impact-engine`
-- Repo: `https://github.com/True-Products-Network/speaker-impact-engine.git`
+- Repo: `https://github.com/True-Products-Network/Speaker-InterACT.git`
 - Stack: Next.js 15, Supabase, Tailwind, shadcn/ui
 - Primary focus: Speaker survey platform with AI lead scoring, GHL integration, commercial decision routing
+- **New:** Plans & Limits system (Free/Starter/Pro/Enterprise), Stripe billing, admin platform
 
 **Other Repos (DO NOT PUSH HERE unless explicitly asked):**
 - `Property-Management-Portal` → Property Management project
@@ -95,12 +96,16 @@ pwd && git remote -v
 ### Key Files
 - `lib/ai-scoring.ts` — OpenAI-powered lead scoring with evidence extraction
 - `lib/ghl-router.ts` — GHL integration (contact upsert, opportunity sync, tags)
+- `lib/plans.ts` — Plan entitlements engine, limit checks, usage tracking
 - `app/api/ai/process-response` — Single response analysis pipeline
 - `app/api/ai/batch-process` — Batch processing for historical data
 - `app/api/opportunities/[id]/route` — Route opportunity to GHL
+- `app/api/admin/` — Admin APIs (accounts, users, plans, invite-user)
 - `app/(app)/decisions/` — Commercial Decisions Center
 - `app/(app)/speakers/[id]/offers` — Speaker offer configuration
 - `app/(app)/dashboard/` — V3.1 dashboard with four pillars
+- `app/(app)/admin/` — Admin dashboard, plan management, user management
+- `app/(app)/settings/billing/` — Subscription management with Stripe
 
 ### Environment Variables
 - `OPENAI_API_KEY` — Required for AI scoring
@@ -113,10 +118,19 @@ pwd && git remote -v
 2. Check for debug `console.log` statements in:
    - `lib/ghl-router.ts`
    - `lib/ai-scoring.ts`
+   - `lib/plans.ts`
    - Pipeline/stage fetch code
    - Offer config UI
+   - Admin API routes
 3. Verify no `any` types added
 4. Confirm correct repo: `git remote -v`
+
+### Testing Phase Rules (Dec 6, 2026)
+- **Only testing fixes allowed** — no new features
+- **New features go to future enhancement log** for post-launch
+- **Critical bug criteria:** data loss, security, broken core flow, duplicate records
+- **RLS is common culprit:** if update/delete silently fails, try `createAdminClient()`
+- **Always verify `ai_processed` flag** after AI processing to prevent duplicates
 
 ## Related
 
